@@ -1,0 +1,215 @@
+{
+  "environment": [
+    "rustc 1.101.0 (4fe83d837 2026-12-22)",
+    "binary: rustc",
+    "commit-hash: 4fe83d837d4fb63f0c49e9bf5c74ea07cb8ced25",
+    "commit-date: 2026-12-22",
+    "host: x86_64-pc-windows-msvc",
+    "release: 1.101.0",
+    "LLVM version: 23.1.8",
+    "Python 3.14.2",
+    "Microsoft Windows NT 10.0.26300.0",
+    "AMD Ryzen 5 3600 6-Core Processor",
+    "12"
+  ],
+  "workload": "five setup commits, three quanta of grain dispatched between provinces, two recoveries, arrival and four cleanup commits",
+  "workers": 1,
+  "rng_seed": null,
+  "warmups": 1,
+  "stats": {
+    "setup_ns": {
+      "median": 5520700,
+      "min": 5242000,
+      "max": 7364200,
+      "p95": 7364200
+    },
+    "dispatch_ns": {
+      "median": 1095300,
+      "min": 1027800,
+      "max": 2514200,
+      "p95": 2514200
+    },
+    "restart_suffix_ns": {
+      "median": 2297300,
+      "min": 2132000,
+      "max": 2404200,
+      "p95": 2404200
+    },
+    "publish_inflight_ns": {
+      "median": 10890200,
+      "min": 10545100,
+      "max": 12272600,
+      "p95": 12272600
+    },
+    "restart_hot_ns": {
+      "median": 2189000,
+      "min": 2035400,
+      "max": 2540400,
+      "p95": 2540400
+    },
+    "arrive_ns": {
+      "median": 972500,
+      "min": 947400,
+      "max": 1059500,
+      "p95": 1059500
+    },
+    "close_ns": {
+      "median": 3699000,
+      "min": 3375600,
+      "max": 4512500,
+      "p95": 4512500
+    },
+    "export_ns": {
+      "median": 1668500,
+      "min": 1532800,
+      "max": 1934100,
+      "p95": 1934100
+    }
+  },
+  "samples": [
+    {
+      "repeat": 1,
+      "setup_ns": 5433400,
+      "dispatch_ns": 1027800,
+      "restart_suffix_ns": 2404200,
+      "publish_inflight_ns": 11030600,
+      "restart_hot_ns": 2162300,
+      "arrive_ns": 1019200,
+      "close_ns": 3699000,
+      "export_ns": 1934100,
+      "portable_bytes": 6188,
+      "hot_bytes": 1523,
+      "replayed_suffix": 1,
+      "replayed_hot": 0,
+      "skipped_bytes": 2969
+    },
+    {
+      "repeat": 2,
+      "setup_ns": 5537900,
+      "dispatch_ns": 1095300,
+      "restart_suffix_ns": 2361100,
+      "publish_inflight_ns": 10563700,
+      "restart_hot_ns": 2093400,
+      "arrive_ns": 1059500,
+      "close_ns": 3954500,
+      "export_ns": 1732600,
+      "portable_bytes": 6188,
+      "hot_bytes": 1523,
+      "replayed_suffix": 1,
+      "replayed_hot": 0,
+      "skipped_bytes": 2969
+    },
+    {
+      "repeat": 3,
+      "setup_ns": 5402900,
+      "dispatch_ns": 1079500,
+      "restart_suffix_ns": 2319400,
+      "publish_inflight_ns": 10545100,
+      "restart_hot_ns": 2189000,
+      "arrive_ns": 1058200,
+      "close_ns": 3838800,
+      "export_ns": 1639700,
+      "portable_bytes": 6188,
+      "hot_bytes": 1523,
+      "replayed_suffix": 1,
+      "replayed_hot": 0,
+      "skipped_bytes": 2969
+    },
+    {
+      "repeat": 4,
+      "setup_ns": 7364200,
+      "dispatch_ns": 1183400,
+      "restart_suffix_ns": 2193900,
+      "publish_inflight_ns": 10557800,
+      "restart_hot_ns": 2287500,
+      "arrive_ns": 1007300,
+      "close_ns": 4158300,
+      "export_ns": 1668500,
+      "portable_bytes": 6188,
+      "hot_bytes": 1523,
+      "replayed_suffix": 1,
+      "replayed_hot": 0,
+      "skipped_bytes": 2969
+    },
+    {
+      "repeat": 5,
+      "setup_ns": 5242000,
+      "dispatch_ns": 1079800,
+      "restart_suffix_ns": 2193200,
+      "publish_inflight_ns": 11949400,
+      "restart_hot_ns": 2540400,
+      "arrive_ns": 972500,
+      "close_ns": 3375600,
+      "export_ns": 1591300,
+      "portable_bytes": 6188,
+      "hot_bytes": 1523,
+      "replayed_suffix": 1,
+      "replayed_hot": 0,
+      "skipped_bytes": 2969
+    },
+    {
+      "repeat": 6,
+      "setup_ns": 5522400,
+      "dispatch_ns": 1140600,
+      "restart_suffix_ns": 2223600,
+      "publish_inflight_ns": 10882800,
+      "restart_hot_ns": 2035400,
+      "arrive_ns": 962600,
+      "close_ns": 3520800,
+      "export_ns": 1532800,
+      "portable_bytes": 6188,
+      "hot_bytes": 1523,
+      "replayed_suffix": 1,
+      "replayed_hot": 0,
+      "skipped_bytes": 2969
+    },
+    {
+      "repeat": 7,
+      "setup_ns": 5833500,
+      "dispatch_ns": 1210300,
+      "restart_suffix_ns": 2350100,
+      "publish_inflight_ns": 12272600,
+      "restart_hot_ns": 2396800,
+      "arrive_ns": 947400,
+      "close_ns": 4512500,
+      "export_ns": 1888800,
+      "portable_bytes": 6188,
+      "hot_bytes": 1523,
+      "replayed_suffix": 1,
+      "replayed_hot": 0,
+      "skipped_bytes": 2969
+    },
+    {
+      "repeat": 8,
+      "setup_ns": 5414200,
+      "dispatch_ns": 2514200,
+      "restart_suffix_ns": 2297300,
+      "publish_inflight_ns": 10890200,
+      "restart_hot_ns": 2043800,
+      "arrive_ns": 967000,
+      "close_ns": 3698400,
+      "export_ns": 1715300,
+      "portable_bytes": 6188,
+      "hot_bytes": 1523,
+      "replayed_suffix": 1,
+      "replayed_hot": 0,
+      "skipped_bytes": 2969
+    },
+    {
+      "repeat": 9,
+      "setup_ns": 5520700,
+      "dispatch_ns": 1045600,
+      "restart_suffix_ns": 2132000,
+      "publish_inflight_ns": 10949000,
+      "restart_hot_ns": 2235000,
+      "arrive_ns": 961300,
+      "close_ns": 3622500,
+      "export_ns": 1603900,
+      "portable_bytes": 6188,
+      "hot_bytes": 1523,
+      "replayed_suffix": 1,
+      "replayed_hot": 0,
+      "skipped_bytes": 2969
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+Rejected reused bootstrap transaction ID : duplicate transaction
+Rejected foreign global basis : foreign basis
+Rejected bootstrap history with nonexistent actor : unknown entity reference
+Rejected retired approver : inactive entity reference
+Rejected dispatcher handler failure : handler rejected event
+Bounded dispatch: 3 committed, current time 3 not target 10; deceased cash 10; audit OK
+Rejected corrupted creation receipt: creation invariant

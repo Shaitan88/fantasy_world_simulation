@@ -1,0 +1,423 @@
+{
+  "seed": 42,
+  "tick": 12,
+  "buyers": [
+    {
+      "id": 1,
+      "cash": 103,
+      "stock": 0
+    },
+    {
+      "id": 2,
+      "cash": 106,
+      "stock": 0
+    },
+    {
+      "id": 3,
+      "cash": 109,
+      "stock": 0
+    },
+    {
+      "id": 4,
+      "cash": 112,
+      "stock": 0
+    },
+    {
+      "id": 5,
+      "cash": 115,
+      "stock": 0
+    },
+    {
+      "id": 6,
+      "cash": 118,
+      "stock": 0
+    },
+    {
+      "id": 7,
+      "cash": 121,
+      "stock": 0
+    },
+    {
+      "id": 8,
+      "cash": 124,
+      "stock": 0
+    },
+    {
+      "id": 9,
+      "cash": 127,
+      "stock": 0
+    },
+    {
+      "id": 10,
+      "cash": 130,
+      "stock": 0
+    },
+    {
+      "id": 11,
+      "cash": 133,
+      "stock": 0
+    },
+    {
+      "id": 12,
+      "cash": 136,
+      "stock": 0
+    },
+    {
+      "id": 13,
+      "cash": 139,
+      "stock": 0
+    },
+    {
+      "id": 14,
+      "cash": 142,
+      "stock": 0
+    },
+    {
+      "id": 15,
+      "cash": 145,
+      "stock": 0
+    },
+    {
+      "id": 16,
+      "cash": 148,
+      "stock": 0
+    },
+    {
+      "id": 17,
+      "cash": 151,
+      "stock": 0
+    },
+    {
+      "id": 18,
+      "cash": 154,
+      "stock": 0
+    },
+    {
+      "id": 19,
+      "cash": 157,
+      "stock": 0
+    },
+    {
+      "id": 20,
+      "cash": 160,
+      "stock": 0
+    }
+  ],
+  "offer": {
+    "seller": 0,
+    "quantity": 40,
+    "price": 7
+  },
+  "intents": [
+    {
+      "buyer": 1,
+      "quantity": 1,
+      "limit": 6,
+      "priority": 5687711226658960486
+    },
+    {
+      "buyer": 2,
+      "quantity": 9,
+      "limit": 11,
+      "priority": 1259787122833149907
+    },
+    {
+      "buyer": 3,
+      "quantity": 9,
+      "limit": 11,
+      "priority": 3778170197291379602
+    },
+    {
+      "buyer": 4,
+      "quantity": 7,
+      "limit": 3,
+      "priority": 12875940721636363210
+    },
+    {
+      "buyer": 5,
+      "quantity": 9,
+      "limit": 11,
+      "priority": 813689472005791694
+    },
+    {
+      "buyer": 6,
+      "quantity": 5,
+      "limit": 8,
+      "priority": 15747317409581860690
+    },
+    {
+      "buyer": 7,
+      "quantity": 1,
+      "limit": 10,
+      "priority": 12134290821554813337
+    },
+    {
+      "buyer": 8,
+      "quantity": 4,
+      "limit": 10,
+      "priority": 2496127548646971270
+    },
+    {
+      "buyer": 9,
+      "quantity": 7,
+      "limit": 4,
+      "priority": 10633791941130813351
+    },
+    {
+      "buyer": 10,
+      "quantity": 4,
+      "limit": 7,
+      "priority": 10222149982520475405
+    },
+    {
+      "buyer": 11,
+      "quantity": 5,
+      "limit": 3,
+      "priority": 8522025956107532821
+    },
+    {
+      "buyer": 12,
+      "quantity": 11,
+      "limit": 5,
+      "priority": 659244799860291080
+    },
+    {
+      "buyer": 13,
+      "quantity": 9,
+      "limit": 10,
+      "priority": 8705781674323857852
+    },
+    {
+      "buyer": 14,
+      "quantity": 10,
+      "limit": 12,
+      "priority": 18432258154941104503
+    },
+    {
+      "buyer": 15,
+      "quantity": 2,
+      "limit": 4,
+      "priority": 11262610251451312155
+    },
+    {
+      "buyer": 16,
+      "quantity": 10,
+      "limit": 6,
+      "priority": 4533908201554580115
+    },
+    {
+      "buyer": 17,
+      "quantity": 5,
+      "limit": 1,
+      "priority": 15691395161875646099
+    },
+    {
+      "buyer": 18,
+      "quantity": 8,
+      "limit": 10,
+      "priority": 2801896685654839104
+    },
+    {
+      "buyer": 19,
+      "quantity": 1,
+      "limit": 8,
+      "priority": 9801550098336465239
+    },
+    {
+      "buyer": 20,
+      "quantity": 9,
+      "limit": 9,
+      "priority": 6938234021960149339
+    }
+  ],
+  "result": {
+    "buyers": [
+      {
+        "id": 1,
+        "cash": 103,
+        "stock": 0
+      },
+      {
+        "id": 2,
+        "cash": 43,
+        "stock": 9
+      },
+      {
+        "id": 3,
+        "cash": 46,
+        "stock": 9
+      },
+      {
+        "id": 4,
+        "cash": 112,
+        "stock": 0
+      },
+      {
+        "id": 5,
+        "cash": 52,
+        "stock": 9
+      },
+      {
+        "id": 6,
+        "cash": 118,
+        "stock": 0
+      },
+      {
+        "id": 7,
+        "cash": 121,
+        "stock": 0
+      },
+      {
+        "id": 8,
+        "cash": 103,
+        "stock": 3
+      },
+      {
+        "id": 9,
+        "cash": 127,
+        "stock": 0
+      },
+      {
+        "id": 10,
+        "cash": 130,
+        "stock": 0
+      },
+      {
+        "id": 11,
+        "cash": 133,
+        "stock": 0
+      },
+      {
+        "id": 12,
+        "cash": 136,
+        "stock": 0
+      },
+      {
+        "id": 13,
+        "cash": 139,
+        "stock": 0
+      },
+      {
+        "id": 14,
+        "cash": 72,
+        "stock": 10
+      },
+      {
+        "id": 15,
+        "cash": 145,
+        "stock": 0
+      },
+      {
+        "id": 16,
+        "cash": 148,
+        "stock": 0
+      },
+      {
+        "id": 17,
+        "cash": 151,
+        "stock": 0
+      },
+      {
+        "id": 18,
+        "cash": 154,
+        "stock": 0
+      },
+      {
+        "id": 19,
+        "cash": 157,
+        "stock": 0
+      },
+      {
+        "id": 20,
+        "cash": 160,
+        "stock": 0
+      }
+    ],
+    "remaining": 0,
+    "seller_cash": 280,
+    "deals": [
+      {
+        "buyer": 14,
+        "seller": 0,
+        "quantity": 10,
+        "payment": 70
+      },
+      {
+        "buyer": 5,
+        "seller": 0,
+        "quantity": 9,
+        "payment": 63
+      },
+      {
+        "buyer": 2,
+        "seller": 0,
+        "quantity": 9,
+        "payment": 63
+      },
+      {
+        "buyer": 3,
+        "seller": 0,
+        "quantity": 9,
+        "payment": 63
+      },
+      {
+        "buyer": 8,
+        "seller": 0,
+        "quantity": 3,
+        "payment": 21
+      }
+    ]
+  },
+  "draw_vectors": [
+    {
+      "args": [
+        42,
+        12,
+        1,
+        2,
+        0
+      ],
+      "value": 17112844412462867153
+    },
+    {
+      "args": [
+        42,
+        12,
+        2,
+        2,
+        0
+      ],
+      "value": 17139537981973002706
+    },
+    {
+      "args": [
+        42,
+        12,
+        3,
+        2,
+        0
+      ],
+      "value": 18269123618866444978
+    },
+    {
+      "args": [
+        42,
+        12,
+        4,
+        2,
+        0
+      ],
+      "value": 14335186954854203978
+    },
+    {
+      "args": [
+        42,
+        12,
+        5,
+        2,
+        0
+      ],
+      "value": 2442635910361537222
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+name: Engine 2 prototype contracts
+on: [push, pull_request]
+jobs:
+  contracts:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -m unittest test_profiles test_native_runner -v
+      - run: python run_native_checks.py --full --python-reference --clippy --format-check
+      - run: cargo fmt --manifest-path rust/Cargo.toml --all -- --check
+      - run: cargo clippy --manifest-path rust/Cargo.toml --offline --all-targets -- -D warnings
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: native-check-windows
+          path: native_check_logs/*.zip
+          if-no-files-found: warn
+  msrv:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: rustup toolchain install 1.70.0 --profile minimal
+      - run: cargo +1.70.0 test --offline --all-targets --manifest-path rust/Cargo.toml

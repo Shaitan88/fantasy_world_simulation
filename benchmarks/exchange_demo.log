@@ -1,0 +1,15 @@
+Reserved: money total/free 100 40 grain total/free 20 8
+Rejected ordinary payment against reserve: insufficient available
+Rejected ordinary consumption against reserve: insufficient available
+Rejected unmatched claim: unmatched claim
+Rejected release immediately reused: insufficient available
+Rejected new reserve immediately claimed: unknown reservation
+Rejected capacity: capacity
+Rejected money shortage: insufficient funds
+Rejected reservation overdraw: reservation overdraw
+Rejected stale material owner: stale basis
+Trade: Receipt(at=Instant(seconds=4), ids=(TxId(source=1, serial=4),), money_revision=6, material_revision=9)
+After trade: money buyer/seller/free 70 30 40 grain seller/buyer/free 14 6 9
+Rejected reuse closed reservation ID: duplicate reservation
+Closed holds: money free 70 grain free 14
+Audits: money, materials, joint links OK; total supply 100 kg stock 20

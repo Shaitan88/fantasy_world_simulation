@@ -1,0 +1,83 @@
+{
+  "uninterrupted": {
+    "years": 500,
+    "days": 182625,
+    "elapsed_simulated_seconds": 15778800000,
+    "processed": 195247,
+    "event_counts": {
+      "1": 182625,
+      "2": 6000,
+      "3": 500,
+      "4": 120,
+      "5": 1,
+      "6": 1,
+      "7": 6000
+    },
+    "pending": 3,
+    "used_keys": 12507,
+    "wall_s": 1.9232559729998684,
+    "digest": "235c511e11b0c9afc8f8ea955e7fcad00b4dbb8808b4c6a18698a62eec539190",
+    "chunk": 1000000000,
+    "driver_calls": 1,
+    "peak_pending_at_driver_boundaries": 7,
+    "highlights": [
+      {
+        "second": 900,
+        "action": "battle round 1"
+      },
+      {
+        "second": 2090,
+        "action": "battle round 120"
+      },
+      {
+        "second": 172800,
+        "action": "reschedule one journey, cancel another"
+      },
+      {
+        "second": 864000,
+        "action": "journey arrival"
+      }
+    ]
+  },
+  "chunked_reversed_input": {
+    "years": 500,
+    "days": 182625,
+    "elapsed_simulated_seconds": 15778800000,
+    "processed": 195247,
+    "event_counts": {
+      "1": 182625,
+      "2": 6000,
+      "3": 500,
+      "4": 120,
+      "5": 1,
+      "6": 1,
+      "7": 6000
+    },
+    "pending": 3,
+    "used_keys": 12507,
+    "wall_s": 1.8112158159997307,
+    "digest": "235c511e11b0c9afc8f8ea955e7fcad00b4dbb8808b4c6a18698a62eec539190",
+    "chunk": 997,
+    "driver_calls": 196,
+    "peak_pending_at_driver_boundaries": 7,
+    "highlights": [
+      {
+        "second": 900,
+        "action": "battle round 1"
+      },
+      {
+        "second": 2090,
+        "action": "battle round 120"
+      },
+      {
+        "second": 172800,
+        "action": "reschedule one journey, cancel another"
+      },
+      {
+        "second": 864000,
+        "action": "journey arrival"
+      }
+    ]
+  },
+  "identical_traces": true
+}

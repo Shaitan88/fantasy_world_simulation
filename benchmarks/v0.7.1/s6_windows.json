@@ -1,0 +1,182 @@
+{
+  "environment": [
+    "rustc 1.101.0 (4fe83d837 2026-12-22)",
+    "binary: rustc",
+    "commit-hash: 4fe83d837d4fb63f0c49e9bf5c74ea07cb8ced25",
+    "commit-date: 2026-12-22",
+    "host: x86_64-pc-windows-msvc",
+    "release: 1.101.0",
+    "LLVM version: 23.1.8",
+    "Python 3.14.2",
+    "Microsoft Windows NT 10.0.26300.0",
+    "AMD Ryzen 5 3600 6-Core Processor",
+    "12"
+  ],
+  "workload": "70 monetary units in escrow, two timed holds, failed competing claim, two partial payments, debtor and agent retirement, three expirations",
+  "workers": 1,
+  "rng_seed": null,
+  "warmups": 1,
+  "stats": {
+    "fund_ns": {
+      "median": 983200,
+      "min": 918200,
+      "max": 1462600,
+      "p95": 1462600
+    },
+    "timed_ns": {
+      "median": 1783000,
+      "min": 1732200,
+      "max": 2157000,
+      "p95": 2157000
+    },
+    "partial_ns": {
+      "median": 1151100,
+      "min": 1081900,
+      "max": 1554700,
+      "p95": 1554700
+    },
+    "successor_ns": {
+      "median": 1894300,
+      "min": 1802700,
+      "max": 2045200,
+      "p95": 2045200
+    },
+    "restart_ns": {
+      "median": 2289400,
+      "min": 2247100,
+      "max": 2365100,
+      "p95": 2365100
+    },
+    "expiry_ns": {
+      "median": 2921600,
+      "min": 2631600,
+      "max": 3562300,
+      "p95": 3562300
+    },
+    "export_ns": {
+      "median": 1483400,
+      "min": 1323500,
+      "max": 2196400,
+      "p95": 2196400
+    }
+  },
+  "samples": [
+    {
+      "repeat": 1,
+      "fund_ns": 1192900,
+      "timed_ns": 1753300,
+      "partial_ns": 1081900,
+      "successor_ns": 1855500,
+      "restart_ns": 2290900,
+      "expiry_ns": 2631600,
+      "export_ns": 2196400,
+      "portable_bytes": 6381,
+      "hot_bytes": 1925,
+      "replayed": 3
+    },
+    {
+      "repeat": 2,
+      "fund_ns": 983200,
+      "timed_ns": 1740400,
+      "partial_ns": 1083200,
+      "successor_ns": 1894300,
+      "restart_ns": 2270800,
+      "expiry_ns": 2797800,
+      "export_ns": 1453600,
+      "portable_bytes": 6381,
+      "hot_bytes": 1925,
+      "replayed": 3
+    },
+    {
+      "repeat": 3,
+      "fund_ns": 1164600,
+      "timed_ns": 2039900,
+      "partial_ns": 1109400,
+      "successor_ns": 1826200,
+      "restart_ns": 2247100,
+      "expiry_ns": 2726000,
+      "export_ns": 1348100,
+      "portable_bytes": 6381,
+      "hot_bytes": 1925,
+      "replayed": 3
+    },
+    {
+      "repeat": 4,
+      "fund_ns": 918200,
+      "timed_ns": 1732200,
+      "partial_ns": 1151100,
+      "successor_ns": 2037400,
+      "restart_ns": 2355200,
+      "expiry_ns": 2969200,
+      "export_ns": 1323500,
+      "portable_bytes": 6381,
+      "hot_bytes": 1925,
+      "replayed": 3
+    },
+    {
+      "repeat": 5,
+      "fund_ns": 956400,
+      "timed_ns": 1783000,
+      "partial_ns": 1216400,
+      "successor_ns": 1948100,
+      "restart_ns": 2292200,
+      "expiry_ns": 2922900,
+      "export_ns": 1334000,
+      "portable_bytes": 6381,
+      "hot_bytes": 1925,
+      "replayed": 3
+    },
+    {
+      "repeat": 6,
+      "fund_ns": 946700,
+      "timed_ns": 1771700,
+      "partial_ns": 1196300,
+      "successor_ns": 1807400,
+      "restart_ns": 2289400,
+      "expiry_ns": 2782100,
+      "export_ns": 1483400,
+      "portable_bytes": 6381,
+      "hot_bytes": 1925,
+      "replayed": 3
+    },
+    {
+      "repeat": 7,
+      "fund_ns": 971300,
+      "timed_ns": 1784700,
+      "partial_ns": 1554700,
+      "successor_ns": 1907300,
+      "restart_ns": 2365100,
+      "expiry_ns": 2960000,
+      "export_ns": 1595500,
+      "portable_bytes": 6381,
+      "hot_bytes": 1925,
+      "replayed": 3
+    },
+    {
+      "repeat": 8,
+      "fund_ns": 996100,
+      "timed_ns": 1796800,
+      "partial_ns": 1120100,
+      "successor_ns": 2045200,
+      "restart_ns": 2255000,
+      "expiry_ns": 2921600,
+      "export_ns": 1586200,
+      "portable_bytes": 6381,
+      "hot_bytes": 1925,
+      "replayed": 3
+    },
+    {
+      "repeat": 9,
+      "fund_ns": 1462600,
+      "timed_ns": 2157000,
+      "partial_ns": 1474600,
+      "successor_ns": 1802700,
+      "restart_ns": 2257700,
+      "expiry_ns": 3562300,
+      "export_ns": 1536500,
+      "portable_bytes": 6381,
+      "hot_bytes": 1925,
+      "replayed": 3
+    }
+  ]
+}

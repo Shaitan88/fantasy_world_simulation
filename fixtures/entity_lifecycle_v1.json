@@ -1,0 +1,83 @@
+{
+  "revision": 9,
+  "kind_characters": [
+    6
+  ],
+  "residents_b": [
+    5
+  ],
+  "province": [
+    2,
+    3,
+    5
+  ],
+  "origin_id": 4,
+  "records": [
+    {
+      "id": 1,
+      "kind": "Province",
+      "name": "Ash",
+      "created": 0,
+      "retirement": null,
+      "presence": {
+        "mode": "anchor",
+        "target": null
+      }
+    },
+    {
+      "id": 2,
+      "kind": "Settlement",
+      "name": "A",
+      "created": 0,
+      "retirement": null,
+      "presence": {
+        "mode": "at",
+        "target": 1
+      }
+    },
+    {
+      "id": 3,
+      "kind": "Settlement",
+      "name": "B",
+      "created": 0,
+      "retirement": null,
+      "presence": {
+        "mode": "at",
+        "target": 1
+      }
+    },
+    {
+      "id": 4,
+      "kind": "Character",
+      "name": "Mira",
+      "created": 1,
+      "retirement": {
+        "minute": 2,
+        "reason": "test archive"
+      },
+      "presence": null
+    },
+    {
+      "id": 5,
+      "kind": "Enterprise",
+      "name": "Forge",
+      "created": 1,
+      "retirement": null,
+      "presence": {
+        "mode": "at",
+        "target": 3
+      }
+    },
+    {
+      "id": 6,
+      "kind": "Character",
+      "name": "Mira",
+      "created": 2,
+      "retirement": null,
+      "presence": {
+        "mode": "unknown",
+        "target": null
+      }
+    }
+  ]
+}

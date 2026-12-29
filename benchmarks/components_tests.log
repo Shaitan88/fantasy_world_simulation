@@ -1,0 +1,30 @@
+test_atomic_rejects_bad_batch (test_components.ComponentTests.test_atomic_rejects_bad_batch) ... ok
+test_catalog (test_components.ComponentTests.test_catalog) ... ok
+test_conflicts_and_write_only (test_components.ComponentTests.test_conflicts_and_write_only) ... ok
+test_join_and_projection (test_components.ComponentTests.test_join_and_projection) ... ok
+test_lifecycle_and_origin (test_components.ComponentTests.test_lifecycle_and_origin) ... ok
+test_noop_removal_and_revision (test_components.ComponentTests.test_noop_removal_and_revision) ... ok
+test_order_independent (test_components.ComponentTests.test_order_independent) ... ok
+test_random_churn_against_model (test_components.ComponentTests.test_random_churn_against_model) ... ok
+test_revision_exhaustion (test_components.ComponentTests.test_revision_exhaustion) ... ok
+test_scoped_write_and_stale (test_components.ComponentTests.test_scoped_write_and_stale) ... ok
+test_churn_randomized (test_entities.EntityTests.test_churn_randomized) ... ok
+test_cross_world (test_entities.EntityTests.test_cross_world) ... ok
+test_exhaustion (test_entities.EntityTests.test_exhaustion) ... ok
+test_generation_burn (test_entities.EntityTests.test_generation_burn) ... ok
+test_golden (test_entities.EntityTests.test_golden) ... ok
+test_invalid_is_atomic (test_entities.EntityTests.test_invalid_is_atomic) ... ok
+test_origin (test_entities.EntityTests.test_origin) ... ok
+test_presence_meaning (test_entities.EntityTests.test_presence_meaning) ... ok
+test_conflict_and_cash (test_kernel.Contracts.test_conflict_and_cash) ... ok
+test_graph (test_kernel.Contracts.test_graph) ... ok
+test_invalid_is_atomic (test_kernel.Contracts.test_invalid_is_atomic) ... ok
+test_no_trade (test_kernel.Contracts.test_no_trade) ... ok
+test_rng_vectors (test_kernel.Contracts.test_rng_vectors) ... ok
+test_timeline (test_kernel.Contracts.test_timeline) ... ok
+test_workers (test_kernel.Contracts.test_workers) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 0.361s
+
+OK

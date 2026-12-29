@@ -1,0 +1,375 @@
+{
+  "engine": "0.7.1",
+  "stage": "S3a",
+  "platform": "Windows x64 MSVC",
+  "rustc": "1.101.0",
+  "windows": {
+    "debug": {
+      "passed": 103,
+      "failed": 0,
+      "ignored": 1
+    },
+    "release": {
+      "passed": 103,
+      "failed": 0,
+      "ignored": 1
+    }
+  },
+  "native": {
+    "completed": true,
+    "success": true,
+    "steps": [
+      {
+        "name": "01_rustc_version",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 0.161
+      },
+      {
+        "name": "02_cargo_version",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 0.131
+      },
+      {
+        "name": "03_cargo_check",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 3.559
+      },
+      {
+        "name": "04_debug-build",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 50.543
+      },
+      {
+        "name": "04_debug-unit",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 3.213
+      },
+      {
+        "name": "04_debug-acceptance_r006",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 8.638
+      },
+      {
+        "name": "04_debug-acceptance_scenarios",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 11.085
+      },
+      {
+        "name": "04_debug-acceptance_snapshot",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 3.361
+      },
+      {
+        "name": "04_debug-component_contract",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 2.696
+      },
+      {
+        "name": "04_debug-composite_contract",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 4.144
+      },
+      {
+        "name": "04_debug-entity_contract",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 2.598
+      },
+      {
+        "name": "04_debug-s2b_contract",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 5.617
+      },
+      {
+        "name": "04_debug-s2c_contract",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 3.848
+      },
+      {
+        "name": "04_debug-s2d_contract",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 3.9
+      },
+      {
+        "name": "04_debug-scheduler_contract",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 2.71
+      },
+      {
+        "name": "04_debug-time_contract",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 2.407
+      },
+      {
+        "name": "04_debug-doc",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 0.519
+      },
+      {
+        "name": "05_release-build",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 32.757
+      },
+      {
+        "name": "05_release-unit",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 2.599
+      },
+      {
+        "name": "05_release-acceptance_r006",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 1.95
+      },
+      {
+        "name": "05_release-acceptance_scenarios",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 3.918
+      },
+      {
+        "name": "05_release-acceptance_snapshot",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 0.584
+      },
+      {
+        "name": "05_release-component_contract",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 1.817
+      },
+      {
+        "name": "05_release-composite_contract",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 1.244
+      },
+      {
+        "name": "05_release-entity_contract",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 1.904
+      },
+      {
+        "name": "05_release-s2b_contract",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 1.523
+      },
+      {
+        "name": "05_release-s2c_contract",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 1.607
+      },
+      {
+        "name": "05_release-s2d_contract",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 1.576
+      },
+      {
+        "name": "05_release-scheduler_contract",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 1.565
+      },
+      {
+        "name": "05_release-time_contract",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 1.567
+      },
+      {
+        "name": "05_release-doc",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 0.491
+      },
+      {
+        "name": "06_bench_7000",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 0.527
+      },
+      {
+        "name": "07_bench_35000",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 0.738
+      },
+      {
+        "name": "08_scheduler_workers",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 1.312
+      },
+      {
+        "name": "09_clippy",
+        "status": "PASS",
+        "required": false,
+        "exit_code": 0,
+        "duration_s": 4.948
+      },
+      {
+        "name": "10_fmt",
+        "status": "PASS",
+        "required": false,
+        "exit_code": 0,
+        "duration_s": 0.819
+      },
+      {
+        "name": "11_python_version",
+        "status": "PASS",
+        "required": false,
+        "exit_code": 0,
+        "duration_s": 0.049
+      },
+      {
+        "name": "12_python_tests",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 2.1
+      },
+      {
+        "name": "py_demo_ledger",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 0.146
+      },
+      {
+        "name": "py_demo_materials",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 0.176
+      },
+      {
+        "name": "py_demo_exchange",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 0.178
+      },
+      {
+        "name": "py_demo_property",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 0.189
+      },
+      {
+        "name": "py_demo_contracts",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 0.204
+      },
+      {
+        "name": "py_demo_simulation",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 0.259
+      },
+      {
+        "name": "py_demo_audit",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 0.25
+      },
+      {
+        "name": "py_demo_save",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 0.577
+      }
+    ]
+  },
+  "archive": "native-check-20261228-220901-875194.zip",
+  "msrv": {
+    "rustc": "1.70.0",
+    "exit_code": 0,
+    "passed": 103,
+    "failed": 0,
+    "ignored": 1
+  },
+  "targeted": {
+    "passed": 8,
+    "failed": 0,
+    "ignored": 1
+  },
+  "ignored_helper": "wal::tests::fault_child (invoked explicitly by Windows process-stop tests)",
+  "process_stop_boundaries": [
+    "before append",
+    "before sync",
+    "after sync before apply",
+    "after ack",
+    "following torn header",
+    "following torn payload",
+    "following torn footer",
+    "incomplete checkpoint"
+  ],
+  "python_reference": 47,
+  "python_tools": 12,
+  "demos": 8,
+  "clippy_strict_exit": 0,
+  "fmt_exit": 0
+}

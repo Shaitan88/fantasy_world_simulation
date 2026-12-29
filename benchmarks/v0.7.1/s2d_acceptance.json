@@ -1,0 +1,364 @@
+{
+  "engine": "0.7.1",
+  "stage": "S2d",
+  "platform": "Windows x64 MSVC",
+  "rustc": "1.101.0",
+  "windows": {
+    "debug": {
+      "passed": 95,
+      "failed": 0,
+      "ignored": 0
+    },
+    "release": {
+      "passed": 95,
+      "failed": 0,
+      "ignored": 0
+    }
+  },
+  "native": {
+    "completed": true,
+    "success": true,
+    "steps": [
+      {
+        "name": "01_rustc_version",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 0.131
+      },
+      {
+        "name": "02_cargo_version",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 0.116
+      },
+      {
+        "name": "03_cargo_check",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 3.815
+      },
+      {
+        "name": "04_debug-build",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 10.717
+      },
+      {
+        "name": "04_debug-unit",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 2.489
+      },
+      {
+        "name": "04_debug-acceptance_r006",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 16.877
+      },
+      {
+        "name": "04_debug-acceptance_scenarios",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 11.163
+      },
+      {
+        "name": "04_debug-acceptance_snapshot",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 2.908
+      },
+      {
+        "name": "04_debug-component_contract",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 2.854
+      },
+      {
+        "name": "04_debug-composite_contract",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 4.523
+      },
+      {
+        "name": "04_debug-entity_contract",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 2.385
+      },
+      {
+        "name": "04_debug-s2b_contract",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 5.171
+      },
+      {
+        "name": "04_debug-s2c_contract",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 2.939
+      },
+      {
+        "name": "04_debug-s2d_contract",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 1.949
+      },
+      {
+        "name": "04_debug-scheduler_contract",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 2.691
+      },
+      {
+        "name": "04_debug-time_contract",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 2.326
+      },
+      {
+        "name": "04_debug-doc",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 0.456
+      },
+      {
+        "name": "05_release-build",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 15.294
+      },
+      {
+        "name": "05_release-unit",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 1.93
+      },
+      {
+        "name": "05_release-acceptance_r006",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 1.705
+      },
+      {
+        "name": "05_release-acceptance_scenarios",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 3.522
+      },
+      {
+        "name": "05_release-acceptance_snapshot",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 0.495
+      },
+      {
+        "name": "05_release-component_contract",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 1.522
+      },
+      {
+        "name": "05_release-composite_contract",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 1.55
+      },
+      {
+        "name": "05_release-entity_contract",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 1.515
+      },
+      {
+        "name": "05_release-s2b_contract",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 1.392
+      },
+      {
+        "name": "05_release-s2c_contract",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 1.506
+      },
+      {
+        "name": "05_release-s2d_contract",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 1.37
+      },
+      {
+        "name": "05_release-scheduler_contract",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 1.523
+      },
+      {
+        "name": "05_release-time_contract",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 1.375
+      },
+      {
+        "name": "05_release-doc",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 0.425
+      },
+      {
+        "name": "06_bench_7000",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 0.475
+      },
+      {
+        "name": "07_bench_35000",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 0.684
+      },
+      {
+        "name": "08_scheduler_workers",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 1.216
+      },
+      {
+        "name": "09_clippy",
+        "status": "PASS",
+        "required": false,
+        "exit_code": 0,
+        "duration_s": 4.166
+      },
+      {
+        "name": "10_fmt",
+        "status": "PASS",
+        "required": false,
+        "exit_code": 0,
+        "duration_s": 0.777
+      },
+      {
+        "name": "11_python_version",
+        "status": "PASS",
+        "required": false,
+        "exit_code": 0,
+        "duration_s": 0.039
+      },
+      {
+        "name": "12_python_tests",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 1.978
+      },
+      {
+        "name": "py_demo_ledger",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 0.16
+      },
+      {
+        "name": "py_demo_materials",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 0.223
+      },
+      {
+        "name": "py_demo_exchange",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 0.201
+      },
+      {
+        "name": "py_demo_property",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 0.175
+      },
+      {
+        "name": "py_demo_contracts",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 0.205
+      },
+      {
+        "name": "py_demo_simulation",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 0.232
+      },
+      {
+        "name": "py_demo_audit",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 0.199
+      },
+      {
+        "name": "py_demo_save",
+        "status": "PASS",
+        "required": true,
+        "exit_code": 0,
+        "duration_s": 0.436
+      }
+    ]
+  },
+  "archive": "native-check-20261228-212108-079738.zip",
+  "msrv": {
+    "rustc": "1.70.0",
+    "exit_code": 0,
+    "passed": 95,
+    "failed": 0,
+    "ignored": 0
+  },
+  "targeted": {
+    "passed": 6,
+    "failed": 0,
+    "ignored": 0
+  },
+  "python_reference": 47,
+  "python_tools": 12,
+  "demos": 8,
+  "clippy_strict_exit": 0,
+  "fmt_exit": 0
+}

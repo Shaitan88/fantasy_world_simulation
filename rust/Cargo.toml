@@ -1,0 +1,10 @@
+[package]
+name = "darkworld_kernel_probe"
+version = "0.7.1"
+edition = "2021"
+rust-version = "1.70"
+publish = false
+default-run = "darkworld_kernel_probe"
+
+[profile.release]
+overflow-checks = true

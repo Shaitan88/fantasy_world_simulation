@@ -1,0 +1,5 @@
+Rejected: insufficient funds
+Balances: {1: 780, 2: 60, 3: 140, 4: 10, 5: 90}
+Supply: {1: 980, 2: 100}
+Committed batches: 5 transactions: 6 postings: 16
+Audit: OK

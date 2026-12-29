@@ -1,0 +1,76 @@
+{
+  "host": {
+    "logical_cpus": 9,
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "processor": "",
+    "python": "3.12.16"
+  },
+  "memory": {
+    "after": {
+      "audit_s": 1.6184723019999865,
+      "automatic": 1000,
+      "cash": 3200,
+      "commit_s": 6.229129297999975,
+      "commits": 7000,
+      "commits_per_s": 1123.752560770818,
+      "cycles": 1000,
+      "digest": "adf7e4d1d80fe51b540924953c69f5971879ee0d322ea326b07a5839dd02c8ba",
+      "grain_kg": 1000,
+      "retired": 999,
+      "setup_s": 0.23420503699992423,
+      "stale_watch_noop": 1000,
+      "traced_current_bytes": 18989545,
+      "traced_peak_bytes": 20432164
+    },
+    "before": {
+      "audit_s": 1.6361245790000112,
+      "automatic": 1000,
+      "cash": 3200,
+      "commit_s": 5.840337707000003,
+      "commits": 7000,
+      "commits_per_s": 1198.5608283593037,
+      "cycles": 1000,
+      "digest": "adf7e4d1d80fe51b540924953c69f5971879ee0d322ea326b07a5839dd02c8ba",
+      "grain_kg": 1000,
+      "retired": 999,
+      "setup_s": 0.21917456900007437,
+      "stale_watch_noop": 1000,
+      "traced_current_bytes": 18988297,
+      "traced_peak_bytes": 20517840
+    }
+  },
+  "workloads": {
+    "1000": {
+      "after": {
+        "audit_s": 0.29099437400009265,
+        "commit_s": 0.9929915609999398,
+        "commits_per_s": 7049.405327222538,
+        "digest": "adf7e4d1d80fe51b540924953c69f5971879ee0d322ea326b07a5839dd02c8ba",
+        "setup_s": 0.06232356000009531
+      },
+      "before": {
+        "audit_s": 0.2568982940000524,
+        "commit_s": 0.9455468149999433,
+        "commits_per_s": 7403.123662365062,
+        "digest": "adf7e4d1d80fe51b540924953c69f5971879ee0d322ea326b07a5839dd02c8ba",
+        "setup_s": 0.060582966000083616
+      }
+    },
+    "5000": {
+      "after": {
+        "audit_s": 1.268062772999997,
+        "commit_s": 5.284091990999968,
+        "commits_per_s": 6623.654557795947,
+        "digest": "6e5878d30b6a8922e3788bc593150bf87310e045544ffbddf05e4d75a15c7eb9",
+        "setup_s": 0.34341357400001016
+      },
+      "before": {
+        "audit_s": 1.7164899389999846,
+        "commit_s": 5.4493859049999855,
+        "commits_per_s": 6422.742050234758,
+        "digest": "6e5878d30b6a8922e3788bc593150bf87310e045544ffbddf05e4d75a15c7eb9",
+        "setup_s": 0.351064635000057
+      }
+    }
+  }
+}

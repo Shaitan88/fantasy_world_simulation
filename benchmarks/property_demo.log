@@ -1,0 +1,21 @@
+Individualized: Сумеречный клинок owner/holder 2 2 ordinary stock 2
+Rejected generic consumption: physical item required operation
+Rejected generic move: physical item required operation
+Rejected generic reserve: physical item required operation
+Rejected duplicate item ID: duplicate property
+Rejected encumbered sale: encumbered
+Rejected owner cannot release creditor lien: unauthorized property action
+Rejected credit wrong account: title mismatch
+Rejected insufficient money: insufficient funds
+Rejected capacity: capacity
+Rejected fake custody change: physical item required operation
+Rejected stale property state: stale basis
+Sale Receipt(at=Instant(seconds=10), ids=(TxId(source=1, serial=10),), money_revision=6, material_revision=16) owner/holder 1 1 condition 8800 buyer/seller cash 55 45
+Land owner/holder/user Title(owner=3, holder=3, user=1, lien=None)
+Before loss: owner/holder/user/lien Title(owner=1, holder=3, user=3, lien=2)
+Rejected resurrect retired item: duplicate property
+Rejected trade retired title: retired property
+Rejected unrecorded reserved loss: insufficient available
+Forced loss: reserve remaining 1 ordinary blades remaining 1
+Retired item: Retirement(at=Instant(seconds=15), reason=<Loss.DESTROYED: 'destroyed'>) historical title: Title(owner=1, holder=3, user=3, lien=2)
+Material stock grams 2000 loss grams 4000 supply 100 audits OK

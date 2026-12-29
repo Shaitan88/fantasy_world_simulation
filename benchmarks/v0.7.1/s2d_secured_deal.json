@@ -1,0 +1,6374 @@
+{
+  "engine": "0.7.1",
+  "stage": "S2d",
+  "os": "Windows 11 x64 build 26300",
+  "cpu": "AMD64 Family 23 Model 113 Stepping 0",
+  "logical_cpus": 12,
+  "rustc": "1.101.0 (4fe83d837 2026-12-22)",
+  "profile": "release",
+  "command": "cargo run --release --offline --manifest-path rust/Cargo.toml --example secured_deal",
+  "workload": "same eight-operation secured loan and title transfer from a restored opening snapshot; same plan with a conflicting current event key",
+  "seed": null,
+  "workers": 1,
+  "warmups": 32,
+  "repetitions": 7,
+  "iterations_per_repetition": 128,
+  "layout": {
+    "opening_snapshot_bytes": 1989,
+    "committed_snapshot_bytes": 4269,
+    "prepared_inline_bytes": 1744,
+    "operations": 8
+  },
+  "memory": {
+    "sampled_peak_working_set_bytes": 6356992
+  },
+  "exit_code": 0,
+  "samples": [
+    {
+      "repeat": 1,
+      "iteration": 0,
+      "prepare_ns": 11500,
+      "commit_ns": 4400,
+      "reject_ns": 25100
+    },
+    {
+      "repeat": 1,
+      "iteration": 1,
+      "prepare_ns": 11100,
+      "commit_ns": 4700,
+      "reject_ns": 19400
+    },
+    {
+      "repeat": 1,
+      "iteration": 2,
+      "prepare_ns": 17800,
+      "commit_ns": 9400,
+      "reject_ns": 33100
+    },
+    {
+      "repeat": 1,
+      "iteration": 3,
+      "prepare_ns": 12000,
+      "commit_ns": 4900,
+      "reject_ns": 20500
+    },
+    {
+      "repeat": 1,
+      "iteration": 4,
+      "prepare_ns": 10800,
+      "commit_ns": 4300,
+      "reject_ns": 18600
+    },
+    {
+      "repeat": 1,
+      "iteration": 5,
+      "prepare_ns": 11600,
+      "commit_ns": 4100,
+      "reject_ns": 18300
+    },
+    {
+      "repeat": 1,
+      "iteration": 6,
+      "prepare_ns": 10900,
+      "commit_ns": 4300,
+      "reject_ns": 17600
+    },
+    {
+      "repeat": 1,
+      "iteration": 7,
+      "prepare_ns": 11200,
+      "commit_ns": 4000,
+      "reject_ns": 17600
+    },
+    {
+      "repeat": 1,
+      "iteration": 8,
+      "prepare_ns": 11600,
+      "commit_ns": 4000,
+      "reject_ns": 17700
+    },
+    {
+      "repeat": 1,
+      "iteration": 9,
+      "prepare_ns": 11100,
+      "commit_ns": 4200,
+      "reject_ns": 17200
+    },
+    {
+      "repeat": 1,
+      "iteration": 10,
+      "prepare_ns": 10900,
+      "commit_ns": 4000,
+      "reject_ns": 16700
+    },
+    {
+      "repeat": 1,
+      "iteration": 11,
+      "prepare_ns": 11300,
+      "commit_ns": 4200,
+      "reject_ns": 17200
+    },
+    {
+      "repeat": 1,
+      "iteration": 12,
+      "prepare_ns": 10900,
+      "commit_ns": 4100,
+      "reject_ns": 17000
+    },
+    {
+      "repeat": 1,
+      "iteration": 13,
+      "prepare_ns": 11100,
+      "commit_ns": 4200,
+      "reject_ns": 17100
+    },
+    {
+      "repeat": 1,
+      "iteration": 14,
+      "prepare_ns": 11300,
+      "commit_ns": 4100,
+      "reject_ns": 17600
+    },
+    {
+      "repeat": 1,
+      "iteration": 15,
+      "prepare_ns": 10800,
+      "commit_ns": 4100,
+      "reject_ns": 16800
+    },
+    {
+      "repeat": 1,
+      "iteration": 16,
+      "prepare_ns": 11000,
+      "commit_ns": 4100,
+      "reject_ns": 16800
+    },
+    {
+      "repeat": 1,
+      "iteration": 17,
+      "prepare_ns": 11800,
+      "commit_ns": 5400,
+      "reject_ns": 22700
+    },
+    {
+      "repeat": 1,
+      "iteration": 18,
+      "prepare_ns": 10800,
+      "commit_ns": 4200,
+      "reject_ns": 17300
+    },
+    {
+      "repeat": 1,
+      "iteration": 19,
+      "prepare_ns": 11000,
+      "commit_ns": 4300,
+      "reject_ns": 17400
+    },
+    {
+      "repeat": 1,
+      "iteration": 20,
+      "prepare_ns": 11700,
+      "commit_ns": 4300,
+      "reject_ns": 17900
+    },
+    {
+      "repeat": 1,
+      "iteration": 21,
+      "prepare_ns": 10800,
+      "commit_ns": 4100,
+      "reject_ns": 16900
+    },
+    {
+      "repeat": 1,
+      "iteration": 22,
+      "prepare_ns": 10800,
+      "commit_ns": 4000,
+      "reject_ns": 17000
+    },
+    {
+      "repeat": 1,
+      "iteration": 23,
+      "prepare_ns": 11400,
+      "commit_ns": 4000,
+      "reject_ns": 17800
+    },
+    {
+      "repeat": 1,
+      "iteration": 24,
+      "prepare_ns": 10600,
+      "commit_ns": 4100,
+      "reject_ns": 16700
+    },
+    {
+      "repeat": 1,
+      "iteration": 25,
+      "prepare_ns": 18800,
+      "commit_ns": 4300,
+      "reject_ns": 16900
+    },
+    {
+      "repeat": 1,
+      "iteration": 26,
+      "prepare_ns": 24400,
+      "commit_ns": 7500,
+      "reject_ns": 26600
+    },
+    {
+      "repeat": 1,
+      "iteration": 27,
+      "prepare_ns": 14700,
+      "commit_ns": 5400,
+      "reject_ns": 23700
+    },
+    {
+      "repeat": 1,
+      "iteration": 28,
+      "prepare_ns": 16000,
+      "commit_ns": 6100,
+      "reject_ns": 25200
+    },
+    {
+      "repeat": 1,
+      "iteration": 29,
+      "prepare_ns": 18400,
+      "commit_ns": 6900,
+      "reject_ns": 26400
+    },
+    {
+      "repeat": 1,
+      "iteration": 30,
+      "prepare_ns": 16800,
+      "commit_ns": 6600,
+      "reject_ns": 28900
+    },
+    {
+      "repeat": 1,
+      "iteration": 31,
+      "prepare_ns": 18400,
+      "commit_ns": 7100,
+      "reject_ns": 28500
+    },
+    {
+      "repeat": 1,
+      "iteration": 32,
+      "prepare_ns": 18700,
+      "commit_ns": 6500,
+      "reject_ns": 27600
+    },
+    {
+      "repeat": 1,
+      "iteration": 33,
+      "prepare_ns": 17000,
+      "commit_ns": 6700,
+      "reject_ns": 25700
+    },
+    {
+      "repeat": 1,
+      "iteration": 34,
+      "prepare_ns": 17800,
+      "commit_ns": 7300,
+      "reject_ns": 29000
+    },
+    {
+      "repeat": 1,
+      "iteration": 35,
+      "prepare_ns": 17200,
+      "commit_ns": 6500,
+      "reject_ns": 23100
+    },
+    {
+      "repeat": 1,
+      "iteration": 36,
+      "prepare_ns": 18400,
+      "commit_ns": 6900,
+      "reject_ns": 27700
+    },
+    {
+      "repeat": 1,
+      "iteration": 37,
+      "prepare_ns": 16500,
+      "commit_ns": 6500,
+      "reject_ns": 30400
+    },
+    {
+      "repeat": 1,
+      "iteration": 38,
+      "prepare_ns": 13500,
+      "commit_ns": 5300,
+      "reject_ns": 22000
+    },
+    {
+      "repeat": 1,
+      "iteration": 39,
+      "prepare_ns": 17000,
+      "commit_ns": 6800,
+      "reject_ns": 24900
+    },
+    {
+      "repeat": 1,
+      "iteration": 40,
+      "prepare_ns": 17900,
+      "commit_ns": 6500,
+      "reject_ns": 37900
+    },
+    {
+      "repeat": 1,
+      "iteration": 41,
+      "prepare_ns": 13400,
+      "commit_ns": 5800,
+      "reject_ns": 29900
+    },
+    {
+      "repeat": 1,
+      "iteration": 42,
+      "prepare_ns": 11100,
+      "commit_ns": 4300,
+      "reject_ns": 17600
+    },
+    {
+      "repeat": 1,
+      "iteration": 43,
+      "prepare_ns": 11000,
+      "commit_ns": 4100,
+      "reject_ns": 17200
+    },
+    {
+      "repeat": 1,
+      "iteration": 44,
+      "prepare_ns": 10900,
+      "commit_ns": 4100,
+      "reject_ns": 16500
+    },
+    {
+      "repeat": 1,
+      "iteration": 45,
+      "prepare_ns": 10700,
+      "commit_ns": 3900,
+      "reject_ns": 16600
+    },
+    {
+      "repeat": 1,
+      "iteration": 46,
+      "prepare_ns": 11300,
+      "commit_ns": 4200,
+      "reject_ns": 24300
+    },
+    {
+      "repeat": 1,
+      "iteration": 47,
+      "prepare_ns": 11300,
+      "commit_ns": 4000,
+      "reject_ns": 18600
+    },
+    {
+      "repeat": 1,
+      "iteration": 48,
+      "prepare_ns": 11800,
+      "commit_ns": 4200,
+      "reject_ns": 23900
+    },
+    {
+      "repeat": 1,
+      "iteration": 49,
+      "prepare_ns": 10600,
+      "commit_ns": 4100,
+      "reject_ns": 17000
+    },
+    {
+      "repeat": 1,
+      "iteration": 50,
+      "prepare_ns": 10700,
+      "commit_ns": 4100,
+      "reject_ns": 16800
+    },
+    {
+      "repeat": 1,
+      "iteration": 51,
+      "prepare_ns": 10600,
+      "commit_ns": 4300,
+      "reject_ns": 16500
+    },
+    {
+      "repeat": 1,
+      "iteration": 52,
+      "prepare_ns": 11600,
+      "commit_ns": 4400,
+      "reject_ns": 22200
+    },
+    {
+      "repeat": 1,
+      "iteration": 53,
+      "prepare_ns": 10700,
+      "commit_ns": 3900,
+      "reject_ns": 16800
+    },
+    {
+      "repeat": 1,
+      "iteration": 54,
+      "prepare_ns": 10800,
+      "commit_ns": 4000,
+      "reject_ns": 16500
+    },
+    {
+      "repeat": 1,
+      "iteration": 55,
+      "prepare_ns": 10500,
+      "commit_ns": 4100,
+      "reject_ns": 16600
+    },
+    {
+      "repeat": 1,
+      "iteration": 56,
+      "prepare_ns": 10600,
+      "commit_ns": 4100,
+      "reject_ns": 17000
+    },
+    {
+      "repeat": 1,
+      "iteration": 57,
+      "prepare_ns": 10800,
+      "commit_ns": 4100,
+      "reject_ns": 16900
+    },
+    {
+      "repeat": 1,
+      "iteration": 58,
+      "prepare_ns": 10500,
+      "commit_ns": 4100,
+      "reject_ns": 16400
+    },
+    {
+      "repeat": 1,
+      "iteration": 59,
+      "prepare_ns": 11100,
+      "commit_ns": 3900,
+      "reject_ns": 16600
+    },
+    {
+      "repeat": 1,
+      "iteration": 60,
+      "prepare_ns": 10600,
+      "commit_ns": 3900,
+      "reject_ns": 16800
+    },
+    {
+      "repeat": 1,
+      "iteration": 61,
+      "prepare_ns": 10900,
+      "commit_ns": 4200,
+      "reject_ns": 17600
+    },
+    {
+      "repeat": 1,
+      "iteration": 62,
+      "prepare_ns": 11100,
+      "commit_ns": 4000,
+      "reject_ns": 17300
+    },
+    {
+      "repeat": 1,
+      "iteration": 63,
+      "prepare_ns": 10900,
+      "commit_ns": 4200,
+      "reject_ns": 16300
+    },
+    {
+      "repeat": 1,
+      "iteration": 64,
+      "prepare_ns": 16300,
+      "commit_ns": 7100,
+      "reject_ns": 32000
+    },
+    {
+      "repeat": 1,
+      "iteration": 65,
+      "prepare_ns": 14300,
+      "commit_ns": 5200,
+      "reject_ns": 22400
+    },
+    {
+      "repeat": 1,
+      "iteration": 66,
+      "prepare_ns": 14600,
+      "commit_ns": 5200,
+      "reject_ns": 21600
+    },
+    {
+      "repeat": 1,
+      "iteration": 67,
+      "prepare_ns": 14700,
+      "commit_ns": 5400,
+      "reject_ns": 22100
+    },
+    {
+      "repeat": 1,
+      "iteration": 68,
+      "prepare_ns": 16100,
+      "commit_ns": 5900,
+      "reject_ns": 24200
+    },
+    {
+      "repeat": 1,
+      "iteration": 69,
+      "prepare_ns": 16200,
+      "commit_ns": 6100,
+      "reject_ns": 24500
+    },
+    {
+      "repeat": 1,
+      "iteration": 70,
+      "prepare_ns": 16300,
+      "commit_ns": 6100,
+      "reject_ns": 25300
+    },
+    {
+      "repeat": 1,
+      "iteration": 71,
+      "prepare_ns": 16200,
+      "commit_ns": 5900,
+      "reject_ns": 25400
+    },
+    {
+      "repeat": 1,
+      "iteration": 72,
+      "prepare_ns": 16300,
+      "commit_ns": 5900,
+      "reject_ns": 25000
+    },
+    {
+      "repeat": 1,
+      "iteration": 73,
+      "prepare_ns": 16500,
+      "commit_ns": 6000,
+      "reject_ns": 25200
+    },
+    {
+      "repeat": 1,
+      "iteration": 74,
+      "prepare_ns": 16600,
+      "commit_ns": 6000,
+      "reject_ns": 24500
+    },
+    {
+      "repeat": 1,
+      "iteration": 75,
+      "prepare_ns": 16600,
+      "commit_ns": 5900,
+      "reject_ns": 24500
+    },
+    {
+      "repeat": 1,
+      "iteration": 76,
+      "prepare_ns": 16600,
+      "commit_ns": 5800,
+      "reject_ns": 25300
+    },
+    {
+      "repeat": 1,
+      "iteration": 77,
+      "prepare_ns": 27600,
+      "commit_ns": 6300,
+      "reject_ns": 25500
+    },
+    {
+      "repeat": 1,
+      "iteration": 78,
+      "prepare_ns": 17200,
+      "commit_ns": 6100,
+      "reject_ns": 26500
+    },
+    {
+      "repeat": 1,
+      "iteration": 79,
+      "prepare_ns": 17200,
+      "commit_ns": 6100,
+      "reject_ns": 25800
+    },
+    {
+      "repeat": 1,
+      "iteration": 80,
+      "prepare_ns": 17200,
+      "commit_ns": 6300,
+      "reject_ns": 25400
+    },
+    {
+      "repeat": 1,
+      "iteration": 81,
+      "prepare_ns": 17200,
+      "commit_ns": 6300,
+      "reject_ns": 25700
+    },
+    {
+      "repeat": 1,
+      "iteration": 82,
+      "prepare_ns": 16600,
+      "commit_ns": 6100,
+      "reject_ns": 26100
+    },
+    {
+      "repeat": 1,
+      "iteration": 83,
+      "prepare_ns": 16700,
+      "commit_ns": 6000,
+      "reject_ns": 25500
+    },
+    {
+      "repeat": 1,
+      "iteration": 84,
+      "prepare_ns": 16900,
+      "commit_ns": 5900,
+      "reject_ns": 25100
+    },
+    {
+      "repeat": 1,
+      "iteration": 85,
+      "prepare_ns": 18000,
+      "commit_ns": 6400,
+      "reject_ns": 26200
+    },
+    {
+      "repeat": 1,
+      "iteration": 86,
+      "prepare_ns": 17600,
+      "commit_ns": 6200,
+      "reject_ns": 25500
+    },
+    {
+      "repeat": 1,
+      "iteration": 87,
+      "prepare_ns": 16900,
+      "commit_ns": 6200,
+      "reject_ns": 25300
+    },
+    {
+      "repeat": 1,
+      "iteration": 88,
+      "prepare_ns": 17700,
+      "commit_ns": 6200,
+      "reject_ns": 27100
+    },
+    {
+      "repeat": 1,
+      "iteration": 89,
+      "prepare_ns": 13800,
+      "commit_ns": 5200,
+      "reject_ns": 23300
+    },
+    {
+      "repeat": 1,
+      "iteration": 90,
+      "prepare_ns": 13500,
+      "commit_ns": 4700,
+      "reject_ns": 19800
+    },
+    {
+      "repeat": 1,
+      "iteration": 91,
+      "prepare_ns": 15900,
+      "commit_ns": 5400,
+      "reject_ns": 22500
+    },
+    {
+      "repeat": 1,
+      "iteration": 92,
+      "prepare_ns": 15400,
+      "commit_ns": 6100,
+      "reject_ns": 25100
+    },
+    {
+      "repeat": 1,
+      "iteration": 93,
+      "prepare_ns": 15400,
+      "commit_ns": 6100,
+      "reject_ns": 24100
+    },
+    {
+      "repeat": 1,
+      "iteration": 94,
+      "prepare_ns": 17700,
+      "commit_ns": 5900,
+      "reject_ns": 25000
+    },
+    {
+      "repeat": 1,
+      "iteration": 95,
+      "prepare_ns": 15500,
+      "commit_ns": 5800,
+      "reject_ns": 25400
+    },
+    {
+      "repeat": 1,
+      "iteration": 96,
+      "prepare_ns": 16300,
+      "commit_ns": 6000,
+      "reject_ns": 26200
+    },
+    {
+      "repeat": 1,
+      "iteration": 97,
+      "prepare_ns": 11200,
+      "commit_ns": 4400,
+      "reject_ns": 18900
+    },
+    {
+      "repeat": 1,
+      "iteration": 98,
+      "prepare_ns": 10800,
+      "commit_ns": 4100,
+      "reject_ns": 16400
+    },
+    {
+      "repeat": 1,
+      "iteration": 99,
+      "prepare_ns": 15600,
+      "commit_ns": 5600,
+      "reject_ns": 18600
+    },
+    {
+      "repeat": 1,
+      "iteration": 100,
+      "prepare_ns": 15200,
+      "commit_ns": 5900,
+      "reject_ns": 26700
+    },
+    {
+      "repeat": 1,
+      "iteration": 101,
+      "prepare_ns": 16100,
+      "commit_ns": 6000,
+      "reject_ns": 22800
+    },
+    {
+      "repeat": 1,
+      "iteration": 102,
+      "prepare_ns": 14300,
+      "commit_ns": 5200,
+      "reject_ns": 21000
+    },
+    {
+      "repeat": 1,
+      "iteration": 103,
+      "prepare_ns": 14900,
+      "commit_ns": 5100,
+      "reject_ns": 22300
+    },
+    {
+      "repeat": 1,
+      "iteration": 104,
+      "prepare_ns": 15500,
+      "commit_ns": 5700,
+      "reject_ns": 22400
+    },
+    {
+      "repeat": 1,
+      "iteration": 105,
+      "prepare_ns": 16500,
+      "commit_ns": 7800,
+      "reject_ns": 32500
+    },
+    {
+      "repeat": 1,
+      "iteration": 106,
+      "prepare_ns": 16000,
+      "commit_ns": 5900,
+      "reject_ns": 25300
+    },
+    {
+      "repeat": 1,
+      "iteration": 107,
+      "prepare_ns": 16900,
+      "commit_ns": 5800,
+      "reject_ns": 24300
+    },
+    {
+      "repeat": 1,
+      "iteration": 108,
+      "prepare_ns": 15800,
+      "commit_ns": 5400,
+      "reject_ns": 24900
+    },
+    {
+      "repeat": 1,
+      "iteration": 109,
+      "prepare_ns": 17000,
+      "commit_ns": 6100,
+      "reject_ns": 25800
+    },
+    {
+      "repeat": 1,
+      "iteration": 110,
+      "prepare_ns": 15600,
+      "commit_ns": 5700,
+      "reject_ns": 23900
+    },
+    {
+      "repeat": 1,
+      "iteration": 111,
+      "prepare_ns": 16800,
+      "commit_ns": 6000,
+      "reject_ns": 25400
+    },
+    {
+      "repeat": 1,
+      "iteration": 112,
+      "prepare_ns": 18100,
+      "commit_ns": 5700,
+      "reject_ns": 26000
+    },
+    {
+      "repeat": 1,
+      "iteration": 113,
+      "prepare_ns": 16100,
+      "commit_ns": 5700,
+      "reject_ns": 24100
+    },
+    {
+      "repeat": 1,
+      "iteration": 114,
+      "prepare_ns": 16000,
+      "commit_ns": 5300,
+      "reject_ns": 24100
+    },
+    {
+      "repeat": 1,
+      "iteration": 115,
+      "prepare_ns": 19500,
+      "commit_ns": 6600,
+      "reject_ns": 21200
+    },
+    {
+      "repeat": 1,
+      "iteration": 116,
+      "prepare_ns": 10600,
+      "commit_ns": 4100,
+      "reject_ns": 18100
+    },
+    {
+      "repeat": 1,
+      "iteration": 117,
+      "prepare_ns": 10500,
+      "commit_ns": 4000,
+      "reject_ns": 16500
+    },
+    {
+      "repeat": 1,
+      "iteration": 118,
+      "prepare_ns": 10900,
+      "commit_ns": 4000,
+      "reject_ns": 16200
+    },
+    {
+      "repeat": 1,
+      "iteration": 119,
+      "prepare_ns": 10700,
+      "commit_ns": 4000,
+      "reject_ns": 16900
+    },
+    {
+      "repeat": 1,
+      "iteration": 120,
+      "prepare_ns": 10600,
+      "commit_ns": 3900,
+      "reject_ns": 16700
+    },
+    {
+      "repeat": 1,
+      "iteration": 121,
+      "prepare_ns": 11000,
+      "commit_ns": 4000,
+      "reject_ns": 17100
+    },
+    {
+      "repeat": 1,
+      "iteration": 122,
+      "prepare_ns": 10700,
+      "commit_ns": 3800,
+      "reject_ns": 17100
+    },
+    {
+      "repeat": 1,
+      "iteration": 123,
+      "prepare_ns": 10600,
+      "commit_ns": 3700,
+      "reject_ns": 16400
+    },
+    {
+      "repeat": 1,
+      "iteration": 124,
+      "prepare_ns": 11400,
+      "commit_ns": 4000,
+      "reject_ns": 16600
+    },
+    {
+      "repeat": 1,
+      "iteration": 125,
+      "prepare_ns": 10500,
+      "commit_ns": 4000,
+      "reject_ns": 16700
+    },
+    {
+      "repeat": 1,
+      "iteration": 126,
+      "prepare_ns": 11400,
+      "commit_ns": 4000,
+      "reject_ns": 16700
+    },
+    {
+      "repeat": 1,
+      "iteration": 127,
+      "prepare_ns": 10300,
+      "commit_ns": 3900,
+      "reject_ns": 16500
+    },
+    {
+      "repeat": 2,
+      "iteration": 0,
+      "prepare_ns": 21900,
+      "commit_ns": 4200,
+      "reject_ns": 16400
+    },
+    {
+      "repeat": 2,
+      "iteration": 1,
+      "prepare_ns": 10500,
+      "commit_ns": 3900,
+      "reject_ns": 17700
+    },
+    {
+      "repeat": 2,
+      "iteration": 2,
+      "prepare_ns": 10400,
+      "commit_ns": 4000,
+      "reject_ns": 16600
+    },
+    {
+      "repeat": 2,
+      "iteration": 3,
+      "prepare_ns": 10300,
+      "commit_ns": 3800,
+      "reject_ns": 16100
+    },
+    {
+      "repeat": 2,
+      "iteration": 4,
+      "prepare_ns": 10900,
+      "commit_ns": 4400,
+      "reject_ns": 21200
+    },
+    {
+      "repeat": 2,
+      "iteration": 5,
+      "prepare_ns": 10600,
+      "commit_ns": 3900,
+      "reject_ns": 16000
+    },
+    {
+      "repeat": 2,
+      "iteration": 6,
+      "prepare_ns": 10600,
+      "commit_ns": 3800,
+      "reject_ns": 16100
+    },
+    {
+      "repeat": 2,
+      "iteration": 7,
+      "prepare_ns": 11600,
+      "commit_ns": 5700,
+      "reject_ns": 29900
+    },
+    {
+      "repeat": 2,
+      "iteration": 8,
+      "prepare_ns": 10600,
+      "commit_ns": 4200,
+      "reject_ns": 17100
+    },
+    {
+      "repeat": 2,
+      "iteration": 9,
+      "prepare_ns": 11100,
+      "commit_ns": 4700,
+      "reject_ns": 28800
+    },
+    {
+      "repeat": 2,
+      "iteration": 10,
+      "prepare_ns": 10300,
+      "commit_ns": 3900,
+      "reject_ns": 16500
+    },
+    {
+      "repeat": 2,
+      "iteration": 11,
+      "prepare_ns": 10600,
+      "commit_ns": 4000,
+      "reject_ns": 16400
+    },
+    {
+      "repeat": 2,
+      "iteration": 12,
+      "prepare_ns": 10500,
+      "commit_ns": 3900,
+      "reject_ns": 16700
+    },
+    {
+      "repeat": 2,
+      "iteration": 13,
+      "prepare_ns": 10700,
+      "commit_ns": 4000,
+      "reject_ns": 16600
+    },
+    {
+      "repeat": 2,
+      "iteration": 14,
+      "prepare_ns": 10600,
+      "commit_ns": 4000,
+      "reject_ns": 16300
+    },
+    {
+      "repeat": 2,
+      "iteration": 15,
+      "prepare_ns": 10400,
+      "commit_ns": 4000,
+      "reject_ns": 16200
+    },
+    {
+      "repeat": 2,
+      "iteration": 16,
+      "prepare_ns": 10700,
+      "commit_ns": 4100,
+      "reject_ns": 16300
+    },
+    {
+      "repeat": 2,
+      "iteration": 17,
+      "prepare_ns": 10500,
+      "commit_ns": 3900,
+      "reject_ns": 17700
+    },
+    {
+      "repeat": 2,
+      "iteration": 18,
+      "prepare_ns": 10400,
+      "commit_ns": 4000,
+      "reject_ns": 16600
+    },
+    {
+      "repeat": 2,
+      "iteration": 19,
+      "prepare_ns": 10500,
+      "commit_ns": 3800,
+      "reject_ns": 16300
+    },
+    {
+      "repeat": 2,
+      "iteration": 20,
+      "prepare_ns": 10500,
+      "commit_ns": 4100,
+      "reject_ns": 17000
+    },
+    {
+      "repeat": 2,
+      "iteration": 21,
+      "prepare_ns": 16900,
+      "commit_ns": 7100,
+      "reject_ns": 38200
+    },
+    {
+      "repeat": 2,
+      "iteration": 22,
+      "prepare_ns": 15600,
+      "commit_ns": 6000,
+      "reject_ns": 26000
+    },
+    {
+      "repeat": 2,
+      "iteration": 23,
+      "prepare_ns": 16500,
+      "commit_ns": 5700,
+      "reject_ns": 25600
+    },
+    {
+      "repeat": 2,
+      "iteration": 24,
+      "prepare_ns": 17800,
+      "commit_ns": 6100,
+      "reject_ns": 26300
+    },
+    {
+      "repeat": 2,
+      "iteration": 25,
+      "prepare_ns": 10700,
+      "commit_ns": 4500,
+      "reject_ns": 18700
+    },
+    {
+      "repeat": 2,
+      "iteration": 26,
+      "prepare_ns": 10500,
+      "commit_ns": 4000,
+      "reject_ns": 16300
+    },
+    {
+      "repeat": 2,
+      "iteration": 27,
+      "prepare_ns": 10900,
+      "commit_ns": 4400,
+      "reject_ns": 20500
+    },
+    {
+      "repeat": 2,
+      "iteration": 28,
+      "prepare_ns": 10500,
+      "commit_ns": 4100,
+      "reject_ns": 17900
+    },
+    {
+      "repeat": 2,
+      "iteration": 29,
+      "prepare_ns": 10400,
+      "commit_ns": 3900,
+      "reject_ns": 15900
+    },
+    {
+      "repeat": 2,
+      "iteration": 30,
+      "prepare_ns": 10800,
+      "commit_ns": 3900,
+      "reject_ns": 16700
+    },
+    {
+      "repeat": 2,
+      "iteration": 31,
+      "prepare_ns": 10300,
+      "commit_ns": 3900,
+      "reject_ns": 16200
+    },
+    {
+      "repeat": 2,
+      "iteration": 32,
+      "prepare_ns": 10800,
+      "commit_ns": 4300,
+      "reject_ns": 18400
+    },
+    {
+      "repeat": 2,
+      "iteration": 33,
+      "prepare_ns": 11300,
+      "commit_ns": 4300,
+      "reject_ns": 20200
+    },
+    {
+      "repeat": 2,
+      "iteration": 34,
+      "prepare_ns": 10700,
+      "commit_ns": 3800,
+      "reject_ns": 16600
+    },
+    {
+      "repeat": 2,
+      "iteration": 35,
+      "prepare_ns": 10800,
+      "commit_ns": 4200,
+      "reject_ns": 18600
+    },
+    {
+      "repeat": 2,
+      "iteration": 36,
+      "prepare_ns": 10200,
+      "commit_ns": 4000,
+      "reject_ns": 16400
+    },
+    {
+      "repeat": 2,
+      "iteration": 37,
+      "prepare_ns": 10900,
+      "commit_ns": 4200,
+      "reject_ns": 20300
+    },
+    {
+      "repeat": 2,
+      "iteration": 38,
+      "prepare_ns": 10500,
+      "commit_ns": 3900,
+      "reject_ns": 16300
+    },
+    {
+      "repeat": 2,
+      "iteration": 39,
+      "prepare_ns": 10900,
+      "commit_ns": 4000,
+      "reject_ns": 21300
+    },
+    {
+      "repeat": 2,
+      "iteration": 40,
+      "prepare_ns": 10400,
+      "commit_ns": 3900,
+      "reject_ns": 16900
+    },
+    {
+      "repeat": 2,
+      "iteration": 41,
+      "prepare_ns": 10600,
+      "commit_ns": 4000,
+      "reject_ns": 18700
+    },
+    {
+      "repeat": 2,
+      "iteration": 42,
+      "prepare_ns": 13500,
+      "commit_ns": 5300,
+      "reject_ns": 25700
+    },
+    {
+      "repeat": 2,
+      "iteration": 43,
+      "prepare_ns": 10300,
+      "commit_ns": 3900,
+      "reject_ns": 16700
+    },
+    {
+      "repeat": 2,
+      "iteration": 44,
+      "prepare_ns": 11100,
+      "commit_ns": 3800,
+      "reject_ns": 16400
+    },
+    {
+      "repeat": 2,
+      "iteration": 45,
+      "prepare_ns": 10200,
+      "commit_ns": 3700,
+      "reject_ns": 15900
+    },
+    {
+      "repeat": 2,
+      "iteration": 46,
+      "prepare_ns": 10300,
+      "commit_ns": 3800,
+      "reject_ns": 16400
+    },
+    {
+      "repeat": 2,
+      "iteration": 47,
+      "prepare_ns": 13700,
+      "commit_ns": 5300,
+      "reject_ns": 17500
+    },
+    {
+      "repeat": 2,
+      "iteration": 48,
+      "prepare_ns": 10400,
+      "commit_ns": 4100,
+      "reject_ns": 17200
+    },
+    {
+      "repeat": 2,
+      "iteration": 49,
+      "prepare_ns": 16400,
+      "commit_ns": 6400,
+      "reject_ns": 27100
+    },
+    {
+      "repeat": 2,
+      "iteration": 50,
+      "prepare_ns": 18000,
+      "commit_ns": 7100,
+      "reject_ns": 32900
+    },
+    {
+      "repeat": 2,
+      "iteration": 51,
+      "prepare_ns": 16800,
+      "commit_ns": 6500,
+      "reject_ns": 28300
+    },
+    {
+      "repeat": 2,
+      "iteration": 52,
+      "prepare_ns": 10800,
+      "commit_ns": 4600,
+      "reject_ns": 19300
+    },
+    {
+      "repeat": 2,
+      "iteration": 53,
+      "prepare_ns": 10600,
+      "commit_ns": 3900,
+      "reject_ns": 16900
+    },
+    {
+      "repeat": 2,
+      "iteration": 54,
+      "prepare_ns": 10400,
+      "commit_ns": 3900,
+      "reject_ns": 17400
+    },
+    {
+      "repeat": 2,
+      "iteration": 55,
+      "prepare_ns": 10900,
+      "commit_ns": 4200,
+      "reject_ns": 23100
+    },
+    {
+      "repeat": 2,
+      "iteration": 56,
+      "prepare_ns": 10400,
+      "commit_ns": 4200,
+      "reject_ns": 19100
+    },
+    {
+      "repeat": 2,
+      "iteration": 57,
+      "prepare_ns": 10600,
+      "commit_ns": 3700,
+      "reject_ns": 17600
+    },
+    {
+      "repeat": 2,
+      "iteration": 58,
+      "prepare_ns": 10200,
+      "commit_ns": 3800,
+      "reject_ns": 16000
+    },
+    {
+      "repeat": 2,
+      "iteration": 59,
+      "prepare_ns": 10500,
+      "commit_ns": 4000,
+      "reject_ns": 25700
+    },
+    {
+      "repeat": 2,
+      "iteration": 60,
+      "prepare_ns": 10300,
+      "commit_ns": 3800,
+      "reject_ns": 17000
+    },
+    {
+      "repeat": 2,
+      "iteration": 61,
+      "prepare_ns": 11400,
+      "commit_ns": 4200,
+      "reject_ns": 23800
+    },
+    {
+      "repeat": 2,
+      "iteration": 62,
+      "prepare_ns": 10800,
+      "commit_ns": 4300,
+      "reject_ns": 21300
+    },
+    {
+      "repeat": 2,
+      "iteration": 63,
+      "prepare_ns": 10500,
+      "commit_ns": 3800,
+      "reject_ns": 16300
+    },
+    {
+      "repeat": 2,
+      "iteration": 64,
+      "prepare_ns": 10500,
+      "commit_ns": 3900,
+      "reject_ns": 18600
+    },
+    {
+      "repeat": 2,
+      "iteration": 65,
+      "prepare_ns": 10600,
+      "commit_ns": 4000,
+      "reject_ns": 16700
+    },
+    {
+      "repeat": 2,
+      "iteration": 66,
+      "prepare_ns": 10200,
+      "commit_ns": 3900,
+      "reject_ns": 15800
+    },
+    {
+      "repeat": 2,
+      "iteration": 67,
+      "prepare_ns": 10300,
+      "commit_ns": 3800,
+      "reject_ns": 16400
+    },
+    {
+      "repeat": 2,
+      "iteration": 68,
+      "prepare_ns": 10300,
+      "commit_ns": 3800,
+      "reject_ns": 16200
+    },
+    {
+      "repeat": 2,
+      "iteration": 69,
+      "prepare_ns": 10100,
+      "commit_ns": 3700,
+      "reject_ns": 15900
+    },
+    {
+      "repeat": 2,
+      "iteration": 70,
+      "prepare_ns": 10200,
+      "commit_ns": 3800,
+      "reject_ns": 15600
+    },
+    {
+      "repeat": 2,
+      "iteration": 71,
+      "prepare_ns": 10500,
+      "commit_ns": 4100,
+      "reject_ns": 19300
+    },
+    {
+      "repeat": 2,
+      "iteration": 72,
+      "prepare_ns": 10300,
+      "commit_ns": 3800,
+      "reject_ns": 15700
+    },
+    {
+      "repeat": 2,
+      "iteration": 73,
+      "prepare_ns": 10300,
+      "commit_ns": 3900,
+      "reject_ns": 16500
+    },
+    {
+      "repeat": 2,
+      "iteration": 74,
+      "prepare_ns": 10600,
+      "commit_ns": 4400,
+      "reject_ns": 19700
+    },
+    {
+      "repeat": 2,
+      "iteration": 75,
+      "prepare_ns": 10400,
+      "commit_ns": 3900,
+      "reject_ns": 16400
+    },
+    {
+      "repeat": 2,
+      "iteration": 76,
+      "prepare_ns": 10500,
+      "commit_ns": 4200,
+      "reject_ns": 21700
+    },
+    {
+      "repeat": 2,
+      "iteration": 77,
+      "prepare_ns": 10500,
+      "commit_ns": 3900,
+      "reject_ns": 17700
+    },
+    {
+      "repeat": 2,
+      "iteration": 78,
+      "prepare_ns": 10400,
+      "commit_ns": 3800,
+      "reject_ns": 15900
+    },
+    {
+      "repeat": 2,
+      "iteration": 79,
+      "prepare_ns": 10500,
+      "commit_ns": 3600,
+      "reject_ns": 16500
+    },
+    {
+      "repeat": 2,
+      "iteration": 80,
+      "prepare_ns": 10300,
+      "commit_ns": 3800,
+      "reject_ns": 16200
+    },
+    {
+      "repeat": 2,
+      "iteration": 81,
+      "prepare_ns": 10600,
+      "commit_ns": 4200,
+      "reject_ns": 17600
+    },
+    {
+      "repeat": 2,
+      "iteration": 82,
+      "prepare_ns": 11100,
+      "commit_ns": 4500,
+      "reject_ns": 23600
+    },
+    {
+      "repeat": 2,
+      "iteration": 83,
+      "prepare_ns": 10300,
+      "commit_ns": 3800,
+      "reject_ns": 16600
+    },
+    {
+      "repeat": 2,
+      "iteration": 84,
+      "prepare_ns": 10200,
+      "commit_ns": 4000,
+      "reject_ns": 16700
+    },
+    {
+      "repeat": 2,
+      "iteration": 85,
+      "prepare_ns": 10300,
+      "commit_ns": 3700,
+      "reject_ns": 16600
+    },
+    {
+      "repeat": 2,
+      "iteration": 86,
+      "prepare_ns": 10300,
+      "commit_ns": 3700,
+      "reject_ns": 15900
+    },
+    {
+      "repeat": 2,
+      "iteration": 87,
+      "prepare_ns": 10400,
+      "commit_ns": 3800,
+      "reject_ns": 16400
+    },
+    {
+      "repeat": 2,
+      "iteration": 88,
+      "prepare_ns": 10300,
+      "commit_ns": 3800,
+      "reject_ns": 16000
+    },
+    {
+      "repeat": 2,
+      "iteration": 89,
+      "prepare_ns": 10300,
+      "commit_ns": 3900,
+      "reject_ns": 16800
+    },
+    {
+      "repeat": 2,
+      "iteration": 90,
+      "prepare_ns": 10400,
+      "commit_ns": 4200,
+      "reject_ns": 17200
+    },
+    {
+      "repeat": 2,
+      "iteration": 91,
+      "prepare_ns": 10600,
+      "commit_ns": 3900,
+      "reject_ns": 18900
+    },
+    {
+      "repeat": 2,
+      "iteration": 92,
+      "prepare_ns": 13200,
+      "commit_ns": 5500,
+      "reject_ns": 16600
+    },
+    {
+      "repeat": 2,
+      "iteration": 93,
+      "prepare_ns": 14600,
+      "commit_ns": 5300,
+      "reject_ns": 22700
+    },
+    {
+      "repeat": 2,
+      "iteration": 94,
+      "prepare_ns": 15800,
+      "commit_ns": 5300,
+      "reject_ns": 27700
+    },
+    {
+      "repeat": 2,
+      "iteration": 95,
+      "prepare_ns": 14700,
+      "commit_ns": 5400,
+      "reject_ns": 23000
+    },
+    {
+      "repeat": 2,
+      "iteration": 96,
+      "prepare_ns": 15100,
+      "commit_ns": 6000,
+      "reject_ns": 24000
+    },
+    {
+      "repeat": 2,
+      "iteration": 97,
+      "prepare_ns": 15400,
+      "commit_ns": 5500,
+      "reject_ns": 23800
+    },
+    {
+      "repeat": 2,
+      "iteration": 98,
+      "prepare_ns": 16100,
+      "commit_ns": 5800,
+      "reject_ns": 23400
+    },
+    {
+      "repeat": 2,
+      "iteration": 99,
+      "prepare_ns": 17000,
+      "commit_ns": 6100,
+      "reject_ns": 26200
+    },
+    {
+      "repeat": 2,
+      "iteration": 100,
+      "prepare_ns": 15900,
+      "commit_ns": 5400,
+      "reject_ns": 31000
+    },
+    {
+      "repeat": 2,
+      "iteration": 101,
+      "prepare_ns": 10900,
+      "commit_ns": 4900,
+      "reject_ns": 22400
+    },
+    {
+      "repeat": 2,
+      "iteration": 102,
+      "prepare_ns": 10300,
+      "commit_ns": 4100,
+      "reject_ns": 17300
+    },
+    {
+      "repeat": 2,
+      "iteration": 103,
+      "prepare_ns": 11100,
+      "commit_ns": 3900,
+      "reject_ns": 21500
+    },
+    {
+      "repeat": 2,
+      "iteration": 104,
+      "prepare_ns": 10400,
+      "commit_ns": 4100,
+      "reject_ns": 18600
+    },
+    {
+      "repeat": 2,
+      "iteration": 105,
+      "prepare_ns": 10200,
+      "commit_ns": 3600,
+      "reject_ns": 16400
+    },
+    {
+      "repeat": 2,
+      "iteration": 106,
+      "prepare_ns": 10200,
+      "commit_ns": 4100,
+      "reject_ns": 15900
+    },
+    {
+      "repeat": 2,
+      "iteration": 107,
+      "prepare_ns": 10800,
+      "commit_ns": 4100,
+      "reject_ns": 17800
+    },
+    {
+      "repeat": 2,
+      "iteration": 108,
+      "prepare_ns": 10300,
+      "commit_ns": 4100,
+      "reject_ns": 17200
+    },
+    {
+      "repeat": 2,
+      "iteration": 109,
+      "prepare_ns": 11100,
+      "commit_ns": 4100,
+      "reject_ns": 20500
+    },
+    {
+      "repeat": 2,
+      "iteration": 110,
+      "prepare_ns": 10800,
+      "commit_ns": 4200,
+      "reject_ns": 20600
+    },
+    {
+      "repeat": 2,
+      "iteration": 111,
+      "prepare_ns": 10500,
+      "commit_ns": 3600,
+      "reject_ns": 16300
+    },
+    {
+      "repeat": 2,
+      "iteration": 112,
+      "prepare_ns": 11100,
+      "commit_ns": 4300,
+      "reject_ns": 25300
+    },
+    {
+      "repeat": 2,
+      "iteration": 113,
+      "prepare_ns": 10600,
+      "commit_ns": 4000,
+      "reject_ns": 16500
+    },
+    {
+      "repeat": 2,
+      "iteration": 114,
+      "prepare_ns": 10400,
+      "commit_ns": 4100,
+      "reject_ns": 16700
+    },
+    {
+      "repeat": 2,
+      "iteration": 115,
+      "prepare_ns": 10800,
+      "commit_ns": 4000,
+      "reject_ns": 21700
+    },
+    {
+      "repeat": 2,
+      "iteration": 116,
+      "prepare_ns": 10700,
+      "commit_ns": 4500,
+      "reject_ns": 16200
+    },
+    {
+      "repeat": 2,
+      "iteration": 117,
+      "prepare_ns": 10500,
+      "commit_ns": 3700,
+      "reject_ns": 16700
+    },
+    {
+      "repeat": 2,
+      "iteration": 118,
+      "prepare_ns": 10300,
+      "commit_ns": 3600,
+      "reject_ns": 16000
+    },
+    {
+      "repeat": 2,
+      "iteration": 119,
+      "prepare_ns": 10600,
+      "commit_ns": 3900,
+      "reject_ns": 16600
+    },
+    {
+      "repeat": 2,
+      "iteration": 120,
+      "prepare_ns": 10500,
+      "commit_ns": 3900,
+      "reject_ns": 17300
+    },
+    {
+      "repeat": 2,
+      "iteration": 121,
+      "prepare_ns": 10700,
+      "commit_ns": 3800,
+      "reject_ns": 19200
+    },
+    {
+      "repeat": 2,
+      "iteration": 122,
+      "prepare_ns": 10300,
+      "commit_ns": 3700,
+      "reject_ns": 16300
+    },
+    {
+      "repeat": 2,
+      "iteration": 123,
+      "prepare_ns": 10500,
+      "commit_ns": 4100,
+      "reject_ns": 17300
+    },
+    {
+      "repeat": 2,
+      "iteration": 124,
+      "prepare_ns": 10600,
+      "commit_ns": 3900,
+      "reject_ns": 18300
+    },
+    {
+      "repeat": 2,
+      "iteration": 125,
+      "prepare_ns": 10400,
+      "commit_ns": 3900,
+      "reject_ns": 16100
+    },
+    {
+      "repeat": 2,
+      "iteration": 126,
+      "prepare_ns": 10500,
+      "commit_ns": 4000,
+      "reject_ns": 16900
+    },
+    {
+      "repeat": 2,
+      "iteration": 127,
+      "prepare_ns": 10400,
+      "commit_ns": 3600,
+      "reject_ns": 18300
+    },
+    {
+      "repeat": 3,
+      "iteration": 0,
+      "prepare_ns": 10300,
+      "commit_ns": 3700,
+      "reject_ns": 15900
+    },
+    {
+      "repeat": 3,
+      "iteration": 1,
+      "prepare_ns": 19700,
+      "commit_ns": 6800,
+      "reject_ns": 31400
+    },
+    {
+      "repeat": 3,
+      "iteration": 2,
+      "prepare_ns": 24300,
+      "commit_ns": 7500,
+      "reject_ns": 25700
+    },
+    {
+      "repeat": 3,
+      "iteration": 3,
+      "prepare_ns": 10600,
+      "commit_ns": 4700,
+      "reject_ns": 20600
+    },
+    {
+      "repeat": 3,
+      "iteration": 4,
+      "prepare_ns": 10400,
+      "commit_ns": 4100,
+      "reject_ns": 17400
+    },
+    {
+      "repeat": 3,
+      "iteration": 5,
+      "prepare_ns": 11200,
+      "commit_ns": 5200,
+      "reject_ns": 16400
+    },
+    {
+      "repeat": 3,
+      "iteration": 6,
+      "prepare_ns": 10900,
+      "commit_ns": 4400,
+      "reject_ns": 22000
+    },
+    {
+      "repeat": 3,
+      "iteration": 7,
+      "prepare_ns": 13300,
+      "commit_ns": 5400,
+      "reject_ns": 19100
+    },
+    {
+      "repeat": 3,
+      "iteration": 8,
+      "prepare_ns": 11100,
+      "commit_ns": 5000,
+      "reject_ns": 28400
+    },
+    {
+      "repeat": 3,
+      "iteration": 9,
+      "prepare_ns": 17800,
+      "commit_ns": 8000,
+      "reject_ns": 29700
+    },
+    {
+      "repeat": 3,
+      "iteration": 10,
+      "prepare_ns": 10400,
+      "commit_ns": 4200,
+      "reject_ns": 17500
+    },
+    {
+      "repeat": 3,
+      "iteration": 11,
+      "prepare_ns": 11000,
+      "commit_ns": 3900,
+      "reject_ns": 18700
+    },
+    {
+      "repeat": 3,
+      "iteration": 12,
+      "prepare_ns": 10700,
+      "commit_ns": 4600,
+      "reject_ns": 22000
+    },
+    {
+      "repeat": 3,
+      "iteration": 13,
+      "prepare_ns": 10400,
+      "commit_ns": 3800,
+      "reject_ns": 17200
+    },
+    {
+      "repeat": 3,
+      "iteration": 14,
+      "prepare_ns": 10500,
+      "commit_ns": 4000,
+      "reject_ns": 23000
+    },
+    {
+      "repeat": 3,
+      "iteration": 15,
+      "prepare_ns": 10400,
+      "commit_ns": 3800,
+      "reject_ns": 15900
+    },
+    {
+      "repeat": 3,
+      "iteration": 16,
+      "prepare_ns": 11100,
+      "commit_ns": 4900,
+      "reject_ns": 17100
+    },
+    {
+      "repeat": 3,
+      "iteration": 17,
+      "prepare_ns": 10600,
+      "commit_ns": 3800,
+      "reject_ns": 18600
+    },
+    {
+      "repeat": 3,
+      "iteration": 18,
+      "prepare_ns": 15900,
+      "commit_ns": 5800,
+      "reject_ns": 31000
+    },
+    {
+      "repeat": 3,
+      "iteration": 19,
+      "prepare_ns": 10800,
+      "commit_ns": 7100,
+      "reject_ns": 19000
+    },
+    {
+      "repeat": 3,
+      "iteration": 20,
+      "prepare_ns": 10800,
+      "commit_ns": 4000,
+      "reject_ns": 21800
+    },
+    {
+      "repeat": 3,
+      "iteration": 21,
+      "prepare_ns": 19200,
+      "commit_ns": 7400,
+      "reject_ns": 20100
+    },
+    {
+      "repeat": 3,
+      "iteration": 22,
+      "prepare_ns": 10400,
+      "commit_ns": 4000,
+      "reject_ns": 17300
+    },
+    {
+      "repeat": 3,
+      "iteration": 23,
+      "prepare_ns": 10700,
+      "commit_ns": 3800,
+      "reject_ns": 16600
+    },
+    {
+      "repeat": 3,
+      "iteration": 24,
+      "prepare_ns": 10200,
+      "commit_ns": 3900,
+      "reject_ns": 15900
+    },
+    {
+      "repeat": 3,
+      "iteration": 25,
+      "prepare_ns": 10400,
+      "commit_ns": 4000,
+      "reject_ns": 17000
+    },
+    {
+      "repeat": 3,
+      "iteration": 26,
+      "prepare_ns": 10300,
+      "commit_ns": 3800,
+      "reject_ns": 16000
+    },
+    {
+      "repeat": 3,
+      "iteration": 27,
+      "prepare_ns": 10500,
+      "commit_ns": 3900,
+      "reject_ns": 16200
+    },
+    {
+      "repeat": 3,
+      "iteration": 28,
+      "prepare_ns": 10300,
+      "commit_ns": 3900,
+      "reject_ns": 16800
+    },
+    {
+      "repeat": 3,
+      "iteration": 29,
+      "prepare_ns": 10600,
+      "commit_ns": 3800,
+      "reject_ns": 17200
+    },
+    {
+      "repeat": 3,
+      "iteration": 30,
+      "prepare_ns": 10400,
+      "commit_ns": 4800,
+      "reject_ns": 20500
+    },
+    {
+      "repeat": 3,
+      "iteration": 31,
+      "prepare_ns": 10400,
+      "commit_ns": 3800,
+      "reject_ns": 17100
+    },
+    {
+      "repeat": 3,
+      "iteration": 32,
+      "prepare_ns": 10200,
+      "commit_ns": 3900,
+      "reject_ns": 17500
+    },
+    {
+      "repeat": 3,
+      "iteration": 33,
+      "prepare_ns": 10600,
+      "commit_ns": 4300,
+      "reject_ns": 18100
+    },
+    {
+      "repeat": 3,
+      "iteration": 34,
+      "prepare_ns": 10300,
+      "commit_ns": 4000,
+      "reject_ns": 17300
+    },
+    {
+      "repeat": 3,
+      "iteration": 35,
+      "prepare_ns": 11100,
+      "commit_ns": 4000,
+      "reject_ns": 21500
+    },
+    {
+      "repeat": 3,
+      "iteration": 36,
+      "prepare_ns": 10600,
+      "commit_ns": 4100,
+      "reject_ns": 20300
+    },
+    {
+      "repeat": 3,
+      "iteration": 37,
+      "prepare_ns": 11000,
+      "commit_ns": 4000,
+      "reject_ns": 18700
+    },
+    {
+      "repeat": 3,
+      "iteration": 38,
+      "prepare_ns": 10300,
+      "commit_ns": 3700,
+      "reject_ns": 16300
+    },
+    {
+      "repeat": 3,
+      "iteration": 39,
+      "prepare_ns": 10800,
+      "commit_ns": 3800,
+      "reject_ns": 16100
+    },
+    {
+      "repeat": 3,
+      "iteration": 40,
+      "prepare_ns": 10600,
+      "commit_ns": 4000,
+      "reject_ns": 17100
+    },
+    {
+      "repeat": 3,
+      "iteration": 41,
+      "prepare_ns": 11000,
+      "commit_ns": 3900,
+      "reject_ns": 18700
+    },
+    {
+      "repeat": 3,
+      "iteration": 42,
+      "prepare_ns": 10600,
+      "commit_ns": 4200,
+      "reject_ns": 22700
+    },
+    {
+      "repeat": 3,
+      "iteration": 43,
+      "prepare_ns": 12500,
+      "commit_ns": 4000,
+      "reject_ns": 18000
+    },
+    {
+      "repeat": 3,
+      "iteration": 44,
+      "prepare_ns": 10700,
+      "commit_ns": 3600,
+      "reject_ns": 20200
+    },
+    {
+      "repeat": 3,
+      "iteration": 45,
+      "prepare_ns": 11500,
+      "commit_ns": 4300,
+      "reject_ns": 22300
+    },
+    {
+      "repeat": 3,
+      "iteration": 46,
+      "prepare_ns": 10400,
+      "commit_ns": 4000,
+      "reject_ns": 17600
+    },
+    {
+      "repeat": 3,
+      "iteration": 47,
+      "prepare_ns": 10700,
+      "commit_ns": 3700,
+      "reject_ns": 18800
+    },
+    {
+      "repeat": 3,
+      "iteration": 48,
+      "prepare_ns": 18100,
+      "commit_ns": 4400,
+      "reject_ns": 16400
+    },
+    {
+      "repeat": 3,
+      "iteration": 49,
+      "prepare_ns": 10500,
+      "commit_ns": 10500,
+      "reject_ns": 17000
+    },
+    {
+      "repeat": 3,
+      "iteration": 50,
+      "prepare_ns": 10500,
+      "commit_ns": 3800,
+      "reject_ns": 16800
+    },
+    {
+      "repeat": 3,
+      "iteration": 51,
+      "prepare_ns": 11900,
+      "commit_ns": 5600,
+      "reject_ns": 17400
+    },
+    {
+      "repeat": 3,
+      "iteration": 52,
+      "prepare_ns": 10500,
+      "commit_ns": 4400,
+      "reject_ns": 18500
+    },
+    {
+      "repeat": 3,
+      "iteration": 53,
+      "prepare_ns": 10700,
+      "commit_ns": 3800,
+      "reject_ns": 21700
+    },
+    {
+      "repeat": 3,
+      "iteration": 54,
+      "prepare_ns": 11000,
+      "commit_ns": 5100,
+      "reject_ns": 23800
+    },
+    {
+      "repeat": 3,
+      "iteration": 55,
+      "prepare_ns": 11700,
+      "commit_ns": 10400,
+      "reject_ns": 18200
+    },
+    {
+      "repeat": 3,
+      "iteration": 56,
+      "prepare_ns": 10400,
+      "commit_ns": 3700,
+      "reject_ns": 16800
+    },
+    {
+      "repeat": 3,
+      "iteration": 57,
+      "prepare_ns": 10500,
+      "commit_ns": 4200,
+      "reject_ns": 17000
+    },
+    {
+      "repeat": 3,
+      "iteration": 58,
+      "prepare_ns": 10400,
+      "commit_ns": 4200,
+      "reject_ns": 17300
+    },
+    {
+      "repeat": 3,
+      "iteration": 59,
+      "prepare_ns": 11100,
+      "commit_ns": 3900,
+      "reject_ns": 20500
+    },
+    {
+      "repeat": 3,
+      "iteration": 60,
+      "prepare_ns": 10400,
+      "commit_ns": 4200,
+      "reject_ns": 17600
+    },
+    {
+      "repeat": 3,
+      "iteration": 61,
+      "prepare_ns": 10600,
+      "commit_ns": 10300,
+      "reject_ns": 16400
+    },
+    {
+      "repeat": 3,
+      "iteration": 62,
+      "prepare_ns": 10300,
+      "commit_ns": 3800,
+      "reject_ns": 16500
+    },
+    {
+      "repeat": 3,
+      "iteration": 63,
+      "prepare_ns": 10900,
+      "commit_ns": 4100,
+      "reject_ns": 17700
+    },
+    {
+      "repeat": 3,
+      "iteration": 64,
+      "prepare_ns": 10400,
+      "commit_ns": 4100,
+      "reject_ns": 17100
+    },
+    {
+      "repeat": 3,
+      "iteration": 65,
+      "prepare_ns": 11100,
+      "commit_ns": 3900,
+      "reject_ns": 21200
+    },
+    {
+      "repeat": 3,
+      "iteration": 66,
+      "prepare_ns": 10800,
+      "commit_ns": 4200,
+      "reject_ns": 17400
+    },
+    {
+      "repeat": 3,
+      "iteration": 67,
+      "prepare_ns": 18200,
+      "commit_ns": 8900,
+      "reject_ns": 16000
+    },
+    {
+      "repeat": 3,
+      "iteration": 68,
+      "prepare_ns": 10400,
+      "commit_ns": 3900,
+      "reject_ns": 19000
+    },
+    {
+      "repeat": 3,
+      "iteration": 69,
+      "prepare_ns": 10600,
+      "commit_ns": 4100,
+      "reject_ns": 16400
+    },
+    {
+      "repeat": 3,
+      "iteration": 70,
+      "prepare_ns": 10500,
+      "commit_ns": 4300,
+      "reject_ns": 20500
+    },
+    {
+      "repeat": 3,
+      "iteration": 71,
+      "prepare_ns": 10600,
+      "commit_ns": 3900,
+      "reject_ns": 16600
+    },
+    {
+      "repeat": 3,
+      "iteration": 72,
+      "prepare_ns": 10600,
+      "commit_ns": 4100,
+      "reject_ns": 20900
+    },
+    {
+      "repeat": 3,
+      "iteration": 73,
+      "prepare_ns": 11400,
+      "commit_ns": 9400,
+      "reject_ns": 26000
+    },
+    {
+      "repeat": 3,
+      "iteration": 74,
+      "prepare_ns": 10200,
+      "commit_ns": 4000,
+      "reject_ns": 17400
+    },
+    {
+      "repeat": 3,
+      "iteration": 75,
+      "prepare_ns": 10700,
+      "commit_ns": 4000,
+      "reject_ns": 17100
+    },
+    {
+      "repeat": 3,
+      "iteration": 76,
+      "prepare_ns": 10400,
+      "commit_ns": 3900,
+      "reject_ns": 16800
+    },
+    {
+      "repeat": 3,
+      "iteration": 77,
+      "prepare_ns": 10700,
+      "commit_ns": 3800,
+      "reject_ns": 18400
+    },
+    {
+      "repeat": 3,
+      "iteration": 78,
+      "prepare_ns": 10300,
+      "commit_ns": 4100,
+      "reject_ns": 17200
+    },
+    {
+      "repeat": 3,
+      "iteration": 79,
+      "prepare_ns": 10400,
+      "commit_ns": 8300,
+      "reject_ns": 16000
+    },
+    {
+      "repeat": 3,
+      "iteration": 80,
+      "prepare_ns": 15000,
+      "commit_ns": 6600,
+      "reject_ns": 26900
+    },
+    {
+      "repeat": 3,
+      "iteration": 81,
+      "prepare_ns": 16700,
+      "commit_ns": 6300,
+      "reject_ns": 27700
+    },
+    {
+      "repeat": 3,
+      "iteration": 82,
+      "prepare_ns": 17500,
+      "commit_ns": 6800,
+      "reject_ns": 29000
+    },
+    {
+      "repeat": 3,
+      "iteration": 83,
+      "prepare_ns": 18800,
+      "commit_ns": 6600,
+      "reject_ns": 36600
+    },
+    {
+      "repeat": 3,
+      "iteration": 84,
+      "prepare_ns": 17000,
+      "commit_ns": 6500,
+      "reject_ns": 28300
+    },
+    {
+      "repeat": 3,
+      "iteration": 85,
+      "prepare_ns": 18500,
+      "commit_ns": 11800,
+      "reject_ns": 29100
+    },
+    {
+      "repeat": 3,
+      "iteration": 86,
+      "prepare_ns": 16100,
+      "commit_ns": 6600,
+      "reject_ns": 28500
+    },
+    {
+      "repeat": 3,
+      "iteration": 87,
+      "prepare_ns": 16600,
+      "commit_ns": 6900,
+      "reject_ns": 31200
+    },
+    {
+      "repeat": 3,
+      "iteration": 88,
+      "prepare_ns": 17700,
+      "commit_ns": 7100,
+      "reject_ns": 29700
+    },
+    {
+      "repeat": 3,
+      "iteration": 89,
+      "prepare_ns": 18500,
+      "commit_ns": 6700,
+      "reject_ns": 34100
+    },
+    {
+      "repeat": 3,
+      "iteration": 90,
+      "prepare_ns": 10700,
+      "commit_ns": 4900,
+      "reject_ns": 21200
+    },
+    {
+      "repeat": 3,
+      "iteration": 91,
+      "prepare_ns": 11200,
+      "commit_ns": 14700,
+      "reject_ns": 22200
+    },
+    {
+      "repeat": 3,
+      "iteration": 92,
+      "prepare_ns": 10600,
+      "commit_ns": 4100,
+      "reject_ns": 21400
+    },
+    {
+      "repeat": 3,
+      "iteration": 93,
+      "prepare_ns": 11000,
+      "commit_ns": 4300,
+      "reject_ns": 20700
+    },
+    {
+      "repeat": 3,
+      "iteration": 94,
+      "prepare_ns": 10400,
+      "commit_ns": 4200,
+      "reject_ns": 17500
+    },
+    {
+      "repeat": 3,
+      "iteration": 95,
+      "prepare_ns": 11200,
+      "commit_ns": 4100,
+      "reject_ns": 21100
+    },
+    {
+      "repeat": 3,
+      "iteration": 96,
+      "prepare_ns": 10600,
+      "commit_ns": 4200,
+      "reject_ns": 21400
+    },
+    {
+      "repeat": 3,
+      "iteration": 97,
+      "prepare_ns": 10700,
+      "commit_ns": 3900,
+      "reject_ns": 16500
+    },
+    {
+      "repeat": 3,
+      "iteration": 98,
+      "prepare_ns": 10500,
+      "commit_ns": 3600,
+      "reject_ns": 18300
+    },
+    {
+      "repeat": 3,
+      "iteration": 99,
+      "prepare_ns": 10800,
+      "commit_ns": 4200,
+      "reject_ns": 17600
+    },
+    {
+      "repeat": 3,
+      "iteration": 100,
+      "prepare_ns": 10500,
+      "commit_ns": 4100,
+      "reject_ns": 17300
+    },
+    {
+      "repeat": 3,
+      "iteration": 101,
+      "prepare_ns": 11200,
+      "commit_ns": 3900,
+      "reject_ns": 21600
+    },
+    {
+      "repeat": 3,
+      "iteration": 102,
+      "prepare_ns": 10500,
+      "commit_ns": 4200,
+      "reject_ns": 21000
+    },
+    {
+      "repeat": 3,
+      "iteration": 103,
+      "prepare_ns": 10600,
+      "commit_ns": 12600,
+      "reject_ns": 16100
+    },
+    {
+      "repeat": 3,
+      "iteration": 104,
+      "prepare_ns": 10700,
+      "commit_ns": 4000,
+      "reject_ns": 22600
+    },
+    {
+      "repeat": 3,
+      "iteration": 105,
+      "prepare_ns": 10300,
+      "commit_ns": 4100,
+      "reject_ns": 16800
+    },
+    {
+      "repeat": 3,
+      "iteration": 106,
+      "prepare_ns": 10300,
+      "commit_ns": 4300,
+      "reject_ns": 17400
+    },
+    {
+      "repeat": 3,
+      "iteration": 107,
+      "prepare_ns": 10800,
+      "commit_ns": 3900,
+      "reject_ns": 24600
+    },
+    {
+      "repeat": 3,
+      "iteration": 108,
+      "prepare_ns": 10300,
+      "commit_ns": 4000,
+      "reject_ns": 17200
+    },
+    {
+      "repeat": 3,
+      "iteration": 109,
+      "prepare_ns": 10500,
+      "commit_ns": 3900,
+      "reject_ns": 16600
+    },
+    {
+      "repeat": 3,
+      "iteration": 110,
+      "prepare_ns": 10100,
+      "commit_ns": 3800,
+      "reject_ns": 16400
+    },
+    {
+      "repeat": 3,
+      "iteration": 111,
+      "prepare_ns": 10600,
+      "commit_ns": 4100,
+      "reject_ns": 17300
+    },
+    {
+      "repeat": 3,
+      "iteration": 112,
+      "prepare_ns": 10300,
+      "commit_ns": 4100,
+      "reject_ns": 17100
+    },
+    {
+      "repeat": 3,
+      "iteration": 113,
+      "prepare_ns": 64700,
+      "commit_ns": 6200,
+      "reject_ns": 29600
+    },
+    {
+      "repeat": 3,
+      "iteration": 114,
+      "prepare_ns": 14300,
+      "commit_ns": 5200,
+      "reject_ns": 25000
+    },
+    {
+      "repeat": 3,
+      "iteration": 115,
+      "prepare_ns": 16200,
+      "commit_ns": 12600,
+      "reject_ns": 28600
+    },
+    {
+      "repeat": 3,
+      "iteration": 116,
+      "prepare_ns": 15700,
+      "commit_ns": 5700,
+      "reject_ns": 35000
+    },
+    {
+      "repeat": 3,
+      "iteration": 117,
+      "prepare_ns": 17500,
+      "commit_ns": 6400,
+      "reject_ns": 25500
+    },
+    {
+      "repeat": 3,
+      "iteration": 118,
+      "prepare_ns": 15800,
+      "commit_ns": 6200,
+      "reject_ns": 30300
+    },
+    {
+      "repeat": 3,
+      "iteration": 119,
+      "prepare_ns": 16000,
+      "commit_ns": 6100,
+      "reject_ns": 30200
+    },
+    {
+      "repeat": 3,
+      "iteration": 120,
+      "prepare_ns": 10200,
+      "commit_ns": 4000,
+      "reject_ns": 17200
+    },
+    {
+      "repeat": 3,
+      "iteration": 121,
+      "prepare_ns": 10400,
+      "commit_ns": 9800,
+      "reject_ns": 18400
+    },
+    {
+      "repeat": 3,
+      "iteration": 122,
+      "prepare_ns": 10300,
+      "commit_ns": 3800,
+      "reject_ns": 18500
+    },
+    {
+      "repeat": 3,
+      "iteration": 123,
+      "prepare_ns": 10600,
+      "commit_ns": 4000,
+      "reject_ns": 18500
+    },
+    {
+      "repeat": 3,
+      "iteration": 124,
+      "prepare_ns": 10200,
+      "commit_ns": 4100,
+      "reject_ns": 18400
+    },
+    {
+      "repeat": 3,
+      "iteration": 125,
+      "prepare_ns": 10600,
+      "commit_ns": 4100,
+      "reject_ns": 17700
+    },
+    {
+      "repeat": 3,
+      "iteration": 126,
+      "prepare_ns": 10600,
+      "commit_ns": 4200,
+      "reject_ns": 22200
+    },
+    {
+      "repeat": 3,
+      "iteration": 127,
+      "prepare_ns": 11000,
+      "commit_ns": 9000,
+      "reject_ns": 20000
+    },
+    {
+      "repeat": 4,
+      "iteration": 0,
+      "prepare_ns": 10500,
+      "commit_ns": 4100,
+      "reject_ns": 19100
+    },
+    {
+      "repeat": 4,
+      "iteration": 1,
+      "prepare_ns": 10600,
+      "commit_ns": 4000,
+      "reject_ns": 16500
+    },
+    {
+      "repeat": 4,
+      "iteration": 2,
+      "prepare_ns": 10700,
+      "commit_ns": 4200,
+      "reject_ns": 20700
+    },
+    {
+      "repeat": 4,
+      "iteration": 3,
+      "prepare_ns": 21200,
+      "commit_ns": 5200,
+      "reject_ns": 28200
+    },
+    {
+      "repeat": 4,
+      "iteration": 4,
+      "prepare_ns": 10200,
+      "commit_ns": 3900,
+      "reject_ns": 18200
+    },
+    {
+      "repeat": 4,
+      "iteration": 5,
+      "prepare_ns": 11100,
+      "commit_ns": 9200,
+      "reject_ns": 23000
+    },
+    {
+      "repeat": 4,
+      "iteration": 6,
+      "prepare_ns": 11600,
+      "commit_ns": 4100,
+      "reject_ns": 19000
+    },
+    {
+      "repeat": 4,
+      "iteration": 7,
+      "prepare_ns": 10900,
+      "commit_ns": 4200,
+      "reject_ns": 20800
+    },
+    {
+      "repeat": 4,
+      "iteration": 8,
+      "prepare_ns": 10500,
+      "commit_ns": 4200,
+      "reject_ns": 19600
+    },
+    {
+      "repeat": 4,
+      "iteration": 9,
+      "prepare_ns": 10600,
+      "commit_ns": 4000,
+      "reject_ns": 18300
+    },
+    {
+      "repeat": 4,
+      "iteration": 10,
+      "prepare_ns": 10200,
+      "commit_ns": 3900,
+      "reject_ns": 16700
+    },
+    {
+      "repeat": 4,
+      "iteration": 11,
+      "prepare_ns": 10400,
+      "commit_ns": 8900,
+      "reject_ns": 18000
+    },
+    {
+      "repeat": 4,
+      "iteration": 12,
+      "prepare_ns": 16100,
+      "commit_ns": 5600,
+      "reject_ns": 24300
+    },
+    {
+      "repeat": 4,
+      "iteration": 13,
+      "prepare_ns": 10300,
+      "commit_ns": 3900,
+      "reject_ns": 17500
+    },
+    {
+      "repeat": 4,
+      "iteration": 14,
+      "prepare_ns": 10100,
+      "commit_ns": 4200,
+      "reject_ns": 18500
+    },
+    {
+      "repeat": 4,
+      "iteration": 15,
+      "prepare_ns": 10900,
+      "commit_ns": 4000,
+      "reject_ns": 22100
+    },
+    {
+      "repeat": 4,
+      "iteration": 16,
+      "prepare_ns": 10400,
+      "commit_ns": 4300,
+      "reject_ns": 19000
+    },
+    {
+      "repeat": 4,
+      "iteration": 17,
+      "prepare_ns": 18900,
+      "commit_ns": 17900,
+      "reject_ns": 23000
+    },
+    {
+      "repeat": 4,
+      "iteration": 18,
+      "prepare_ns": 11700,
+      "commit_ns": 4300,
+      "reject_ns": 27500
+    },
+    {
+      "repeat": 4,
+      "iteration": 19,
+      "prepare_ns": 11700,
+      "commit_ns": 5400,
+      "reject_ns": 18300
+    },
+    {
+      "repeat": 4,
+      "iteration": 20,
+      "prepare_ns": 10700,
+      "commit_ns": 5400,
+      "reject_ns": 22200
+    },
+    {
+      "repeat": 4,
+      "iteration": 21,
+      "prepare_ns": 24300,
+      "commit_ns": 6400,
+      "reject_ns": 23100
+    },
+    {
+      "repeat": 4,
+      "iteration": 22,
+      "prepare_ns": 10500,
+      "commit_ns": 4100,
+      "reject_ns": 19100
+    },
+    {
+      "repeat": 4,
+      "iteration": 23,
+      "prepare_ns": 10600,
+      "commit_ns": 9600,
+      "reject_ns": 18600
+    },
+    {
+      "repeat": 4,
+      "iteration": 24,
+      "prepare_ns": 10200,
+      "commit_ns": 4000,
+      "reject_ns": 17000
+    },
+    {
+      "repeat": 4,
+      "iteration": 25,
+      "prepare_ns": 10600,
+      "commit_ns": 3900,
+      "reject_ns": 16100
+    },
+    {
+      "repeat": 4,
+      "iteration": 26,
+      "prepare_ns": 11900,
+      "commit_ns": 5100,
+      "reject_ns": 19100
+    },
+    {
+      "repeat": 4,
+      "iteration": 27,
+      "prepare_ns": 11200,
+      "commit_ns": 4400,
+      "reject_ns": 21800
+    },
+    {
+      "repeat": 4,
+      "iteration": 28,
+      "prepare_ns": 10300,
+      "commit_ns": 6800,
+      "reject_ns": 17000
+    },
+    {
+      "repeat": 4,
+      "iteration": 29,
+      "prepare_ns": 10500,
+      "commit_ns": 8700,
+      "reject_ns": 18100
+    },
+    {
+      "repeat": 4,
+      "iteration": 30,
+      "prepare_ns": 10400,
+      "commit_ns": 3900,
+      "reject_ns": 16700
+    },
+    {
+      "repeat": 4,
+      "iteration": 31,
+      "prepare_ns": 10700,
+      "commit_ns": 4000,
+      "reject_ns": 16500
+    },
+    {
+      "repeat": 4,
+      "iteration": 32,
+      "prepare_ns": 10400,
+      "commit_ns": 4300,
+      "reject_ns": 18200
+    },
+    {
+      "repeat": 4,
+      "iteration": 33,
+      "prepare_ns": 10600,
+      "commit_ns": 5600,
+      "reject_ns": 18800
+    },
+    {
+      "repeat": 4,
+      "iteration": 34,
+      "prepare_ns": 10300,
+      "commit_ns": 4200,
+      "reject_ns": 17800
+    },
+    {
+      "repeat": 4,
+      "iteration": 35,
+      "prepare_ns": 10400,
+      "commit_ns": 4300,
+      "reject_ns": 18200
+    },
+    {
+      "repeat": 4,
+      "iteration": 36,
+      "prepare_ns": 10200,
+      "commit_ns": 4000,
+      "reject_ns": 18100
+    },
+    {
+      "repeat": 4,
+      "iteration": 37,
+      "prepare_ns": 10500,
+      "commit_ns": 3700,
+      "reject_ns": 19000
+    },
+    {
+      "repeat": 4,
+      "iteration": 38,
+      "prepare_ns": 15400,
+      "commit_ns": 5900,
+      "reject_ns": 27500
+    },
+    {
+      "repeat": 4,
+      "iteration": 39,
+      "prepare_ns": 10600,
+      "commit_ns": 4100,
+      "reject_ns": 18300
+    },
+    {
+      "repeat": 4,
+      "iteration": 40,
+      "prepare_ns": 20200,
+      "commit_ns": 4700,
+      "reject_ns": 17100
+    },
+    {
+      "repeat": 4,
+      "iteration": 41,
+      "prepare_ns": 11100,
+      "commit_ns": 9400,
+      "reject_ns": 20900
+    },
+    {
+      "repeat": 4,
+      "iteration": 42,
+      "prepare_ns": 10400,
+      "commit_ns": 4000,
+      "reject_ns": 18200
+    },
+    {
+      "repeat": 4,
+      "iteration": 43,
+      "prepare_ns": 10300,
+      "commit_ns": 3700,
+      "reject_ns": 16200
+    },
+    {
+      "repeat": 4,
+      "iteration": 44,
+      "prepare_ns": 10400,
+      "commit_ns": 4300,
+      "reject_ns": 18000
+    },
+    {
+      "repeat": 4,
+      "iteration": 45,
+      "prepare_ns": 10500,
+      "commit_ns": 3700,
+      "reject_ns": 18000
+    },
+    {
+      "repeat": 4,
+      "iteration": 46,
+      "prepare_ns": 10500,
+      "commit_ns": 4100,
+      "reject_ns": 21400
+    },
+    {
+      "repeat": 4,
+      "iteration": 47,
+      "prepare_ns": 10900,
+      "commit_ns": 9200,
+      "reject_ns": 19600
+    },
+    {
+      "repeat": 4,
+      "iteration": 48,
+      "prepare_ns": 15600,
+      "commit_ns": 5700,
+      "reject_ns": 22900
+    },
+    {
+      "repeat": 4,
+      "iteration": 49,
+      "prepare_ns": 10700,
+      "commit_ns": 4100,
+      "reject_ns": 20500
+    },
+    {
+      "repeat": 4,
+      "iteration": 50,
+      "prepare_ns": 13800,
+      "commit_ns": 4800,
+      "reject_ns": 24700
+    },
+    {
+      "repeat": 4,
+      "iteration": 51,
+      "prepare_ns": 10600,
+      "commit_ns": 3900,
+      "reject_ns": 18500
+    },
+    {
+      "repeat": 4,
+      "iteration": 52,
+      "prepare_ns": 10200,
+      "commit_ns": 3800,
+      "reject_ns": 16100
+    },
+    {
+      "repeat": 4,
+      "iteration": 53,
+      "prepare_ns": 10500,
+      "commit_ns": 9900,
+      "reject_ns": 18000
+    },
+    {
+      "repeat": 4,
+      "iteration": 54,
+      "prepare_ns": 10400,
+      "commit_ns": 3900,
+      "reject_ns": 17400
+    },
+    {
+      "repeat": 4,
+      "iteration": 55,
+      "prepare_ns": 10400,
+      "commit_ns": 3900,
+      "reject_ns": 16100
+    },
+    {
+      "repeat": 4,
+      "iteration": 56,
+      "prepare_ns": 10300,
+      "commit_ns": 4200,
+      "reject_ns": 17900
+    },
+    {
+      "repeat": 4,
+      "iteration": 57,
+      "prepare_ns": 10600,
+      "commit_ns": 4100,
+      "reject_ns": 20300
+    },
+    {
+      "repeat": 4,
+      "iteration": 58,
+      "prepare_ns": 10300,
+      "commit_ns": 3800,
+      "reject_ns": 16200
+    },
+    {
+      "repeat": 4,
+      "iteration": 59,
+      "prepare_ns": 10300,
+      "commit_ns": 13800,
+      "reject_ns": 17700
+    },
+    {
+      "repeat": 4,
+      "iteration": 60,
+      "prepare_ns": 10300,
+      "commit_ns": 4300,
+      "reject_ns": 19100
+    },
+    {
+      "repeat": 4,
+      "iteration": 61,
+      "prepare_ns": 10400,
+      "commit_ns": 3800,
+      "reject_ns": 16700
+    },
+    {
+      "repeat": 4,
+      "iteration": 62,
+      "prepare_ns": 10200,
+      "commit_ns": 4200,
+      "reject_ns": 17600
+    },
+    {
+      "repeat": 4,
+      "iteration": 63,
+      "prepare_ns": 10500,
+      "commit_ns": 3900,
+      "reject_ns": 20000
+    },
+    {
+      "repeat": 4,
+      "iteration": 64,
+      "prepare_ns": 10100,
+      "commit_ns": 4000,
+      "reject_ns": 16000
+    },
+    {
+      "repeat": 4,
+      "iteration": 65,
+      "prepare_ns": 10300,
+      "commit_ns": 9700,
+      "reject_ns": 17400
+    },
+    {
+      "repeat": 4,
+      "iteration": 66,
+      "prepare_ns": 14500,
+      "commit_ns": 4400,
+      "reject_ns": 22500
+    },
+    {
+      "repeat": 4,
+      "iteration": 67,
+      "prepare_ns": 10400,
+      "commit_ns": 4200,
+      "reject_ns": 17200
+    },
+    {
+      "repeat": 4,
+      "iteration": 68,
+      "prepare_ns": 10300,
+      "commit_ns": 4400,
+      "reject_ns": 18600
+    },
+    {
+      "repeat": 4,
+      "iteration": 69,
+      "prepare_ns": 11900,
+      "commit_ns": 4000,
+      "reject_ns": 21500
+    },
+    {
+      "repeat": 4,
+      "iteration": 70,
+      "prepare_ns": 10400,
+      "commit_ns": 4200,
+      "reject_ns": 20500
+    },
+    {
+      "repeat": 4,
+      "iteration": 71,
+      "prepare_ns": 10300,
+      "commit_ns": 9700,
+      "reject_ns": 17800
+    },
+    {
+      "repeat": 4,
+      "iteration": 72,
+      "prepare_ns": 10100,
+      "commit_ns": 4000,
+      "reject_ns": 17000
+    },
+    {
+      "repeat": 4,
+      "iteration": 73,
+      "prepare_ns": 11100,
+      "commit_ns": 4000,
+      "reject_ns": 20800
+    },
+    {
+      "repeat": 4,
+      "iteration": 74,
+      "prepare_ns": 10200,
+      "commit_ns": 4100,
+      "reject_ns": 18000
+    },
+    {
+      "repeat": 4,
+      "iteration": 75,
+      "prepare_ns": 10400,
+      "commit_ns": 3900,
+      "reject_ns": 17100
+    },
+    {
+      "repeat": 4,
+      "iteration": 76,
+      "prepare_ns": 10700,
+      "commit_ns": 4100,
+      "reject_ns": 20300
+    },
+    {
+      "repeat": 4,
+      "iteration": 77,
+      "prepare_ns": 10400,
+      "commit_ns": 9800,
+      "reject_ns": 17800
+    },
+    {
+      "repeat": 4,
+      "iteration": 78,
+      "prepare_ns": 10300,
+      "commit_ns": 3700,
+      "reject_ns": 17300
+    },
+    {
+      "repeat": 4,
+      "iteration": 79,
+      "prepare_ns": 10200,
+      "commit_ns": 3800,
+      "reject_ns": 16000
+    },
+    {
+      "repeat": 4,
+      "iteration": 80,
+      "prepare_ns": 10200,
+      "commit_ns": 4200,
+      "reject_ns": 18000
+    },
+    {
+      "repeat": 4,
+      "iteration": 81,
+      "prepare_ns": 11000,
+      "commit_ns": 3900,
+      "reject_ns": 20500
+    },
+    {
+      "repeat": 4,
+      "iteration": 82,
+      "prepare_ns": 10100,
+      "commit_ns": 3800,
+      "reject_ns": 16200
+    },
+    {
+      "repeat": 4,
+      "iteration": 83,
+      "prepare_ns": 10100,
+      "commit_ns": 8800,
+      "reject_ns": 16000
+    },
+    {
+      "repeat": 4,
+      "iteration": 84,
+      "prepare_ns": 10100,
+      "commit_ns": 3600,
+      "reject_ns": 16100
+    },
+    {
+      "repeat": 4,
+      "iteration": 85,
+      "prepare_ns": 10200,
+      "commit_ns": 3600,
+      "reject_ns": 15600
+    },
+    {
+      "repeat": 4,
+      "iteration": 86,
+      "prepare_ns": 10100,
+      "commit_ns": 3900,
+      "reject_ns": 16600
+    },
+    {
+      "repeat": 4,
+      "iteration": 87,
+      "prepare_ns": 10600,
+      "commit_ns": 3900,
+      "reject_ns": 19900
+    },
+    {
+      "repeat": 4,
+      "iteration": 88,
+      "prepare_ns": 10200,
+      "commit_ns": 3600,
+      "reject_ns": 15800
+    },
+    {
+      "repeat": 4,
+      "iteration": 89,
+      "prepare_ns": 15600,
+      "commit_ns": 11000,
+      "reject_ns": 21900
+    },
+    {
+      "repeat": 4,
+      "iteration": 90,
+      "prepare_ns": 10500,
+      "commit_ns": 4000,
+      "reject_ns": 18100
+    },
+    {
+      "repeat": 4,
+      "iteration": 91,
+      "prepare_ns": 10700,
+      "commit_ns": 4100,
+      "reject_ns": 19000
+    },
+    {
+      "repeat": 4,
+      "iteration": 92,
+      "prepare_ns": 11200,
+      "commit_ns": 10300,
+      "reject_ns": 18100
+    },
+    {
+      "repeat": 4,
+      "iteration": 93,
+      "prepare_ns": 10700,
+      "commit_ns": 3800,
+      "reject_ns": 16900
+    },
+    {
+      "repeat": 4,
+      "iteration": 94,
+      "prepare_ns": 11200,
+      "commit_ns": 4400,
+      "reject_ns": 23200
+    },
+    {
+      "repeat": 4,
+      "iteration": 95,
+      "prepare_ns": 13000,
+      "commit_ns": 18300,
+      "reject_ns": 21200
+    },
+    {
+      "repeat": 4,
+      "iteration": 96,
+      "prepare_ns": 11000,
+      "commit_ns": 4700,
+      "reject_ns": 20900
+    },
+    {
+      "repeat": 4,
+      "iteration": 97,
+      "prepare_ns": 11400,
+      "commit_ns": 4200,
+      "reject_ns": 19900
+    },
+    {
+      "repeat": 4,
+      "iteration": 98,
+      "prepare_ns": 10200,
+      "commit_ns": 4000,
+      "reject_ns": 17200
+    },
+    {
+      "repeat": 4,
+      "iteration": 99,
+      "prepare_ns": 17100,
+      "commit_ns": 7800,
+      "reject_ns": 16700
+    },
+    {
+      "repeat": 4,
+      "iteration": 100,
+      "prepare_ns": 16000,
+      "commit_ns": 5800,
+      "reject_ns": 27700
+    },
+    {
+      "repeat": 4,
+      "iteration": 101,
+      "prepare_ns": 15500,
+      "commit_ns": 16800,
+      "reject_ns": 25000
+    },
+    {
+      "repeat": 4,
+      "iteration": 102,
+      "prepare_ns": 17000,
+      "commit_ns": 6200,
+      "reject_ns": 28000
+    },
+    {
+      "repeat": 4,
+      "iteration": 103,
+      "prepare_ns": 10400,
+      "commit_ns": 4000,
+      "reject_ns": 17400
+    },
+    {
+      "repeat": 4,
+      "iteration": 104,
+      "prepare_ns": 10100,
+      "commit_ns": 4000,
+      "reject_ns": 17200
+    },
+    {
+      "repeat": 4,
+      "iteration": 105,
+      "prepare_ns": 10300,
+      "commit_ns": 3700,
+      "reject_ns": 18300
+    },
+    {
+      "repeat": 4,
+      "iteration": 106,
+      "prepare_ns": 10300,
+      "commit_ns": 3700,
+      "reject_ns": 16100
+    },
+    {
+      "repeat": 4,
+      "iteration": 107,
+      "prepare_ns": 10300,
+      "commit_ns": 4000,
+      "reject_ns": 16200
+    },
+    {
+      "repeat": 4,
+      "iteration": 108,
+      "prepare_ns": 10300,
+      "commit_ns": 3700,
+      "reject_ns": 18700
+    },
+    {
+      "repeat": 4,
+      "iteration": 109,
+      "prepare_ns": 16200,
+      "commit_ns": 5900,
+      "reject_ns": 21700
+    },
+    {
+      "repeat": 4,
+      "iteration": 110,
+      "prepare_ns": 36500,
+      "commit_ns": 14100,
+      "reject_ns": 22600
+    },
+    {
+      "repeat": 4,
+      "iteration": 111,
+      "prepare_ns": 10800,
+      "commit_ns": 4200,
+      "reject_ns": 19500
+    },
+    {
+      "repeat": 4,
+      "iteration": 112,
+      "prepare_ns": 19800,
+      "commit_ns": 4000,
+      "reject_ns": 16300
+    },
+    {
+      "repeat": 4,
+      "iteration": 113,
+      "prepare_ns": 10200,
+      "commit_ns": 11600,
+      "reject_ns": 16200
+    },
+    {
+      "repeat": 4,
+      "iteration": 114,
+      "prepare_ns": 10200,
+      "commit_ns": 3700,
+      "reject_ns": 16300
+    },
+    {
+      "repeat": 4,
+      "iteration": 115,
+      "prepare_ns": 10400,
+      "commit_ns": 3700,
+      "reject_ns": 16300
+    },
+    {
+      "repeat": 4,
+      "iteration": 116,
+      "prepare_ns": 10200,
+      "commit_ns": 4000,
+      "reject_ns": 16800
+    },
+    {
+      "repeat": 4,
+      "iteration": 117,
+      "prepare_ns": 10500,
+      "commit_ns": 3700,
+      "reject_ns": 16500
+    },
+    {
+      "repeat": 4,
+      "iteration": 118,
+      "prepare_ns": 10300,
+      "commit_ns": 3600,
+      "reject_ns": 16000
+    },
+    {
+      "repeat": 4,
+      "iteration": 119,
+      "prepare_ns": 10100,
+      "commit_ns": 11500,
+      "reject_ns": 15900
+    },
+    {
+      "repeat": 4,
+      "iteration": 120,
+      "prepare_ns": 12300,
+      "commit_ns": 3800,
+      "reject_ns": 18500
+    },
+    {
+      "repeat": 4,
+      "iteration": 121,
+      "prepare_ns": 10300,
+      "commit_ns": 3600,
+      "reject_ns": 16100
+    },
+    {
+      "repeat": 4,
+      "iteration": 122,
+      "prepare_ns": 10300,
+      "commit_ns": 3800,
+      "reject_ns": 16700
+    },
+    {
+      "repeat": 4,
+      "iteration": 123,
+      "prepare_ns": 10400,
+      "commit_ns": 3600,
+      "reject_ns": 16700
+    },
+    {
+      "repeat": 4,
+      "iteration": 124,
+      "prepare_ns": 10100,
+      "commit_ns": 3700,
+      "reject_ns": 15700
+    },
+    {
+      "repeat": 4,
+      "iteration": 125,
+      "prepare_ns": 10200,
+      "commit_ns": 3700,
+      "reject_ns": 16000
+    },
+    {
+      "repeat": 4,
+      "iteration": 126,
+      "prepare_ns": 10000,
+      "commit_ns": 3500,
+      "reject_ns": 15800
+    },
+    {
+      "repeat": 4,
+      "iteration": 127,
+      "prepare_ns": 10400,
+      "commit_ns": 3600,
+      "reject_ns": 15900
+    },
+    {
+      "repeat": 5,
+      "iteration": 0,
+      "prepare_ns": 10100,
+      "commit_ns": 4000,
+      "reject_ns": 16800
+    },
+    {
+      "repeat": 5,
+      "iteration": 1,
+      "prepare_ns": 10300,
+      "commit_ns": 3800,
+      "reject_ns": 16900
+    },
+    {
+      "repeat": 5,
+      "iteration": 2,
+      "prepare_ns": 10100,
+      "commit_ns": 3600,
+      "reject_ns": 16000
+    },
+    {
+      "repeat": 5,
+      "iteration": 3,
+      "prepare_ns": 11300,
+      "commit_ns": 10900,
+      "reject_ns": 17200
+    },
+    {
+      "repeat": 5,
+      "iteration": 4,
+      "prepare_ns": 10100,
+      "commit_ns": 3700,
+      "reject_ns": 15800
+    },
+    {
+      "repeat": 5,
+      "iteration": 5,
+      "prepare_ns": 10200,
+      "commit_ns": 3700,
+      "reject_ns": 16300
+    },
+    {
+      "repeat": 5,
+      "iteration": 6,
+      "prepare_ns": 17700,
+      "commit_ns": 4100,
+      "reject_ns": 16700
+    },
+    {
+      "repeat": 5,
+      "iteration": 7,
+      "prepare_ns": 15400,
+      "commit_ns": 4900,
+      "reject_ns": 29200
+    },
+    {
+      "repeat": 5,
+      "iteration": 8,
+      "prepare_ns": 13500,
+      "commit_ns": 4700,
+      "reject_ns": 20800
+    },
+    {
+      "repeat": 5,
+      "iteration": 9,
+      "prepare_ns": 13600,
+      "commit_ns": 14600,
+      "reject_ns": 20800
+    },
+    {
+      "repeat": 5,
+      "iteration": 10,
+      "prepare_ns": 14700,
+      "commit_ns": 5400,
+      "reject_ns": 23000
+    },
+    {
+      "repeat": 5,
+      "iteration": 11,
+      "prepare_ns": 16400,
+      "commit_ns": 5500,
+      "reject_ns": 23900
+    },
+    {
+      "repeat": 5,
+      "iteration": 12,
+      "prepare_ns": 17800,
+      "commit_ns": 6000,
+      "reject_ns": 28300
+    },
+    {
+      "repeat": 5,
+      "iteration": 13,
+      "prepare_ns": 16900,
+      "commit_ns": 5500,
+      "reject_ns": 24900
+    },
+    {
+      "repeat": 5,
+      "iteration": 14,
+      "prepare_ns": 15500,
+      "commit_ns": 5500,
+      "reject_ns": 23700
+    },
+    {
+      "repeat": 5,
+      "iteration": 15,
+      "prepare_ns": 15800,
+      "commit_ns": 5700,
+      "reject_ns": 24700
+    },
+    {
+      "repeat": 5,
+      "iteration": 16,
+      "prepare_ns": 15500,
+      "commit_ns": 5100,
+      "reject_ns": 22800
+    },
+    {
+      "repeat": 5,
+      "iteration": 17,
+      "prepare_ns": 15800,
+      "commit_ns": 5400,
+      "reject_ns": 23300
+    },
+    {
+      "repeat": 5,
+      "iteration": 18,
+      "prepare_ns": 16000,
+      "commit_ns": 5800,
+      "reject_ns": 24000
+    },
+    {
+      "repeat": 5,
+      "iteration": 19,
+      "prepare_ns": 10600,
+      "commit_ns": 4000,
+      "reject_ns": 18100
+    },
+    {
+      "repeat": 5,
+      "iteration": 20,
+      "prepare_ns": 10800,
+      "commit_ns": 3600,
+      "reject_ns": 17900
+    },
+    {
+      "repeat": 5,
+      "iteration": 21,
+      "prepare_ns": 10200,
+      "commit_ns": 3900,
+      "reject_ns": 16500
+    },
+    {
+      "repeat": 5,
+      "iteration": 22,
+      "prepare_ns": 10200,
+      "commit_ns": 3500,
+      "reject_ns": 15700
+    },
+    {
+      "repeat": 5,
+      "iteration": 23,
+      "prepare_ns": 10300,
+      "commit_ns": 3700,
+      "reject_ns": 16200
+    },
+    {
+      "repeat": 5,
+      "iteration": 24,
+      "prepare_ns": 10300,
+      "commit_ns": 4200,
+      "reject_ns": 17000
+    },
+    {
+      "repeat": 5,
+      "iteration": 25,
+      "prepare_ns": 10500,
+      "commit_ns": 3900,
+      "reject_ns": 18400
+    },
+    {
+      "repeat": 5,
+      "iteration": 26,
+      "prepare_ns": 10300,
+      "commit_ns": 3600,
+      "reject_ns": 15900
+    },
+    {
+      "repeat": 5,
+      "iteration": 27,
+      "prepare_ns": 10300,
+      "commit_ns": 12200,
+      "reject_ns": 16200
+    },
+    {
+      "repeat": 5,
+      "iteration": 28,
+      "prepare_ns": 10200,
+      "commit_ns": 3800,
+      "reject_ns": 16000
+    },
+    {
+      "repeat": 5,
+      "iteration": 29,
+      "prepare_ns": 10300,
+      "commit_ns": 3700,
+      "reject_ns": 16100
+    },
+    {
+      "repeat": 5,
+      "iteration": 30,
+      "prepare_ns": 10200,
+      "commit_ns": 3900,
+      "reject_ns": 16400
+    },
+    {
+      "repeat": 5,
+      "iteration": 31,
+      "prepare_ns": 11800,
+      "commit_ns": 4500,
+      "reject_ns": 19300
+    },
+    {
+      "repeat": 5,
+      "iteration": 32,
+      "prepare_ns": 10300,
+      "commit_ns": 3600,
+      "reject_ns": 15600
+    },
+    {
+      "repeat": 5,
+      "iteration": 33,
+      "prepare_ns": 10300,
+      "commit_ns": 4000,
+      "reject_ns": 16200
+    },
+    {
+      "repeat": 5,
+      "iteration": 34,
+      "prepare_ns": 10100,
+      "commit_ns": 3600,
+      "reject_ns": 15700
+    },
+    {
+      "repeat": 5,
+      "iteration": 35,
+      "prepare_ns": 10500,
+      "commit_ns": 3800,
+      "reject_ns": 17000
+    },
+    {
+      "repeat": 5,
+      "iteration": 36,
+      "prepare_ns": 10200,
+      "commit_ns": 4100,
+      "reject_ns": 16700
+    },
+    {
+      "repeat": 5,
+      "iteration": 37,
+      "prepare_ns": 10300,
+      "commit_ns": 3600,
+      "reject_ns": 16600
+    },
+    {
+      "repeat": 5,
+      "iteration": 38,
+      "prepare_ns": 10200,
+      "commit_ns": 3800,
+      "reject_ns": 16000
+    },
+    {
+      "repeat": 5,
+      "iteration": 39,
+      "prepare_ns": 10200,
+      "commit_ns": 4000,
+      "reject_ns": 16500
+    },
+    {
+      "repeat": 5,
+      "iteration": 40,
+      "prepare_ns": 10100,
+      "commit_ns": 3600,
+      "reject_ns": 15900
+    },
+    {
+      "repeat": 5,
+      "iteration": 41,
+      "prepare_ns": 10400,
+      "commit_ns": 3600,
+      "reject_ns": 16300
+    },
+    {
+      "repeat": 5,
+      "iteration": 42,
+      "prepare_ns": 11600,
+      "commit_ns": 4600,
+      "reject_ns": 18000
+    },
+    {
+      "repeat": 5,
+      "iteration": 43,
+      "prepare_ns": 10500,
+      "commit_ns": 3700,
+      "reject_ns": 16800
+    },
+    {
+      "repeat": 5,
+      "iteration": 44,
+      "prepare_ns": 10300,
+      "commit_ns": 3600,
+      "reject_ns": 15900
+    },
+    {
+      "repeat": 5,
+      "iteration": 45,
+      "prepare_ns": 10200,
+      "commit_ns": 3900,
+      "reject_ns": 16500
+    },
+    {
+      "repeat": 5,
+      "iteration": 46,
+      "prepare_ns": 10300,
+      "commit_ns": 3600,
+      "reject_ns": 16500
+    },
+    {
+      "repeat": 5,
+      "iteration": 47,
+      "prepare_ns": 10600,
+      "commit_ns": 3800,
+      "reject_ns": 16500
+    },
+    {
+      "repeat": 5,
+      "iteration": 48,
+      "prepare_ns": 14200,
+      "commit_ns": 4800,
+      "reject_ns": 22700
+    },
+    {
+      "repeat": 5,
+      "iteration": 49,
+      "prepare_ns": 11700,
+      "commit_ns": 5600,
+      "reject_ns": 30300
+    },
+    {
+      "repeat": 5,
+      "iteration": 50,
+      "prepare_ns": 10200,
+      "commit_ns": 3800,
+      "reject_ns": 16400
+    },
+    {
+      "repeat": 5,
+      "iteration": 51,
+      "prepare_ns": 10900,
+      "commit_ns": 15100,
+      "reject_ns": 25600
+    },
+    {
+      "repeat": 5,
+      "iteration": 52,
+      "prepare_ns": 10300,
+      "commit_ns": 4700,
+      "reject_ns": 16800
+    },
+    {
+      "repeat": 5,
+      "iteration": 53,
+      "prepare_ns": 10400,
+      "commit_ns": 3700,
+      "reject_ns": 16200
+    },
+    {
+      "repeat": 5,
+      "iteration": 54,
+      "prepare_ns": 10100,
+      "commit_ns": 4000,
+      "reject_ns": 17000
+    },
+    {
+      "repeat": 5,
+      "iteration": 55,
+      "prepare_ns": 10500,
+      "commit_ns": 3900,
+      "reject_ns": 16900
+    },
+    {
+      "repeat": 5,
+      "iteration": 56,
+      "prepare_ns": 10400,
+      "commit_ns": 3800,
+      "reject_ns": 15900
+    },
+    {
+      "repeat": 5,
+      "iteration": 57,
+      "prepare_ns": 10200,
+      "commit_ns": 11500,
+      "reject_ns": 16100
+    },
+    {
+      "repeat": 5,
+      "iteration": 58,
+      "prepare_ns": 10300,
+      "commit_ns": 3600,
+      "reject_ns": 16300
+    },
+    {
+      "repeat": 5,
+      "iteration": 59,
+      "prepare_ns": 46800,
+      "commit_ns": 8000,
+      "reject_ns": 18100
+    },
+    {
+      "repeat": 5,
+      "iteration": 60,
+      "prepare_ns": 10600,
+      "commit_ns": 5200,
+      "reject_ns": 21200
+    },
+    {
+      "repeat": 5,
+      "iteration": 61,
+      "prepare_ns": 10300,
+      "commit_ns": 3700,
+      "reject_ns": 16600
+    },
+    {
+      "repeat": 5,
+      "iteration": 62,
+      "prepare_ns": 10400,
+      "commit_ns": 3700,
+      "reject_ns": 15800
+    },
+    {
+      "repeat": 5,
+      "iteration": 63,
+      "prepare_ns": 10500,
+      "commit_ns": 3900,
+      "reject_ns": 16600
+    },
+    {
+      "repeat": 5,
+      "iteration": 64,
+      "prepare_ns": 10300,
+      "commit_ns": 3600,
+      "reject_ns": 15800
+    },
+    {
+      "repeat": 5,
+      "iteration": 65,
+      "prepare_ns": 10800,
+      "commit_ns": 4200,
+      "reject_ns": 17700
+    },
+    {
+      "repeat": 5,
+      "iteration": 66,
+      "prepare_ns": 10400,
+      "commit_ns": 4200,
+      "reject_ns": 17700
+    },
+    {
+      "repeat": 5,
+      "iteration": 67,
+      "prepare_ns": 10800,
+      "commit_ns": 3800,
+      "reject_ns": 16900
+    },
+    {
+      "repeat": 5,
+      "iteration": 68,
+      "prepare_ns": 10300,
+      "commit_ns": 3600,
+      "reject_ns": 15800
+    },
+    {
+      "repeat": 5,
+      "iteration": 69,
+      "prepare_ns": 10500,
+      "commit_ns": 10700,
+      "reject_ns": 17300
+    },
+    {
+      "repeat": 5,
+      "iteration": 70,
+      "prepare_ns": 10300,
+      "commit_ns": 3700,
+      "reject_ns": 16400
+    },
+    {
+      "repeat": 5,
+      "iteration": 71,
+      "prepare_ns": 11100,
+      "commit_ns": 3900,
+      "reject_ns": 20300
+    },
+    {
+      "repeat": 5,
+      "iteration": 72,
+      "prepare_ns": 10300,
+      "commit_ns": 4000,
+      "reject_ns": 16700
+    },
+    {
+      "repeat": 5,
+      "iteration": 73,
+      "prepare_ns": 10400,
+      "commit_ns": 3600,
+      "reject_ns": 16300
+    },
+    {
+      "repeat": 5,
+      "iteration": 74,
+      "prepare_ns": 10300,
+      "commit_ns": 3900,
+      "reject_ns": 16400
+    },
+    {
+      "repeat": 5,
+      "iteration": 75,
+      "prepare_ns": 10400,
+      "commit_ns": 4000,
+      "reject_ns": 16100
+    },
+    {
+      "repeat": 5,
+      "iteration": 76,
+      "prepare_ns": 10400,
+      "commit_ns": 3700,
+      "reject_ns": 15900
+    },
+    {
+      "repeat": 5,
+      "iteration": 77,
+      "prepare_ns": 10600,
+      "commit_ns": 3800,
+      "reject_ns": 17300
+    },
+    {
+      "repeat": 5,
+      "iteration": 78,
+      "prepare_ns": 10400,
+      "commit_ns": 4100,
+      "reject_ns": 16900
+    },
+    {
+      "repeat": 5,
+      "iteration": 79,
+      "prepare_ns": 11000,
+      "commit_ns": 3800,
+      "reject_ns": 21100
+    },
+    {
+      "repeat": 5,
+      "iteration": 80,
+      "prepare_ns": 10100,
+      "commit_ns": 3700,
+      "reject_ns": 16000
+    },
+    {
+      "repeat": 5,
+      "iteration": 81,
+      "prepare_ns": 10400,
+      "commit_ns": 6200,
+      "reject_ns": 16200
+    },
+    {
+      "repeat": 5,
+      "iteration": 82,
+      "prepare_ns": 10200,
+      "commit_ns": 3700,
+      "reject_ns": 16100
+    },
+    {
+      "repeat": 5,
+      "iteration": 83,
+      "prepare_ns": 10400,
+      "commit_ns": 3500,
+      "reject_ns": 16200
+    },
+    {
+      "repeat": 5,
+      "iteration": 84,
+      "prepare_ns": 10300,
+      "commit_ns": 4000,
+      "reject_ns": 19300
+    },
+    {
+      "repeat": 5,
+      "iteration": 85,
+      "prepare_ns": 10700,
+      "commit_ns": 3900,
+      "reject_ns": 18600
+    },
+    {
+      "repeat": 5,
+      "iteration": 86,
+      "prepare_ns": 10300,
+      "commit_ns": 3600,
+      "reject_ns": 16300
+    },
+    {
+      "repeat": 5,
+      "iteration": 87,
+      "prepare_ns": 10500,
+      "commit_ns": 6200,
+      "reject_ns": 16200
+    },
+    {
+      "repeat": 5,
+      "iteration": 88,
+      "prepare_ns": 10200,
+      "commit_ns": 3600,
+      "reject_ns": 16200
+    },
+    {
+      "repeat": 5,
+      "iteration": 89,
+      "prepare_ns": 10400,
+      "commit_ns": 3600,
+      "reject_ns": 16100
+    },
+    {
+      "repeat": 5,
+      "iteration": 90,
+      "prepare_ns": 10200,
+      "commit_ns": 4000,
+      "reject_ns": 16800
+    },
+    {
+      "repeat": 5,
+      "iteration": 91,
+      "prepare_ns": 10500,
+      "commit_ns": 3700,
+      "reject_ns": 16600
+    },
+    {
+      "repeat": 5,
+      "iteration": 92,
+      "prepare_ns": 10300,
+      "commit_ns": 3700,
+      "reject_ns": 15900
+    },
+    {
+      "repeat": 5,
+      "iteration": 93,
+      "prepare_ns": 10400,
+      "commit_ns": 9000,
+      "reject_ns": 15900
+    },
+    {
+      "repeat": 5,
+      "iteration": 94,
+      "prepare_ns": 10300,
+      "commit_ns": 3800,
+      "reject_ns": 16300
+    },
+    {
+      "repeat": 5,
+      "iteration": 95,
+      "prepare_ns": 10800,
+      "commit_ns": 4000,
+      "reject_ns": 24400
+    },
+    {
+      "repeat": 5,
+      "iteration": 96,
+      "prepare_ns": 10100,
+      "commit_ns": 4200,
+      "reject_ns": 16700
+    },
+    {
+      "repeat": 5,
+      "iteration": 97,
+      "prepare_ns": 10600,
+      "commit_ns": 3900,
+      "reject_ns": 18300
+    },
+    {
+      "repeat": 5,
+      "iteration": 98,
+      "prepare_ns": 10600,
+      "commit_ns": 3600,
+      "reject_ns": 15700
+    },
+    {
+      "repeat": 5,
+      "iteration": 99,
+      "prepare_ns": 10500,
+      "commit_ns": 4000,
+      "reject_ns": 16600
+    },
+    {
+      "repeat": 5,
+      "iteration": 100,
+      "prepare_ns": 10300,
+      "commit_ns": 3900,
+      "reject_ns": 16000
+    },
+    {
+      "repeat": 5,
+      "iteration": 101,
+      "prepare_ns": 10500,
+      "commit_ns": 4100,
+      "reject_ns": 17000
+    },
+    {
+      "repeat": 5,
+      "iteration": 102,
+      "prepare_ns": 10300,
+      "commit_ns": 3900,
+      "reject_ns": 16700
+    },
+    {
+      "repeat": 5,
+      "iteration": 103,
+      "prepare_ns": 10500,
+      "commit_ns": 3700,
+      "reject_ns": 21700
+    },
+    {
+      "repeat": 5,
+      "iteration": 104,
+      "prepare_ns": 10200,
+      "commit_ns": 3600,
+      "reject_ns": 16000
+    },
+    {
+      "repeat": 5,
+      "iteration": 105,
+      "prepare_ns": 10300,
+      "commit_ns": 3900,
+      "reject_ns": 16800
+    },
+    {
+      "repeat": 5,
+      "iteration": 106,
+      "prepare_ns": 10200,
+      "commit_ns": 3500,
+      "reject_ns": 16200
+    },
+    {
+      "repeat": 5,
+      "iteration": 107,
+      "prepare_ns": 10200,
+      "commit_ns": 3600,
+      "reject_ns": 16200
+    },
+    {
+      "repeat": 5,
+      "iteration": 108,
+      "prepare_ns": 10100,
+      "commit_ns": 3800,
+      "reject_ns": 16600
+    },
+    {
+      "repeat": 5,
+      "iteration": 109,
+      "prepare_ns": 10600,
+      "commit_ns": 3700,
+      "reject_ns": 18700
+    },
+    {
+      "repeat": 5,
+      "iteration": 110,
+      "prepare_ns": 10300,
+      "commit_ns": 3500,
+      "reject_ns": 15900
+    },
+    {
+      "repeat": 5,
+      "iteration": 111,
+      "prepare_ns": 10200,
+      "commit_ns": 11200,
+      "reject_ns": 15900
+    },
+    {
+      "repeat": 5,
+      "iteration": 112,
+      "prepare_ns": 10200,
+      "commit_ns": 3600,
+      "reject_ns": 16200
+    },
+    {
+      "repeat": 5,
+      "iteration": 113,
+      "prepare_ns": 10400,
+      "commit_ns": 3700,
+      "reject_ns": 16100
+    },
+    {
+      "repeat": 5,
+      "iteration": 114,
+      "prepare_ns": 10200,
+      "commit_ns": 3800,
+      "reject_ns": 16800
+    },
+    {
+      "repeat": 5,
+      "iteration": 115,
+      "prepare_ns": 10500,
+      "commit_ns": 3600,
+      "reject_ns": 16600
+    },
+    {
+      "repeat": 5,
+      "iteration": 116,
+      "prepare_ns": 10100,
+      "commit_ns": 3600,
+      "reject_ns": 15800
+    },
+    {
+      "repeat": 5,
+      "iteration": 117,
+      "prepare_ns": 10200,
+      "commit_ns": 3800,
+      "reject_ns": 15800
+    },
+    {
+      "repeat": 5,
+      "iteration": 118,
+      "prepare_ns": 10200,
+      "commit_ns": 3500,
+      "reject_ns": 15900
+    },
+    {
+      "repeat": 5,
+      "iteration": 119,
+      "prepare_ns": 10300,
+      "commit_ns": 3600,
+      "reject_ns": 16200
+    },
+    {
+      "repeat": 5,
+      "iteration": 120,
+      "prepare_ns": 10100,
+      "commit_ns": 4000,
+      "reject_ns": 17100
+    },
+    {
+      "repeat": 5,
+      "iteration": 121,
+      "prepare_ns": 10600,
+      "commit_ns": 3900,
+      "reject_ns": 17400
+    },
+    {
+      "repeat": 5,
+      "iteration": 122,
+      "prepare_ns": 10200,
+      "commit_ns": 3500,
+      "reject_ns": 15800
+    },
+    {
+      "repeat": 5,
+      "iteration": 123,
+      "prepare_ns": 10200,
+      "commit_ns": 3900,
+      "reject_ns": 15900
+    },
+    {
+      "repeat": 5,
+      "iteration": 124,
+      "prepare_ns": 10500,
+      "commit_ns": 3800,
+      "reject_ns": 22000
+    },
+    {
+      "repeat": 5,
+      "iteration": 125,
+      "prepare_ns": 10400,
+      "commit_ns": 3600,
+      "reject_ns": 16200
+    },
+    {
+      "repeat": 5,
+      "iteration": 126,
+      "prepare_ns": 10200,
+      "commit_ns": 4000,
+      "reject_ns": 16700
+    },
+    {
+      "repeat": 5,
+      "iteration": 127,
+      "prepare_ns": 10300,
+      "commit_ns": 3500,
+      "reject_ns": 16000
+    },
+    {
+      "repeat": 6,
+      "iteration": 0,
+      "prepare_ns": 10200,
+      "commit_ns": 3700,
+      "reject_ns": 15800
+    },
+    {
+      "repeat": 6,
+      "iteration": 1,
+      "prepare_ns": 10300,
+      "commit_ns": 4000,
+      "reject_ns": 16000
+    },
+    {
+      "repeat": 6,
+      "iteration": 2,
+      "prepare_ns": 10200,
+      "commit_ns": 3500,
+      "reject_ns": 15800
+    },
+    {
+      "repeat": 6,
+      "iteration": 3,
+      "prepare_ns": 10400,
+      "commit_ns": 3600,
+      "reject_ns": 16200
+    },
+    {
+      "repeat": 6,
+      "iteration": 4,
+      "prepare_ns": 10200,
+      "commit_ns": 4000,
+      "reject_ns": 16900
+    },
+    {
+      "repeat": 6,
+      "iteration": 5,
+      "prepare_ns": 10300,
+      "commit_ns": 3800,
+      "reject_ns": 16400
+    },
+    {
+      "repeat": 6,
+      "iteration": 6,
+      "prepare_ns": 10200,
+      "commit_ns": 3700,
+      "reject_ns": 16400
+    },
+    {
+      "repeat": 6,
+      "iteration": 7,
+      "prepare_ns": 10300,
+      "commit_ns": 3900,
+      "reject_ns": 16200
+    },
+    {
+      "repeat": 6,
+      "iteration": 8,
+      "prepare_ns": 10600,
+      "commit_ns": 3700,
+      "reject_ns": 16300
+    },
+    {
+      "repeat": 6,
+      "iteration": 9,
+      "prepare_ns": 10500,
+      "commit_ns": 3600,
+      "reject_ns": 15800
+    },
+    {
+      "repeat": 6,
+      "iteration": 10,
+      "prepare_ns": 10200,
+      "commit_ns": 4000,
+      "reject_ns": 16900
+    },
+    {
+      "repeat": 6,
+      "iteration": 11,
+      "prepare_ns": 10300,
+      "commit_ns": 3400,
+      "reject_ns": 16100
+    },
+    {
+      "repeat": 6,
+      "iteration": 12,
+      "prepare_ns": 10400,
+      "commit_ns": 4000,
+      "reject_ns": 16900
+    },
+    {
+      "repeat": 6,
+      "iteration": 13,
+      "prepare_ns": 10300,
+      "commit_ns": 11500,
+      "reject_ns": 16100
+    },
+    {
+      "repeat": 6,
+      "iteration": 14,
+      "prepare_ns": 10500,
+      "commit_ns": 4000,
+      "reject_ns": 17200
+    },
+    {
+      "repeat": 6,
+      "iteration": 15,
+      "prepare_ns": 15400,
+      "commit_ns": 5800,
+      "reject_ns": 25200
+    },
+    {
+      "repeat": 6,
+      "iteration": 16,
+      "prepare_ns": 31900,
+      "commit_ns": 6000,
+      "reject_ns": 24700
+    },
+    {
+      "repeat": 6,
+      "iteration": 17,
+      "prepare_ns": 20100,
+      "commit_ns": 6700,
+      "reject_ns": 44000
+    },
+    {
+      "repeat": 6,
+      "iteration": 18,
+      "prepare_ns": 15100,
+      "commit_ns": 5100,
+      "reject_ns": 22400
+    },
+    {
+      "repeat": 6,
+      "iteration": 19,
+      "prepare_ns": 34900,
+      "commit_ns": 8200,
+      "reject_ns": 16900
+    },
+    {
+      "repeat": 6,
+      "iteration": 20,
+      "prepare_ns": 11000,
+      "commit_ns": 4000,
+      "reject_ns": 18800
+    },
+    {
+      "repeat": 6,
+      "iteration": 21,
+      "prepare_ns": 10500,
+      "commit_ns": 3700,
+      "reject_ns": 16200
+    },
+    {
+      "repeat": 6,
+      "iteration": 22,
+      "prepare_ns": 22700,
+      "commit_ns": 4200,
+      "reject_ns": 17100
+    },
+    {
+      "repeat": 6,
+      "iteration": 23,
+      "prepare_ns": 10700,
+      "commit_ns": 4000,
+      "reject_ns": 20000
+    },
+    {
+      "repeat": 6,
+      "iteration": 24,
+      "prepare_ns": 10500,
+      "commit_ns": 3900,
+      "reject_ns": 20600
+    },
+    {
+      "repeat": 6,
+      "iteration": 25,
+      "prepare_ns": 29500,
+      "commit_ns": 9400,
+      "reject_ns": 16200
+    },
+    {
+      "repeat": 6,
+      "iteration": 26,
+      "prepare_ns": 10800,
+      "commit_ns": 3700,
+      "reject_ns": 18700
+    },
+    {
+      "repeat": 6,
+      "iteration": 27,
+      "prepare_ns": 10200,
+      "commit_ns": 3700,
+      "reject_ns": 15900
+    },
+    {
+      "repeat": 6,
+      "iteration": 28,
+      "prepare_ns": 21600,
+      "commit_ns": 4000,
+      "reject_ns": 17000
+    },
+    {
+      "repeat": 6,
+      "iteration": 29,
+      "prepare_ns": 10600,
+      "commit_ns": 3800,
+      "reject_ns": 17400
+    },
+    {
+      "repeat": 6,
+      "iteration": 30,
+      "prepare_ns": 10700,
+      "commit_ns": 4000,
+      "reject_ns": 17500
+    },
+    {
+      "repeat": 6,
+      "iteration": 31,
+      "prepare_ns": 35600,
+      "commit_ns": 15500,
+      "reject_ns": 23400
+    },
+    {
+      "repeat": 6,
+      "iteration": 32,
+      "prepare_ns": 10900,
+      "commit_ns": 4200,
+      "reject_ns": 19500
+    },
+    {
+      "repeat": 6,
+      "iteration": 33,
+      "prepare_ns": 10200,
+      "commit_ns": 3700,
+      "reject_ns": 15900
+    },
+    {
+      "repeat": 6,
+      "iteration": 34,
+      "prepare_ns": 23400,
+      "commit_ns": 4400,
+      "reject_ns": 17400
+    },
+    {
+      "repeat": 6,
+      "iteration": 35,
+      "prepare_ns": 10500,
+      "commit_ns": 3900,
+      "reject_ns": 18600
+    },
+    {
+      "repeat": 6,
+      "iteration": 36,
+      "prepare_ns": 11500,
+      "commit_ns": 4900,
+      "reject_ns": 21900
+    },
+    {
+      "repeat": 6,
+      "iteration": 37,
+      "prepare_ns": 27000,
+      "commit_ns": 9300,
+      "reject_ns": 16600
+    },
+    {
+      "repeat": 6,
+      "iteration": 38,
+      "prepare_ns": 11500,
+      "commit_ns": 4100,
+      "reject_ns": 19800
+    },
+    {
+      "repeat": 6,
+      "iteration": 39,
+      "prepare_ns": 10400,
+      "commit_ns": 3700,
+      "reject_ns": 16300
+    },
+    {
+      "repeat": 6,
+      "iteration": 40,
+      "prepare_ns": 24800,
+      "commit_ns": 4200,
+      "reject_ns": 16900
+    },
+    {
+      "repeat": 6,
+      "iteration": 41,
+      "prepare_ns": 10600,
+      "commit_ns": 3900,
+      "reject_ns": 19900
+    },
+    {
+      "repeat": 6,
+      "iteration": 42,
+      "prepare_ns": 10300,
+      "commit_ns": 3900,
+      "reject_ns": 16500
+    },
+    {
+      "repeat": 6,
+      "iteration": 43,
+      "prepare_ns": 30300,
+      "commit_ns": 10100,
+      "reject_ns": 16400
+    },
+    {
+      "repeat": 6,
+      "iteration": 44,
+      "prepare_ns": 11000,
+      "commit_ns": 4100,
+      "reject_ns": 20300
+    },
+    {
+      "repeat": 6,
+      "iteration": 45,
+      "prepare_ns": 11500,
+      "commit_ns": 4100,
+      "reject_ns": 22100
+    },
+    {
+      "repeat": 6,
+      "iteration": 46,
+      "prepare_ns": 28400,
+      "commit_ns": 4300,
+      "reject_ns": 20400
+    },
+    {
+      "repeat": 6,
+      "iteration": 47,
+      "prepare_ns": 10900,
+      "commit_ns": 3900,
+      "reject_ns": 18200
+    },
+    {
+      "repeat": 6,
+      "iteration": 48,
+      "prepare_ns": 10100,
+      "commit_ns": 3700,
+      "reject_ns": 16800
+    },
+    {
+      "repeat": 6,
+      "iteration": 49,
+      "prepare_ns": 26400,
+      "commit_ns": 10900,
+      "reject_ns": 16400
+    },
+    {
+      "repeat": 6,
+      "iteration": 50,
+      "prepare_ns": 10700,
+      "commit_ns": 4200,
+      "reject_ns": 17400
+    },
+    {
+      "repeat": 6,
+      "iteration": 51,
+      "prepare_ns": 10300,
+      "commit_ns": 4000,
+      "reject_ns": 16200
+    },
+    {
+      "repeat": 6,
+      "iteration": 52,
+      "prepare_ns": 48100,
+      "commit_ns": 7600,
+      "reject_ns": 18600
+    },
+    {
+      "repeat": 6,
+      "iteration": 53,
+      "prepare_ns": 11300,
+      "commit_ns": 4200,
+      "reject_ns": 21800
+    },
+    {
+      "repeat": 6,
+      "iteration": 54,
+      "prepare_ns": 10300,
+      "commit_ns": 4100,
+      "reject_ns": 17400
+    },
+    {
+      "repeat": 6,
+      "iteration": 55,
+      "prepare_ns": 28400,
+      "commit_ns": 13900,
+      "reject_ns": 19400
+    },
+    {
+      "repeat": 6,
+      "iteration": 56,
+      "prepare_ns": 13000,
+      "commit_ns": 4600,
+      "reject_ns": 25600
+    },
+    {
+      "repeat": 6,
+      "iteration": 57,
+      "prepare_ns": 10500,
+      "commit_ns": 3800,
+      "reject_ns": 16400
+    },
+    {
+      "repeat": 6,
+      "iteration": 58,
+      "prepare_ns": 23300,
+      "commit_ns": 4100,
+      "reject_ns": 17100
+    },
+    {
+      "repeat": 6,
+      "iteration": 59,
+      "prepare_ns": 10900,
+      "commit_ns": 3800,
+      "reject_ns": 19000
+    },
+    {
+      "repeat": 6,
+      "iteration": 60,
+      "prepare_ns": 10300,
+      "commit_ns": 3900,
+      "reject_ns": 16700
+    },
+    {
+      "repeat": 6,
+      "iteration": 61,
+      "prepare_ns": 29100,
+      "commit_ns": 9300,
+      "reject_ns": 16200
+    },
+    {
+      "repeat": 6,
+      "iteration": 62,
+      "prepare_ns": 11000,
+      "commit_ns": 3800,
+      "reject_ns": 17400
+    },
+    {
+      "repeat": 6,
+      "iteration": 63,
+      "prepare_ns": 10600,
+      "commit_ns": 3600,
+      "reject_ns": 16500
+    },
+    {
+      "repeat": 6,
+      "iteration": 64,
+      "prepare_ns": 24000,
+      "commit_ns": 4100,
+      "reject_ns": 16900
+    },
+    {
+      "repeat": 6,
+      "iteration": 65,
+      "prepare_ns": 11000,
+      "commit_ns": 3900,
+      "reject_ns": 18700
+    },
+    {
+      "repeat": 6,
+      "iteration": 66,
+      "prepare_ns": 10900,
+      "commit_ns": 4000,
+      "reject_ns": 17700
+    },
+    {
+      "repeat": 6,
+      "iteration": 67,
+      "prepare_ns": 34700,
+      "commit_ns": 10500,
+      "reject_ns": 15800
+    },
+    {
+      "repeat": 6,
+      "iteration": 68,
+      "prepare_ns": 10700,
+      "commit_ns": 3700,
+      "reject_ns": 17500
+    },
+    {
+      "repeat": 6,
+      "iteration": 69,
+      "prepare_ns": 10300,
+      "commit_ns": 3700,
+      "reject_ns": 16100
+    },
+    {
+      "repeat": 6,
+      "iteration": 70,
+      "prepare_ns": 28600,
+      "commit_ns": 4400,
+      "reject_ns": 20700
+    },
+    {
+      "repeat": 6,
+      "iteration": 71,
+      "prepare_ns": 10900,
+      "commit_ns": 3800,
+      "reject_ns": 18100
+    },
+    {
+      "repeat": 6,
+      "iteration": 72,
+      "prepare_ns": 10700,
+      "commit_ns": 4000,
+      "reject_ns": 17200
+    },
+    {
+      "repeat": 6,
+      "iteration": 73,
+      "prepare_ns": 29100,
+      "commit_ns": 9800,
+      "reject_ns": 16200
+    },
+    {
+      "repeat": 6,
+      "iteration": 74,
+      "prepare_ns": 10400,
+      "commit_ns": 3800,
+      "reject_ns": 17000
+    },
+    {
+      "repeat": 6,
+      "iteration": 75,
+      "prepare_ns": 10800,
+      "commit_ns": 3900,
+      "reject_ns": 19400
+    },
+    {
+      "repeat": 6,
+      "iteration": 76,
+      "prepare_ns": 26700,
+      "commit_ns": 4300,
+      "reject_ns": 17300
+    },
+    {
+      "repeat": 6,
+      "iteration": 77,
+      "prepare_ns": 10500,
+      "commit_ns": 3900,
+      "reject_ns": 17300
+    },
+    {
+      "repeat": 6,
+      "iteration": 78,
+      "prepare_ns": 10800,
+      "commit_ns": 3900,
+      "reject_ns": 17700
+    },
+    {
+      "repeat": 6,
+      "iteration": 79,
+      "prepare_ns": 35200,
+      "commit_ns": 13900,
+      "reject_ns": 19300
+    },
+    {
+      "repeat": 6,
+      "iteration": 80,
+      "prepare_ns": 11400,
+      "commit_ns": 4100,
+      "reject_ns": 21400
+    },
+    {
+      "repeat": 6,
+      "iteration": 81,
+      "prepare_ns": 11000,
+      "commit_ns": 4300,
+      "reject_ns": 20900
+    },
+    {
+      "repeat": 6,
+      "iteration": 82,
+      "prepare_ns": 43600,
+      "commit_ns": 7300,
+      "reject_ns": 36800
+    },
+    {
+      "repeat": 6,
+      "iteration": 83,
+      "prepare_ns": 11700,
+      "commit_ns": 5100,
+      "reject_ns": 25300
+    },
+    {
+      "repeat": 6,
+      "iteration": 84,
+      "prepare_ns": 15100,
+      "commit_ns": 6500,
+      "reject_ns": 26500
+    },
+    {
+      "repeat": 6,
+      "iteration": 85,
+      "prepare_ns": 34900,
+      "commit_ns": 8400,
+      "reject_ns": 17600
+    },
+    {
+      "repeat": 6,
+      "iteration": 86,
+      "prepare_ns": 10500,
+      "commit_ns": 4100,
+      "reject_ns": 17400
+    },
+    {
+      "repeat": 6,
+      "iteration": 87,
+      "prepare_ns": 10500,
+      "commit_ns": 3800,
+      "reject_ns": 16600
+    },
+    {
+      "repeat": 6,
+      "iteration": 88,
+      "prepare_ns": 28500,
+      "commit_ns": 4300,
+      "reject_ns": 17200
+    },
+    {
+      "repeat": 6,
+      "iteration": 89,
+      "prepare_ns": 10800,
+      "commit_ns": 3900,
+      "reject_ns": 20000
+    },
+    {
+      "repeat": 6,
+      "iteration": 90,
+      "prepare_ns": 12100,
+      "commit_ns": 5600,
+      "reject_ns": 19100
+    },
+    {
+      "repeat": 6,
+      "iteration": 91,
+      "prepare_ns": 41000,
+      "commit_ns": 13100,
+      "reject_ns": 24600
+    },
+    {
+      "repeat": 6,
+      "iteration": 92,
+      "prepare_ns": 14300,
+      "commit_ns": 5900,
+      "reject_ns": 24500
+    },
+    {
+      "repeat": 6,
+      "iteration": 93,
+      "prepare_ns": 10400,
+      "commit_ns": 4200,
+      "reject_ns": 17100
+    },
+    {
+      "repeat": 6,
+      "iteration": 94,
+      "prepare_ns": 25600,
+      "commit_ns": 4300,
+      "reject_ns": 17100
+    },
+    {
+      "repeat": 6,
+      "iteration": 95,
+      "prepare_ns": 11000,
+      "commit_ns": 3800,
+      "reject_ns": 21000
+    },
+    {
+      "repeat": 6,
+      "iteration": 96,
+      "prepare_ns": 10400,
+      "commit_ns": 4100,
+      "reject_ns": 16900
+    },
+    {
+      "repeat": 6,
+      "iteration": 97,
+      "prepare_ns": 27900,
+      "commit_ns": 10100,
+      "reject_ns": 16400
+    },
+    {
+      "repeat": 6,
+      "iteration": 98,
+      "prepare_ns": 11500,
+      "commit_ns": 4300,
+      "reject_ns": 22600
+    },
+    {
+      "repeat": 6,
+      "iteration": 99,
+      "prepare_ns": 10600,
+      "commit_ns": 3800,
+      "reject_ns": 17000
+    },
+    {
+      "repeat": 6,
+      "iteration": 100,
+      "prepare_ns": 25700,
+      "commit_ns": 4500,
+      "reject_ns": 17300
+    },
+    {
+      "repeat": 6,
+      "iteration": 101,
+      "prepare_ns": 10700,
+      "commit_ns": 4000,
+      "reject_ns": 18100
+    },
+    {
+      "repeat": 6,
+      "iteration": 102,
+      "prepare_ns": 10400,
+      "commit_ns": 4200,
+      "reject_ns": 19700
+    },
+    {
+      "repeat": 6,
+      "iteration": 103,
+      "prepare_ns": 28700,
+      "commit_ns": 10100,
+      "reject_ns": 16300
+    },
+    {
+      "repeat": 6,
+      "iteration": 104,
+      "prepare_ns": 10900,
+      "commit_ns": 4100,
+      "reject_ns": 21400
+    },
+    {
+      "repeat": 6,
+      "iteration": 105,
+      "prepare_ns": 10500,
+      "commit_ns": 3700,
+      "reject_ns": 16400
+    },
+    {
+      "repeat": 6,
+      "iteration": 106,
+      "prepare_ns": 26500,
+      "commit_ns": 4200,
+      "reject_ns": 17200
+    },
+    {
+      "repeat": 6,
+      "iteration": 107,
+      "prepare_ns": 10900,
+      "commit_ns": 3800,
+      "reject_ns": 18200
+    },
+    {
+      "repeat": 6,
+      "iteration": 108,
+      "prepare_ns": 10700,
+      "commit_ns": 3600,
+      "reject_ns": 16000
+    },
+    {
+      "repeat": 6,
+      "iteration": 109,
+      "prepare_ns": 32400,
+      "commit_ns": 8000,
+      "reject_ns": 16300
+    },
+    {
+      "repeat": 6,
+      "iteration": 110,
+      "prepare_ns": 10800,
+      "commit_ns": 3800,
+      "reject_ns": 17800
+    },
+    {
+      "repeat": 6,
+      "iteration": 111,
+      "prepare_ns": 10500,
+      "commit_ns": 3800,
+      "reject_ns": 16600
+    },
+    {
+      "repeat": 6,
+      "iteration": 112,
+      "prepare_ns": 24100,
+      "commit_ns": 4300,
+      "reject_ns": 18800
+    },
+    {
+      "repeat": 6,
+      "iteration": 113,
+      "prepare_ns": 10500,
+      "commit_ns": 3700,
+      "reject_ns": 18300
+    },
+    {
+      "repeat": 6,
+      "iteration": 114,
+      "prepare_ns": 10300,
+      "commit_ns": 3800,
+      "reject_ns": 16900
+    },
+    {
+      "repeat": 6,
+      "iteration": 115,
+      "prepare_ns": 26000,
+      "commit_ns": 8400,
+      "reject_ns": 21400
+    },
+    {
+      "repeat": 6,
+      "iteration": 116,
+      "prepare_ns": 10600,
+      "commit_ns": 3900,
+      "reject_ns": 17300
+    },
+    {
+      "repeat": 6,
+      "iteration": 117,
+      "prepare_ns": 10100,
+      "commit_ns": 3600,
+      "reject_ns": 16600
+    },
+    {
+      "repeat": 6,
+      "iteration": 118,
+      "prepare_ns": 22800,
+      "commit_ns": 4100,
+      "reject_ns": 19100
+    },
+    {
+      "repeat": 6,
+      "iteration": 119,
+      "prepare_ns": 10700,
+      "commit_ns": 3800,
+      "reject_ns": 17200
+    },
+    {
+      "repeat": 6,
+      "iteration": 120,
+      "prepare_ns": 10200,
+      "commit_ns": 3900,
+      "reject_ns": 16800
+    },
+    {
+      "repeat": 6,
+      "iteration": 121,
+      "prepare_ns": 28200,
+      "commit_ns": 8900,
+      "reject_ns": 16300
+    },
+    {
+      "repeat": 6,
+      "iteration": 122,
+      "prepare_ns": 12100,
+      "commit_ns": 4500,
+      "reject_ns": 21300
+    },
+    {
+      "repeat": 6,
+      "iteration": 123,
+      "prepare_ns": 10500,
+      "commit_ns": 3800,
+      "reject_ns": 16100
+    },
+    {
+      "repeat": 6,
+      "iteration": 124,
+      "prepare_ns": 23200,
+      "commit_ns": 4300,
+      "reject_ns": 17300
+    },
+    {
+      "repeat": 6,
+      "iteration": 125,
+      "prepare_ns": 10600,
+      "commit_ns": 3700,
+      "reject_ns": 20000
+    },
+    {
+      "repeat": 6,
+      "iteration": 126,
+      "prepare_ns": 10400,
+      "commit_ns": 3900,
+      "reject_ns": 16900
+    },
+    {
+      "repeat": 6,
+      "iteration": 127,
+      "prepare_ns": 29100,
+      "commit_ns": 10100,
+      "reject_ns": 16100
+    },
+    {
+      "repeat": 7,
+      "iteration": 0,
+      "prepare_ns": 10300,
+      "commit_ns": 3800,
+      "reject_ns": 17200
+    },
+    {
+      "repeat": 7,
+      "iteration": 1,
+      "prepare_ns": 10300,
+      "commit_ns": 3700,
+      "reject_ns": 15800
+    },
+    {
+      "repeat": 7,
+      "iteration": 2,
+      "prepare_ns": 22200,
+      "commit_ns": 4400,
+      "reject_ns": 20300
+    },
+    {
+      "repeat": 7,
+      "iteration": 3,
+      "prepare_ns": 10500,
+      "commit_ns": 3800,
+      "reject_ns": 17300
+    },
+    {
+      "repeat": 7,
+      "iteration": 4,
+      "prepare_ns": 10100,
+      "commit_ns": 3900,
+      "reject_ns": 17200
+    },
+    {
+      "repeat": 7,
+      "iteration": 5,
+      "prepare_ns": 27500,
+      "commit_ns": 9200,
+      "reject_ns": 18100
+    },
+    {
+      "repeat": 7,
+      "iteration": 6,
+      "prepare_ns": 10500,
+      "commit_ns": 4000,
+      "reject_ns": 20500
+    },
+    {
+      "repeat": 7,
+      "iteration": 7,
+      "prepare_ns": 10400,
+      "commit_ns": 4000,
+      "reject_ns": 16800
+    },
+    {
+      "repeat": 7,
+      "iteration": 8,
+      "prepare_ns": 22700,
+      "commit_ns": 3900,
+      "reject_ns": 16800
+    },
+    {
+      "repeat": 7,
+      "iteration": 9,
+      "prepare_ns": 10400,
+      "commit_ns": 3700,
+      "reject_ns": 17200
+    },
+    {
+      "repeat": 7,
+      "iteration": 10,
+      "prepare_ns": 10400,
+      "commit_ns": 3800,
+      "reject_ns": 16800
+    },
+    {
+      "repeat": 7,
+      "iteration": 11,
+      "prepare_ns": 27400,
+      "commit_ns": 9000,
+      "reject_ns": 16000
+    },
+    {
+      "repeat": 7,
+      "iteration": 12,
+      "prepare_ns": 10200,
+      "commit_ns": 3800,
+      "reject_ns": 17400
+    },
+    {
+      "repeat": 7,
+      "iteration": 13,
+      "prepare_ns": 10300,
+      "commit_ns": 3800,
+      "reject_ns": 15900
+    },
+    {
+      "repeat": 7,
+      "iteration": 14,
+      "prepare_ns": 24500,
+      "commit_ns": 4300,
+      "reject_ns": 20600
+    },
+    {
+      "repeat": 7,
+      "iteration": 15,
+      "prepare_ns": 10500,
+      "commit_ns": 3800,
+      "reject_ns": 17300
+    },
+    {
+      "repeat": 7,
+      "iteration": 16,
+      "prepare_ns": 10300,
+      "commit_ns": 3800,
+      "reject_ns": 17100
+    },
+    {
+      "repeat": 7,
+      "iteration": 17,
+      "prepare_ns": 32600,
+      "commit_ns": 8800,
+      "reject_ns": 16100
+    },
+    {
+      "repeat": 7,
+      "iteration": 18,
+      "prepare_ns": 10600,
+      "commit_ns": 3900,
+      "reject_ns": 20900
+    },
+    {
+      "repeat": 7,
+      "iteration": 19,
+      "prepare_ns": 11000,
+      "commit_ns": 3800,
+      "reject_ns": 19200
+    },
+    {
+      "repeat": 7,
+      "iteration": 20,
+      "prepare_ns": 31900,
+      "commit_ns": 4800,
+      "reject_ns": 17000
+    },
+    {
+      "repeat": 7,
+      "iteration": 21,
+      "prepare_ns": 11800,
+      "commit_ns": 4700,
+      "reject_ns": 18300
+    },
+    {
+      "repeat": 7,
+      "iteration": 22,
+      "prepare_ns": 10300,
+      "commit_ns": 4000,
+      "reject_ns": 16800
+    },
+    {
+      "repeat": 7,
+      "iteration": 23,
+      "prepare_ns": 26300,
+      "commit_ns": 8400,
+      "reject_ns": 21700
+    },
+    {
+      "repeat": 7,
+      "iteration": 24,
+      "prepare_ns": 10300,
+      "commit_ns": 3800,
+      "reject_ns": 17300
+    },
+    {
+      "repeat": 7,
+      "iteration": 25,
+      "prepare_ns": 10300,
+      "commit_ns": 3600,
+      "reject_ns": 16200
+    },
+    {
+      "repeat": 7,
+      "iteration": 26,
+      "prepare_ns": 22700,
+      "commit_ns": 4300,
+      "reject_ns": 17400
+    },
+    {
+      "repeat": 7,
+      "iteration": 27,
+      "prepare_ns": 10500,
+      "commit_ns": 3700,
+      "reject_ns": 20100
+    },
+    {
+      "repeat": 7,
+      "iteration": 28,
+      "prepare_ns": 10100,
+      "commit_ns": 3700,
+      "reject_ns": 17100
+    },
+    {
+      "repeat": 7,
+      "iteration": 29,
+      "prepare_ns": 31000,
+      "commit_ns": 8100,
+      "reject_ns": 16300
+    },
+    {
+      "repeat": 7,
+      "iteration": 30,
+      "prepare_ns": 10500,
+      "commit_ns": 4100,
+      "reject_ns": 21600
+    },
+    {
+      "repeat": 7,
+      "iteration": 31,
+      "prepare_ns": 10200,
+      "commit_ns": 3500,
+      "reject_ns": 16100
+    },
+    {
+      "repeat": 7,
+      "iteration": 32,
+      "prepare_ns": 26800,
+      "commit_ns": 4300,
+      "reject_ns": 17600
+    },
+    {
+      "repeat": 7,
+      "iteration": 33,
+      "prepare_ns": 10700,
+      "commit_ns": 3900,
+      "reject_ns": 18700
+    },
+    {
+      "repeat": 7,
+      "iteration": 34,
+      "prepare_ns": 10400,
+      "commit_ns": 3900,
+      "reject_ns": 17000
+    },
+    {
+      "repeat": 7,
+      "iteration": 35,
+      "prepare_ns": 29100,
+      "commit_ns": 8900,
+      "reject_ns": 16200
+    },
+    {
+      "repeat": 7,
+      "iteration": 36,
+      "prepare_ns": 10300,
+      "commit_ns": 4000,
+      "reject_ns": 17400
+    },
+    {
+      "repeat": 7,
+      "iteration": 37,
+      "prepare_ns": 10500,
+      "commit_ns": 3700,
+      "reject_ns": 16100
+    },
+    {
+      "repeat": 7,
+      "iteration": 38,
+      "prepare_ns": 27300,
+      "commit_ns": 4300,
+      "reject_ns": 20100
+    },
+    {
+      "repeat": 7,
+      "iteration": 39,
+      "prepare_ns": 10900,
+      "commit_ns": 3900,
+      "reject_ns": 20000
+    },
+    {
+      "repeat": 7,
+      "iteration": 40,
+      "prepare_ns": 10300,
+      "commit_ns": 4400,
+      "reject_ns": 17200
+    },
+    {
+      "repeat": 7,
+      "iteration": 41,
+      "prepare_ns": 30900,
+      "commit_ns": 7900,
+      "reject_ns": 16400
+    },
+    {
+      "repeat": 7,
+      "iteration": 42,
+      "prepare_ns": 10300,
+      "commit_ns": 4000,
+      "reject_ns": 17900
+    },
+    {
+      "repeat": 7,
+      "iteration": 43,
+      "prepare_ns": 10600,
+      "commit_ns": 3800,
+      "reject_ns": 16300
+    },
+    {
+      "repeat": 7,
+      "iteration": 44,
+      "prepare_ns": 25500,
+      "commit_ns": 4400,
+      "reject_ns": 21300
+    },
+    {
+      "repeat": 7,
+      "iteration": 45,
+      "prepare_ns": 10700,
+      "commit_ns": 3700,
+      "reject_ns": 18600
+    },
+    {
+      "repeat": 7,
+      "iteration": 46,
+      "prepare_ns": 10300,
+      "commit_ns": 4000,
+      "reject_ns": 17100
+    },
+    {
+      "repeat": 7,
+      "iteration": 47,
+      "prepare_ns": 27500,
+      "commit_ns": 9700,
+      "reject_ns": 19400
+    },
+    {
+      "repeat": 7,
+      "iteration": 48,
+      "prepare_ns": 10400,
+      "commit_ns": 3900,
+      "reject_ns": 18900
+    },
+    {
+      "repeat": 7,
+      "iteration": 49,
+      "prepare_ns": 10500,
+      "commit_ns": 3800,
+      "reject_ns": 15900
+    },
+    {
+      "repeat": 7,
+      "iteration": 50,
+      "prepare_ns": 26500,
+      "commit_ns": 4200,
+      "reject_ns": 20500
+    },
+    {
+      "repeat": 7,
+      "iteration": 51,
+      "prepare_ns": 10500,
+      "commit_ns": 3800,
+      "reject_ns": 17300
+    },
+    {
+      "repeat": 7,
+      "iteration": 52,
+      "prepare_ns": 10400,
+      "commit_ns": 4000,
+      "reject_ns": 17000
+    },
+    {
+      "repeat": 7,
+      "iteration": 53,
+      "prepare_ns": 30600,
+      "commit_ns": 8000,
+      "reject_ns": 15900
+    },
+    {
+      "repeat": 7,
+      "iteration": 54,
+      "prepare_ns": 10300,
+      "commit_ns": 3800,
+      "reject_ns": 17400
+    },
+    {
+      "repeat": 7,
+      "iteration": 55,
+      "prepare_ns": 11200,
+      "commit_ns": 4000,
+      "reject_ns": 20800
+    },
+    {
+      "repeat": 7,
+      "iteration": 56,
+      "prepare_ns": 26300,
+      "commit_ns": 4200,
+      "reject_ns": 19900
+    },
+    {
+      "repeat": 7,
+      "iteration": 57,
+      "prepare_ns": 10500,
+      "commit_ns": 4000,
+      "reject_ns": 18400
+    },
+    {
+      "repeat": 7,
+      "iteration": 58,
+      "prepare_ns": 10300,
+      "commit_ns": 4000,
+      "reject_ns": 17100
+    },
+    {
+      "repeat": 7,
+      "iteration": 59,
+      "prepare_ns": 31300,
+      "commit_ns": 8300,
+      "reject_ns": 15700
+    },
+    {
+      "repeat": 7,
+      "iteration": 60,
+      "prepare_ns": 10400,
+      "commit_ns": 3800,
+      "reject_ns": 19000
+    },
+    {
+      "repeat": 7,
+      "iteration": 61,
+      "prepare_ns": 10500,
+      "commit_ns": 3600,
+      "reject_ns": 15800
+    },
+    {
+      "repeat": 7,
+      "iteration": 62,
+      "prepare_ns": 22900,
+      "commit_ns": 4500,
+      "reject_ns": 17600
+    },
+    {
+      "repeat": 7,
+      "iteration": 63,
+      "prepare_ns": 15400,
+      "commit_ns": 5500,
+      "reject_ns": 18300
+    },
+    {
+      "repeat": 7,
+      "iteration": 64,
+      "prepare_ns": 13900,
+      "commit_ns": 5000,
+      "reject_ns": 22600
+    },
+    {
+      "repeat": 7,
+      "iteration": 65,
+      "prepare_ns": 36900,
+      "commit_ns": 13000,
+      "reject_ns": 20600
+    },
+    {
+      "repeat": 7,
+      "iteration": 66,
+      "prepare_ns": 14900,
+      "commit_ns": 5600,
+      "reject_ns": 24200
+    },
+    {
+      "repeat": 7,
+      "iteration": 67,
+      "prepare_ns": 15200,
+      "commit_ns": 5800,
+      "reject_ns": 23700
+    },
+    {
+      "repeat": 7,
+      "iteration": 68,
+      "prepare_ns": 37700,
+      "commit_ns": 6600,
+      "reject_ns": 30100
+    },
+    {
+      "repeat": 7,
+      "iteration": 69,
+      "prepare_ns": 16900,
+      "commit_ns": 5700,
+      "reject_ns": 26000
+    },
+    {
+      "repeat": 7,
+      "iteration": 70,
+      "prepare_ns": 16300,
+      "commit_ns": 5900,
+      "reject_ns": 25700
+    },
+    {
+      "repeat": 7,
+      "iteration": 71,
+      "prepare_ns": 30800,
+      "commit_ns": 11300,
+      "reject_ns": 23600
+    },
+    {
+      "repeat": 7,
+      "iteration": 72,
+      "prepare_ns": 10700,
+      "commit_ns": 4100,
+      "reject_ns": 19400
+    },
+    {
+      "repeat": 7,
+      "iteration": 73,
+      "prepare_ns": 10800,
+      "commit_ns": 3800,
+      "reject_ns": 16700
+    },
+    {
+      "repeat": 7,
+      "iteration": 74,
+      "prepare_ns": 24800,
+      "commit_ns": 4500,
+      "reject_ns": 17600
+    },
+    {
+      "repeat": 7,
+      "iteration": 75,
+      "prepare_ns": 10700,
+      "commit_ns": 3800,
+      "reject_ns": 17200
+    },
+    {
+      "repeat": 7,
+      "iteration": 76,
+      "prepare_ns": 10400,
+      "commit_ns": 3900,
+      "reject_ns": 16800
+    },
+    {
+      "repeat": 7,
+      "iteration": 77,
+      "prepare_ns": 31400,
+      "commit_ns": 9800,
+      "reject_ns": 16100
+    },
+    {
+      "repeat": 7,
+      "iteration": 78,
+      "prepare_ns": 10300,
+      "commit_ns": 4100,
+      "reject_ns": 19000
+    },
+    {
+      "repeat": 7,
+      "iteration": 79,
+      "prepare_ns": 10300,
+      "commit_ns": 3600,
+      "reject_ns": 16100
+    },
+    {
+      "repeat": 7,
+      "iteration": 80,
+      "prepare_ns": 25000,
+      "commit_ns": 4200,
+      "reject_ns": 17100
+    },
+    {
+      "repeat": 7,
+      "iteration": 81,
+      "prepare_ns": 10600,
+      "commit_ns": 3800,
+      "reject_ns": 17100
+    },
+    {
+      "repeat": 7,
+      "iteration": 82,
+      "prepare_ns": 10400,
+      "commit_ns": 4200,
+      "reject_ns": 17000
+    },
+    {
+      "repeat": 7,
+      "iteration": 83,
+      "prepare_ns": 35500,
+      "commit_ns": 8000,
+      "reject_ns": 16800
+    },
+    {
+      "repeat": 7,
+      "iteration": 84,
+      "prepare_ns": 10500,
+      "commit_ns": 4300,
+      "reject_ns": 19200
+    },
+    {
+      "repeat": 7,
+      "iteration": 85,
+      "prepare_ns": 10500,
+      "commit_ns": 3900,
+      "reject_ns": 17300
+    },
+    {
+      "repeat": 7,
+      "iteration": 86,
+      "prepare_ns": 24500,
+      "commit_ns": 4200,
+      "reject_ns": 18300
+    },
+    {
+      "repeat": 7,
+      "iteration": 87,
+      "prepare_ns": 10400,
+      "commit_ns": 3800,
+      "reject_ns": 17200
+    },
+    {
+      "repeat": 7,
+      "iteration": 88,
+      "prepare_ns": 10400,
+      "commit_ns": 4000,
+      "reject_ns": 17000
+    },
+    {
+      "repeat": 7,
+      "iteration": 89,
+      "prepare_ns": 29400,
+      "commit_ns": 9300,
+      "reject_ns": 16200
+    },
+    {
+      "repeat": 7,
+      "iteration": 90,
+      "prepare_ns": 10600,
+      "commit_ns": 4000,
+      "reject_ns": 20300
+    },
+    {
+      "repeat": 7,
+      "iteration": 91,
+      "prepare_ns": 10200,
+      "commit_ns": 3600,
+      "reject_ns": 16000
+    },
+    {
+      "repeat": 7,
+      "iteration": 92,
+      "prepare_ns": 41500,
+      "commit_ns": 6700,
+      "reject_ns": 27400
+    },
+    {
+      "repeat": 7,
+      "iteration": 93,
+      "prepare_ns": 20900,
+      "commit_ns": 5800,
+      "reject_ns": 31500
+    },
+    {
+      "repeat": 7,
+      "iteration": 94,
+      "prepare_ns": 15500,
+      "commit_ns": 6500,
+      "reject_ns": 24100
+    },
+    {
+      "repeat": 7,
+      "iteration": 95,
+      "prepare_ns": 48000,
+      "commit_ns": 11800,
+      "reject_ns": 28200
+    },
+    {
+      "repeat": 7,
+      "iteration": 96,
+      "prepare_ns": 10900,
+      "commit_ns": 4900,
+      "reject_ns": 23800
+    },
+    {
+      "repeat": 7,
+      "iteration": 97,
+      "prepare_ns": 10700,
+      "commit_ns": 3900,
+      "reject_ns": 16600
+    },
+    {
+      "repeat": 7,
+      "iteration": 98,
+      "prepare_ns": 33400,
+      "commit_ns": 6500,
+      "reject_ns": 27300
+    },
+    {
+      "repeat": 7,
+      "iteration": 99,
+      "prepare_ns": 10900,
+      "commit_ns": 4100,
+      "reject_ns": 21900
+    },
+    {
+      "repeat": 7,
+      "iteration": 100,
+      "prepare_ns": 10100,
+      "commit_ns": 4000,
+      "reject_ns": 17200
+    },
+    {
+      "repeat": 7,
+      "iteration": 101,
+      "prepare_ns": 30900,
+      "commit_ns": 10000,
+      "reject_ns": 16300
+    },
+    {
+      "repeat": 7,
+      "iteration": 102,
+      "prepare_ns": 10500,
+      "commit_ns": 4000,
+      "reject_ns": 20300
+    },
+    {
+      "repeat": 7,
+      "iteration": 103,
+      "prepare_ns": 18500,
+      "commit_ns": 5900,
+      "reject_ns": 25200
+    },
+    {
+      "repeat": 7,
+      "iteration": 104,
+      "prepare_ns": 31900,
+      "commit_ns": 5200,
+      "reject_ns": 22700
+    },
+    {
+      "repeat": 7,
+      "iteration": 105,
+      "prepare_ns": 12400,
+      "commit_ns": 4300,
+      "reject_ns": 24900
+    },
+    {
+      "repeat": 7,
+      "iteration": 106,
+      "prepare_ns": 14100,
+      "commit_ns": 4600,
+      "reject_ns": 21200
+    },
+    {
+      "repeat": 7,
+      "iteration": 107,
+      "prepare_ns": 38600,
+      "commit_ns": 9600,
+      "reject_ns": 25200
+    },
+    {
+      "repeat": 7,
+      "iteration": 108,
+      "prepare_ns": 10300,
+      "commit_ns": 4100,
+      "reject_ns": 17900
+    },
+    {
+      "repeat": 7,
+      "iteration": 109,
+      "prepare_ns": 10300,
+      "commit_ns": 3700,
+      "reject_ns": 16100
+    },
+    {
+      "repeat": 7,
+      "iteration": 110,
+      "prepare_ns": 22600,
+      "commit_ns": 4200,
+      "reject_ns": 19500
+    },
+    {
+      "repeat": 7,
+      "iteration": 111,
+      "prepare_ns": 10700,
+      "commit_ns": 3700,
+      "reject_ns": 17000
+    },
+    {
+      "repeat": 7,
+      "iteration": 112,
+      "prepare_ns": 10400,
+      "commit_ns": 4000,
+      "reject_ns": 17200
+    },
+    {
+      "repeat": 7,
+      "iteration": 113,
+      "prepare_ns": 29500,
+      "commit_ns": 8600,
+      "reject_ns": 16400
+    },
+    {
+      "repeat": 7,
+      "iteration": 114,
+      "prepare_ns": 10600,
+      "commit_ns": 4000,
+      "reject_ns": 18800
+    },
+    {
+      "repeat": 7,
+      "iteration": 115,
+      "prepare_ns": 10500,
+      "commit_ns": 3700,
+      "reject_ns": 16300
+    },
+    {
+      "repeat": 7,
+      "iteration": 116,
+      "prepare_ns": 24100,
+      "commit_ns": 4300,
+      "reject_ns": 17100
+    },
+    {
+      "repeat": 7,
+      "iteration": 117,
+      "prepare_ns": 11000,
+      "commit_ns": 3900,
+      "reject_ns": 17300
+    },
+    {
+      "repeat": 7,
+      "iteration": 118,
+      "prepare_ns": 10400,
+      "commit_ns": 3900,
+      "reject_ns": 16800
+    },
+    {
+      "repeat": 7,
+      "iteration": 119,
+      "prepare_ns": 33100,
+      "commit_ns": 8700,
+      "reject_ns": 16100
+    },
+    {
+      "repeat": 7,
+      "iteration": 120,
+      "prepare_ns": 10600,
+      "commit_ns": 4000,
+      "reject_ns": 20500
+    },
+    {
+      "repeat": 7,
+      "iteration": 121,
+      "prepare_ns": 11900,
+      "commit_ns": 4500,
+      "reject_ns": 18300
+    },
+    {
+      "repeat": 7,
+      "iteration": 122,
+      "prepare_ns": 24800,
+      "commit_ns": 4200,
+      "reject_ns": 17400
+    },
+    {
+      "repeat": 7,
+      "iteration": 123,
+      "prepare_ns": 10500,
+      "commit_ns": 3800,
+      "reject_ns": 17500
+    },
+    {
+      "repeat": 7,
+      "iteration": 124,
+      "prepare_ns": 10300,
+      "commit_ns": 3900,
+      "reject_ns": 17700
+    },
+    {
+      "repeat": 7,
+      "iteration": 125,
+      "prepare_ns": 29200,
+      "commit_ns": 10600,
+      "reject_ns": 23800
+    },
+    {
+      "repeat": 7,
+      "iteration": 126,
+      "prepare_ns": 10600,
+      "commit_ns": 4100,
+      "reject_ns": 18100
+    },
+    {
+      "repeat": 7,
+      "iteration": 127,
+      "prepare_ns": 10500,
+      "commit_ns": 3800,
+      "reject_ns": 16000
+    }
+  ],
+  "summaries": {
+    "prepare": {
+      "p50_us": 10.6,
+      "p95_us": 28.4,
+      "p99_us": 37.7,
+      "min_us": 10.0,
+      "max_us": 64.7,
+      "repetition_mean_us": [
+        14.02734375,
+        11.36640625,
+        12.3140625,
+        11.59765625,
+        11.2578125,
+        16.409375,
+        17.1828125
+      ],
+      "min_repetition_mean_us": 11.2578125,
+      "max_repetition_mean_us": 17.1828125
+    },
+    "commit": {
+      "p50_us": 4.1,
+      "p95_us": 9.7,
+      "p99_us": 13.9,
+      "min_us": 3.4,
+      "max_us": 18.3,
+      "repetition_mean_us": [
+        5.16875,
+        4.27109375,
+        5.13359375,
+        5.3609375,
+        4.5515625,
+        5.1515625,
+        5.0734375
+      ],
+      "min_repetition_mean_us": 4.27109375,
+      "max_repetition_mean_us": 5.3609375
+    },
+    "prepare_plus_commit": {
+      "p50_us": 14.7,
+      "p95_us": 37.1,
+      "p99_us": 49.9,
+      "min_us": 13.5,
+      "max_us": 70.9,
+      "repetition_mean_us": [
+        19.19609375,
+        15.6375,
+        17.44765625,
+        16.95859375,
+        15.809375,
+        21.5609375,
+        22.25625
+      ],
+      "min_repetition_mean_us": 15.6375,
+      "max_repetition_mean_us": 22.25625
+    },
+    "last_step_rejection": {
+      "p50_us": 17.5,
+      "p95_us": 27.7,
+      "p99_us": 32.9,
+      "min_us": 15.6,
+      "max_us": 44.0,
+      "repetition_mean_us": [
+        21.7625,
+        19.05859375,
+        20.46875,
+        18.84609375,
+        17.74375,
+        18.5875,
+        18.88828125
+      ],
+      "min_repetition_mean_us": 17.74375,
+      "max_repetition_mean_us": 21.7625
+    }
+  }
+}

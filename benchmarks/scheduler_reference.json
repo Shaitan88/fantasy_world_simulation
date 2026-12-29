@@ -1,0 +1,53 @@
+{
+  "runs": [
+    {
+      "workers": 1,
+      "entities": 20000,
+      "shards": 16,
+      "steps": 2,
+      "elapsed_s": 3.740086861000009,
+      "digest": "9a237c0457426383fe620577667b247a0d1119c272a494995da2ebf15d09dd47",
+      "revision": 20007,
+      "waves_per_step": 3,
+      "effective_mutations": 79972,
+      "trace_hash": "06e0904e38e2e4f25bd618cc95f13364dd589c4fad199d734b3618d59aac6048"
+    },
+    {
+      "workers": 2,
+      "entities": 20000,
+      "shards": 16,
+      "steps": 2,
+      "elapsed_s": 3.0442539370000077,
+      "digest": "9a237c0457426383fe620577667b247a0d1119c272a494995da2ebf15d09dd47",
+      "revision": 20007,
+      "waves_per_step": 3,
+      "effective_mutations": 79972,
+      "trace_hash": "06e0904e38e2e4f25bd618cc95f13364dd589c4fad199d734b3618d59aac6048"
+    },
+    {
+      "workers": 4,
+      "entities": 20000,
+      "shards": 16,
+      "steps": 2,
+      "elapsed_s": 3.143714263999982,
+      "digest": "9a237c0457426383fe620577667b247a0d1119c272a494995da2ebf15d09dd47",
+      "revision": 20007,
+      "waves_per_step": 3,
+      "effective_mutations": 79972,
+      "trace_hash": "06e0904e38e2e4f25bd618cc95f13364dd589c4fad199d734b3618d59aac6048"
+    },
+    {
+      "workers": 8,
+      "entities": 20000,
+      "shards": 16,
+      "steps": 2,
+      "elapsed_s": 3.782978649000029,
+      "digest": "9a237c0457426383fe620577667b247a0d1119c272a494995da2ebf15d09dd47",
+      "revision": 20007,
+      "waves_per_step": 3,
+      "effective_mutations": 79972,
+      "trace_hash": "06e0904e38e2e4f25bd618cc95f13364dd589c4fad199d734b3618d59aac6048"
+    }
+  ],
+  "identical": true
+}

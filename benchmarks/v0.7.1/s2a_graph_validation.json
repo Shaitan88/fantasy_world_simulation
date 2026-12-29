@@ -1,0 +1,208 @@
+{
+  "engine": "0.7.1",
+  "stage": "S2a",
+  "os": "Windows 11 x64 build 26300",
+  "cpu": "AMD64 Family 23 Model 113 Stepping 0",
+  "logical_cpus": 12,
+  "rustc": "1.101.0 (4fe83d837 2026-12-22)",
+  "rust_profile": "release",
+  "command": "cargo run --release --offline --manifest-path rust/Cargo.toml --example composite_validate",
+  "scope": "validate only",
+  "workload": "reverse-input chain with the first output used by each descendant",
+  "seed": null,
+  "workers": 1,
+  "warmups_per_size": 32,
+  "repetitions": 7,
+  "validations_per_repetition": 128,
+  "exit_code": 0,
+  "samples": [
+    {
+      "operations": 128,
+      "dependencies": 127,
+      "local_inputs": 127,
+      "repeat": 1,
+      "iterations": 128,
+      "total_validation_ns": 7682100
+    },
+    {
+      "operations": 128,
+      "dependencies": 127,
+      "local_inputs": 127,
+      "repeat": 2,
+      "iterations": 128,
+      "total_validation_ns": 8398300
+    },
+    {
+      "operations": 128,
+      "dependencies": 127,
+      "local_inputs": 127,
+      "repeat": 3,
+      "iterations": 128,
+      "total_validation_ns": 6205100
+    },
+    {
+      "operations": 128,
+      "dependencies": 127,
+      "local_inputs": 127,
+      "repeat": 4,
+      "iterations": 128,
+      "total_validation_ns": 6981400
+    },
+    {
+      "operations": 128,
+      "dependencies": 127,
+      "local_inputs": 127,
+      "repeat": 5,
+      "iterations": 128,
+      "total_validation_ns": 6106900
+    },
+    {
+      "operations": 128,
+      "dependencies": 127,
+      "local_inputs": 127,
+      "repeat": 6,
+      "iterations": 128,
+      "total_validation_ns": 6722100
+    },
+    {
+      "operations": 128,
+      "dependencies": 127,
+      "local_inputs": 127,
+      "repeat": 7,
+      "iterations": 128,
+      "total_validation_ns": 6015800
+    },
+    {
+      "operations": 512,
+      "dependencies": 511,
+      "local_inputs": 511,
+      "repeat": 1,
+      "iterations": 128,
+      "total_validation_ns": 34361400
+    },
+    {
+      "operations": 512,
+      "dependencies": 511,
+      "local_inputs": 511,
+      "repeat": 2,
+      "iterations": 128,
+      "total_validation_ns": 29255100
+    },
+    {
+      "operations": 512,
+      "dependencies": 511,
+      "local_inputs": 511,
+      "repeat": 3,
+      "iterations": 128,
+      "total_validation_ns": 28885300
+    },
+    {
+      "operations": 512,
+      "dependencies": 511,
+      "local_inputs": 511,
+      "repeat": 4,
+      "iterations": 128,
+      "total_validation_ns": 28747300
+    },
+    {
+      "operations": 512,
+      "dependencies": 511,
+      "local_inputs": 511,
+      "repeat": 5,
+      "iterations": 128,
+      "total_validation_ns": 27903700
+    },
+    {
+      "operations": 512,
+      "dependencies": 511,
+      "local_inputs": 511,
+      "repeat": 6,
+      "iterations": 128,
+      "total_validation_ns": 28782000
+    },
+    {
+      "operations": 512,
+      "dependencies": 511,
+      "local_inputs": 511,
+      "repeat": 7,
+      "iterations": 128,
+      "total_validation_ns": 28611400
+    },
+    {
+      "operations": 1024,
+      "dependencies": 1023,
+      "local_inputs": 1023,
+      "repeat": 1,
+      "iterations": 128,
+      "total_validation_ns": 60110700
+    },
+    {
+      "operations": 1024,
+      "dependencies": 1023,
+      "local_inputs": 1023,
+      "repeat": 2,
+      "iterations": 128,
+      "total_validation_ns": 60125400
+    },
+    {
+      "operations": 1024,
+      "dependencies": 1023,
+      "local_inputs": 1023,
+      "repeat": 3,
+      "iterations": 128,
+      "total_validation_ns": 57641200
+    },
+    {
+      "operations": 1024,
+      "dependencies": 1023,
+      "local_inputs": 1023,
+      "repeat": 4,
+      "iterations": 128,
+      "total_validation_ns": 57640000
+    },
+    {
+      "operations": 1024,
+      "dependencies": 1023,
+      "local_inputs": 1023,
+      "repeat": 5,
+      "iterations": 128,
+      "total_validation_ns": 56667700
+    },
+    {
+      "operations": 1024,
+      "dependencies": 1023,
+      "local_inputs": 1023,
+      "repeat": 6,
+      "iterations": 128,
+      "total_validation_ns": 56824400
+    },
+    {
+      "operations": 1024,
+      "dependencies": 1023,
+      "local_inputs": 1023,
+      "repeat": 7,
+      "iterations": 128,
+      "total_validation_ns": 55431100
+    }
+  ],
+  "summaries": [
+    {
+      "operations": 128,
+      "median_us": 52.51640625,
+      "min_us": 46.9984375,
+      "max_us": 65.61171875
+    },
+    {
+      "operations": 512,
+      "median_us": 224.859375,
+      "min_us": 217.99765625,
+      "max_us": 268.4484375
+    },
+    {
+      "operations": 1024,
+      "median_us": 450.3125,
+      "min_us": 433.05546875,
+      "max_us": 469.7296875
+    }
+  ]
+}

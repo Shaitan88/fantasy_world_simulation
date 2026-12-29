@@ -1,0 +1,279 @@
+{
+  "engine": "0.7.1",
+  "rustc": "1.101.0",
+  "os": "Windows 11 x64 build 26300",
+  "logical_cpus": 12,
+  "processor": "AMD64 Family 23 Model 113 Stepping 0",
+  "mode": "plain release",
+  "workers": 1,
+  "seed": null,
+  "warmups_per_variant": 1,
+  "paired_runs": 7,
+  "command": "simulation_bench.exe <cycles>",
+  "layouts": {
+    "before": {
+      "contracts_prepared_bytes": 928,
+      "simulation_prepared_bytes": 1920
+    },
+    "after": {
+      "contracts_prepared_bytes": 736,
+      "simulation_prepared_bytes": 1728
+    }
+  },
+  "samples": [
+    {
+      "version": "after",
+      "cycles": 1000,
+      "iteration": 1,
+      "exit_code": 0,
+      "commit_s": 0.026004,
+      "commits_per_s": 269185.21
+    },
+    {
+      "version": "before",
+      "cycles": 1000,
+      "iteration": 1,
+      "exit_code": 0,
+      "commit_s": 0.025988,
+      "commits_per_s": 269355.09
+    },
+    {
+      "version": "before",
+      "cycles": 1000,
+      "iteration": 2,
+      "exit_code": 0,
+      "commit_s": 0.027074,
+      "commits_per_s": 258553.5
+    },
+    {
+      "version": "after",
+      "cycles": 1000,
+      "iteration": 2,
+      "exit_code": 0,
+      "commit_s": 0.025647,
+      "commits_per_s": 272935.34
+    },
+    {
+      "version": "after",
+      "cycles": 1000,
+      "iteration": 3,
+      "exit_code": 0,
+      "commit_s": 0.024299,
+      "commits_per_s": 288081.26
+    },
+    {
+      "version": "before",
+      "cycles": 1000,
+      "iteration": 3,
+      "exit_code": 0,
+      "commit_s": 0.024795,
+      "commits_per_s": 282320.68
+    },
+    {
+      "version": "before",
+      "cycles": 1000,
+      "iteration": 4,
+      "exit_code": 0,
+      "commit_s": 0.026108,
+      "commits_per_s": 268115.0
+    },
+    {
+      "version": "after",
+      "cycles": 1000,
+      "iteration": 4,
+      "exit_code": 0,
+      "commit_s": 0.026896,
+      "commits_per_s": 260265.62
+    },
+    {
+      "version": "after",
+      "cycles": 1000,
+      "iteration": 5,
+      "exit_code": 0,
+      "commit_s": 0.025093,
+      "commits_per_s": 278961.15
+    },
+    {
+      "version": "before",
+      "cycles": 1000,
+      "iteration": 5,
+      "exit_code": 0,
+      "commit_s": 0.02613,
+      "commits_per_s": 267890.29
+    },
+    {
+      "version": "before",
+      "cycles": 1000,
+      "iteration": 6,
+      "exit_code": 0,
+      "commit_s": 0.026238,
+      "commits_per_s": 266788.63
+    },
+    {
+      "version": "after",
+      "cycles": 1000,
+      "iteration": 6,
+      "exit_code": 0,
+      "commit_s": 0.027543,
+      "commits_per_s": 254152.67
+    },
+    {
+      "version": "after",
+      "cycles": 1000,
+      "iteration": 7,
+      "exit_code": 0,
+      "commit_s": 0.026283,
+      "commits_per_s": 266335.9
+    },
+    {
+      "version": "before",
+      "cycles": 1000,
+      "iteration": 7,
+      "exit_code": 0,
+      "commit_s": 0.02718,
+      "commits_per_s": 257537.57
+    },
+    {
+      "version": "after",
+      "cycles": 5000,
+      "iteration": 1,
+      "exit_code": 0,
+      "commit_s": 0.136437,
+      "commits_per_s": 256528.28
+    },
+    {
+      "version": "before",
+      "cycles": 5000,
+      "iteration": 1,
+      "exit_code": 0,
+      "commit_s": 0.134436,
+      "commits_per_s": 260346.16
+    },
+    {
+      "version": "before",
+      "cycles": 5000,
+      "iteration": 2,
+      "exit_code": 0,
+      "commit_s": 0.132827,
+      "commits_per_s": 263501.04
+    },
+    {
+      "version": "after",
+      "cycles": 5000,
+      "iteration": 2,
+      "exit_code": 0,
+      "commit_s": 0.133452,
+      "commits_per_s": 262267.17
+    },
+    {
+      "version": "after",
+      "cycles": 5000,
+      "iteration": 3,
+      "exit_code": 0,
+      "commit_s": 0.1319,
+      "commits_per_s": 265351.74
+    },
+    {
+      "version": "before",
+      "cycles": 5000,
+      "iteration": 3,
+      "exit_code": 0,
+      "commit_s": 0.124727,
+      "commits_per_s": 280613.53
+    },
+    {
+      "version": "before",
+      "cycles": 5000,
+      "iteration": 4,
+      "exit_code": 0,
+      "commit_s": 0.133029,
+      "commits_per_s": 263100.13
+    },
+    {
+      "version": "after",
+      "cycles": 5000,
+      "iteration": 4,
+      "exit_code": 0,
+      "commit_s": 0.137903,
+      "commits_per_s": 253802.51
+    },
+    {
+      "version": "after",
+      "cycles": 5000,
+      "iteration": 5,
+      "exit_code": 0,
+      "commit_s": 0.128204,
+      "commits_per_s": 273001.34
+    },
+    {
+      "version": "before",
+      "cycles": 5000,
+      "iteration": 5,
+      "exit_code": 0,
+      "commit_s": 0.12654,
+      "commits_per_s": 276592.6
+    },
+    {
+      "version": "before",
+      "cycles": 5000,
+      "iteration": 6,
+      "exit_code": 0,
+      "commit_s": 0.128368,
+      "commits_per_s": 272653.83
+    },
+    {
+      "version": "after",
+      "cycles": 5000,
+      "iteration": 6,
+      "exit_code": 0,
+      "commit_s": 0.124461,
+      "commits_per_s": 281213.49
+    },
+    {
+      "version": "after",
+      "cycles": 5000,
+      "iteration": 7,
+      "exit_code": 0,
+      "commit_s": 0.125296,
+      "commits_per_s": 279337.86
+    },
+    {
+      "version": "before",
+      "cycles": 5000,
+      "iteration": 7,
+      "exit_code": 0,
+      "commit_s": 0.125679,
+      "commits_per_s": 278486.59
+    }
+  ],
+  "summary": [
+    {
+      "cycles": 1000,
+      "variant": "before",
+      "median_ms": 26.13,
+      "min_ms": 24.795,
+      "max_ms": 27.18
+    },
+    {
+      "cycles": 1000,
+      "variant": "after",
+      "median_ms": 26.003999999999998,
+      "min_ms": 24.299,
+      "max_ms": 27.543000000000003
+    },
+    {
+      "cycles": 5000,
+      "variant": "before",
+      "median_ms": 128.36800000000002,
+      "min_ms": 124.727,
+      "max_ms": 134.436
+    },
+    {
+      "cycles": 5000,
+      "variant": "after",
+      "median_ms": 131.89999999999998,
+      "min_ms": 124.461,
+      "max_ms": 137.903
+    }
+  ]
+}

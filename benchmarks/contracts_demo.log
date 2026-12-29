@@ -1,0 +1,21 @@
+Rejected unfunded loan: insufficient funds
+Loan: cash debtor/creditor 70 40 debt 66 supply 110
+Rejected duplicate loan: duplicate agreement or obligation
+Rejected double pledge: security in use
+Rejected wrong recipient: party mismatch
+Rejected overpayment: overpayment
+Rejected wrong obligation kind: wrong terms
+Rejected early default: no change
+Rejected unapproved reschedule: unauthorized
+First repayment: debt 46 pledge 10 cash 50
+Rejected wrong collateral: security mismatch
+Rejected delivery capacity: capacity
+Rejected stale prepared delivery: stale basis
+Broken pledge: debt 10 pledge 5 loss observations 1
+Goods fulfilled: 10 late count 1 security losses 1
+Loan after second deadline: status uncollectible debt 36 late count 2
+Rejected repayment after closure: closed
+Final loan: closed_waived paid 60 waived 6
+Uncollectible service debt: 12 not erased
+Final cash debtor/creditor/supply 10 100 110 grain seller/buyer/lost kg 7 10 3
+Contract entries 17 audits OK

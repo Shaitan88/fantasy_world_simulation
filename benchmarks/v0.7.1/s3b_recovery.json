@@ -1,0 +1,813 @@
+{
+  "engine": "0.7.1",
+  "stage": "S3b",
+  "platform": "Windows 11 x64 build 26300",
+  "cpu": "AMD64 Family 23 Model 113 Stepping 0",
+  "logical_cpus": 12,
+  "rustc": "1.101.0 (4fe83d837 2026-12-22)",
+  "profile": "release",
+  "command": "cargo run --release --offline --manifest-path rust/Cargo.toml --example wal_segments",
+  "workload": "257 frames: secured deal and idle commits; same archive opened with no marker, newest checkpoint, or damaged newest checkpoint",
+  "seed": null,
+  "workers": 1,
+  "warmups_per_case": 2,
+  "repetitions": 7,
+  "iterations_per_repetition": 4,
+  "layout": {
+    "segments": 9,
+    "wal_bytes": 60439,
+    "previous_snapshot_bytes": 14853,
+    "newest_snapshot_bytes": 41733
+  },
+  "memory": {
+    "sampled_peak_working_set_bytes": 7692288
+  },
+  "exit_code": 0,
+  "samples": [
+    {
+      "repeat": 1,
+      "iteration": 0,
+      "case": 1,
+      "replayed": 33,
+      "checkpoint_revision": 226,
+      "rejected_checkpoints": 0,
+      "open_ns": 9669700
+    },
+    {
+      "repeat": 1,
+      "iteration": 1,
+      "case": 1,
+      "replayed": 33,
+      "checkpoint_revision": 226,
+      "rejected_checkpoints": 0,
+      "open_ns": 8877100
+    },
+    {
+      "repeat": 1,
+      "iteration": 2,
+      "case": 1,
+      "replayed": 33,
+      "checkpoint_revision": 226,
+      "rejected_checkpoints": 0,
+      "open_ns": 11681500
+    },
+    {
+      "repeat": 1,
+      "iteration": 3,
+      "case": 1,
+      "replayed": 33,
+      "checkpoint_revision": 226,
+      "rejected_checkpoints": 0,
+      "open_ns": 8592200
+    },
+    {
+      "repeat": 1,
+      "iteration": 0,
+      "case": 2,
+      "replayed": 193,
+      "checkpoint_revision": 66,
+      "rejected_checkpoints": 1,
+      "open_ns": 14475000
+    },
+    {
+      "repeat": 1,
+      "iteration": 1,
+      "case": 2,
+      "replayed": 193,
+      "checkpoint_revision": 66,
+      "rejected_checkpoints": 1,
+      "open_ns": 14105700
+    },
+    {
+      "repeat": 1,
+      "iteration": 2,
+      "case": 2,
+      "replayed": 193,
+      "checkpoint_revision": 66,
+      "rejected_checkpoints": 1,
+      "open_ns": 13855500
+    },
+    {
+      "repeat": 1,
+      "iteration": 3,
+      "case": 2,
+      "replayed": 193,
+      "checkpoint_revision": 66,
+      "rejected_checkpoints": 1,
+      "open_ns": 13625700
+    },
+    {
+      "repeat": 1,
+      "iteration": 0,
+      "case": 0,
+      "replayed": 257,
+      "checkpoint_revision": 0,
+      "rejected_checkpoints": 0,
+      "open_ns": 14183400
+    },
+    {
+      "repeat": 1,
+      "iteration": 1,
+      "case": 0,
+      "replayed": 257,
+      "checkpoint_revision": 0,
+      "rejected_checkpoints": 0,
+      "open_ns": 13308800
+    },
+    {
+      "repeat": 1,
+      "iteration": 2,
+      "case": 0,
+      "replayed": 257,
+      "checkpoint_revision": 0,
+      "rejected_checkpoints": 0,
+      "open_ns": 13150300
+    },
+    {
+      "repeat": 1,
+      "iteration": 3,
+      "case": 0,
+      "replayed": 257,
+      "checkpoint_revision": 0,
+      "rejected_checkpoints": 0,
+      "open_ns": 12922000
+    },
+    {
+      "repeat": 2,
+      "iteration": 0,
+      "case": 2,
+      "replayed": 193,
+      "checkpoint_revision": 66,
+      "rejected_checkpoints": 1,
+      "open_ns": 12939400
+    },
+    {
+      "repeat": 2,
+      "iteration": 1,
+      "case": 2,
+      "replayed": 193,
+      "checkpoint_revision": 66,
+      "rejected_checkpoints": 1,
+      "open_ns": 12001900
+    },
+    {
+      "repeat": 2,
+      "iteration": 2,
+      "case": 2,
+      "replayed": 193,
+      "checkpoint_revision": 66,
+      "rejected_checkpoints": 1,
+      "open_ns": 12095400
+    },
+    {
+      "repeat": 2,
+      "iteration": 3,
+      "case": 2,
+      "replayed": 193,
+      "checkpoint_revision": 66,
+      "rejected_checkpoints": 1,
+      "open_ns": 10961200
+    },
+    {
+      "repeat": 2,
+      "iteration": 0,
+      "case": 0,
+      "replayed": 257,
+      "checkpoint_revision": 0,
+      "rejected_checkpoints": 0,
+      "open_ns": 12915600
+    },
+    {
+      "repeat": 2,
+      "iteration": 1,
+      "case": 0,
+      "replayed": 257,
+      "checkpoint_revision": 0,
+      "rejected_checkpoints": 0,
+      "open_ns": 13461000
+    },
+    {
+      "repeat": 2,
+      "iteration": 2,
+      "case": 0,
+      "replayed": 257,
+      "checkpoint_revision": 0,
+      "rejected_checkpoints": 0,
+      "open_ns": 14383100
+    },
+    {
+      "repeat": 2,
+      "iteration": 3,
+      "case": 0,
+      "replayed": 257,
+      "checkpoint_revision": 0,
+      "rejected_checkpoints": 0,
+      "open_ns": 14277800
+    },
+    {
+      "repeat": 2,
+      "iteration": 0,
+      "case": 1,
+      "replayed": 33,
+      "checkpoint_revision": 226,
+      "rejected_checkpoints": 0,
+      "open_ns": 8491400
+    },
+    {
+      "repeat": 2,
+      "iteration": 1,
+      "case": 1,
+      "replayed": 33,
+      "checkpoint_revision": 226,
+      "rejected_checkpoints": 0,
+      "open_ns": 9949200
+    },
+    {
+      "repeat": 2,
+      "iteration": 2,
+      "case": 1,
+      "replayed": 33,
+      "checkpoint_revision": 226,
+      "rejected_checkpoints": 0,
+      "open_ns": 9480400
+    },
+    {
+      "repeat": 2,
+      "iteration": 3,
+      "case": 1,
+      "replayed": 33,
+      "checkpoint_revision": 226,
+      "rejected_checkpoints": 0,
+      "open_ns": 8899400
+    },
+    {
+      "repeat": 3,
+      "iteration": 0,
+      "case": 0,
+      "replayed": 257,
+      "checkpoint_revision": 0,
+      "rejected_checkpoints": 0,
+      "open_ns": 13517700
+    },
+    {
+      "repeat": 3,
+      "iteration": 1,
+      "case": 0,
+      "replayed": 257,
+      "checkpoint_revision": 0,
+      "rejected_checkpoints": 0,
+      "open_ns": 14073300
+    },
+    {
+      "repeat": 3,
+      "iteration": 2,
+      "case": 0,
+      "replayed": 257,
+      "checkpoint_revision": 0,
+      "rejected_checkpoints": 0,
+      "open_ns": 12421700
+    },
+    {
+      "repeat": 3,
+      "iteration": 3,
+      "case": 0,
+      "replayed": 257,
+      "checkpoint_revision": 0,
+      "rejected_checkpoints": 0,
+      "open_ns": 13093200
+    },
+    {
+      "repeat": 3,
+      "iteration": 0,
+      "case": 1,
+      "replayed": 33,
+      "checkpoint_revision": 226,
+      "rejected_checkpoints": 0,
+      "open_ns": 10127000
+    },
+    {
+      "repeat": 3,
+      "iteration": 1,
+      "case": 1,
+      "replayed": 33,
+      "checkpoint_revision": 226,
+      "rejected_checkpoints": 0,
+      "open_ns": 7710200
+    },
+    {
+      "repeat": 3,
+      "iteration": 2,
+      "case": 1,
+      "replayed": 33,
+      "checkpoint_revision": 226,
+      "rejected_checkpoints": 0,
+      "open_ns": 8749400
+    },
+    {
+      "repeat": 3,
+      "iteration": 3,
+      "case": 1,
+      "replayed": 33,
+      "checkpoint_revision": 226,
+      "rejected_checkpoints": 0,
+      "open_ns": 9705800
+    },
+    {
+      "repeat": 3,
+      "iteration": 0,
+      "case": 2,
+      "replayed": 193,
+      "checkpoint_revision": 66,
+      "rejected_checkpoints": 1,
+      "open_ns": 13466900
+    },
+    {
+      "repeat": 3,
+      "iteration": 1,
+      "case": 2,
+      "replayed": 193,
+      "checkpoint_revision": 66,
+      "rejected_checkpoints": 1,
+      "open_ns": 12935100
+    },
+    {
+      "repeat": 3,
+      "iteration": 2,
+      "case": 2,
+      "replayed": 193,
+      "checkpoint_revision": 66,
+      "rejected_checkpoints": 1,
+      "open_ns": 12961500
+    },
+    {
+      "repeat": 3,
+      "iteration": 3,
+      "case": 2,
+      "replayed": 193,
+      "checkpoint_revision": 66,
+      "rejected_checkpoints": 1,
+      "open_ns": 13605700
+    },
+    {
+      "repeat": 4,
+      "iteration": 0,
+      "case": 1,
+      "replayed": 33,
+      "checkpoint_revision": 226,
+      "rejected_checkpoints": 0,
+      "open_ns": 8177500
+    },
+    {
+      "repeat": 4,
+      "iteration": 1,
+      "case": 1,
+      "replayed": 33,
+      "checkpoint_revision": 226,
+      "rejected_checkpoints": 0,
+      "open_ns": 10086900
+    },
+    {
+      "repeat": 4,
+      "iteration": 2,
+      "case": 1,
+      "replayed": 33,
+      "checkpoint_revision": 226,
+      "rejected_checkpoints": 0,
+      "open_ns": 9674100
+    },
+    {
+      "repeat": 4,
+      "iteration": 3,
+      "case": 1,
+      "replayed": 33,
+      "checkpoint_revision": 226,
+      "rejected_checkpoints": 0,
+      "open_ns": 10204200
+    },
+    {
+      "repeat": 4,
+      "iteration": 0,
+      "case": 2,
+      "replayed": 193,
+      "checkpoint_revision": 66,
+      "rejected_checkpoints": 1,
+      "open_ns": 13129700
+    },
+    {
+      "repeat": 4,
+      "iteration": 1,
+      "case": 2,
+      "replayed": 193,
+      "checkpoint_revision": 66,
+      "rejected_checkpoints": 1,
+      "open_ns": 12433200
+    },
+    {
+      "repeat": 4,
+      "iteration": 2,
+      "case": 2,
+      "replayed": 193,
+      "checkpoint_revision": 66,
+      "rejected_checkpoints": 1,
+      "open_ns": 14758500
+    },
+    {
+      "repeat": 4,
+      "iteration": 3,
+      "case": 2,
+      "replayed": 193,
+      "checkpoint_revision": 66,
+      "rejected_checkpoints": 1,
+      "open_ns": 11869000
+    },
+    {
+      "repeat": 4,
+      "iteration": 0,
+      "case": 0,
+      "replayed": 257,
+      "checkpoint_revision": 0,
+      "rejected_checkpoints": 0,
+      "open_ns": 12710500
+    },
+    {
+      "repeat": 4,
+      "iteration": 1,
+      "case": 0,
+      "replayed": 257,
+      "checkpoint_revision": 0,
+      "rejected_checkpoints": 0,
+      "open_ns": 12635400
+    },
+    {
+      "repeat": 4,
+      "iteration": 2,
+      "case": 0,
+      "replayed": 257,
+      "checkpoint_revision": 0,
+      "rejected_checkpoints": 0,
+      "open_ns": 13490100
+    },
+    {
+      "repeat": 4,
+      "iteration": 3,
+      "case": 0,
+      "replayed": 257,
+      "checkpoint_revision": 0,
+      "rejected_checkpoints": 0,
+      "open_ns": 12501700
+    },
+    {
+      "repeat": 5,
+      "iteration": 0,
+      "case": 2,
+      "replayed": 193,
+      "checkpoint_revision": 66,
+      "rejected_checkpoints": 1,
+      "open_ns": 10804200
+    },
+    {
+      "repeat": 5,
+      "iteration": 1,
+      "case": 2,
+      "replayed": 193,
+      "checkpoint_revision": 66,
+      "rejected_checkpoints": 1,
+      "open_ns": 13005000
+    },
+    {
+      "repeat": 5,
+      "iteration": 2,
+      "case": 2,
+      "replayed": 193,
+      "checkpoint_revision": 66,
+      "rejected_checkpoints": 1,
+      "open_ns": 12141300
+    },
+    {
+      "repeat": 5,
+      "iteration": 3,
+      "case": 2,
+      "replayed": 193,
+      "checkpoint_revision": 66,
+      "rejected_checkpoints": 1,
+      "open_ns": 15062600
+    },
+    {
+      "repeat": 5,
+      "iteration": 0,
+      "case": 0,
+      "replayed": 257,
+      "checkpoint_revision": 0,
+      "rejected_checkpoints": 0,
+      "open_ns": 15386000
+    },
+    {
+      "repeat": 5,
+      "iteration": 1,
+      "case": 0,
+      "replayed": 257,
+      "checkpoint_revision": 0,
+      "rejected_checkpoints": 0,
+      "open_ns": 14768400
+    },
+    {
+      "repeat": 5,
+      "iteration": 2,
+      "case": 0,
+      "replayed": 257,
+      "checkpoint_revision": 0,
+      "rejected_checkpoints": 0,
+      "open_ns": 13760600
+    },
+    {
+      "repeat": 5,
+      "iteration": 3,
+      "case": 0,
+      "replayed": 257,
+      "checkpoint_revision": 0,
+      "rejected_checkpoints": 0,
+      "open_ns": 11447700
+    },
+    {
+      "repeat": 5,
+      "iteration": 0,
+      "case": 1,
+      "replayed": 33,
+      "checkpoint_revision": 226,
+      "rejected_checkpoints": 0,
+      "open_ns": 9017800
+    },
+    {
+      "repeat": 5,
+      "iteration": 1,
+      "case": 1,
+      "replayed": 33,
+      "checkpoint_revision": 226,
+      "rejected_checkpoints": 0,
+      "open_ns": 9997000
+    },
+    {
+      "repeat": 5,
+      "iteration": 2,
+      "case": 1,
+      "replayed": 33,
+      "checkpoint_revision": 226,
+      "rejected_checkpoints": 0,
+      "open_ns": 9433900
+    },
+    {
+      "repeat": 5,
+      "iteration": 3,
+      "case": 1,
+      "replayed": 33,
+      "checkpoint_revision": 226,
+      "rejected_checkpoints": 0,
+      "open_ns": 8792500
+    },
+    {
+      "repeat": 6,
+      "iteration": 0,
+      "case": 0,
+      "replayed": 257,
+      "checkpoint_revision": 0,
+      "rejected_checkpoints": 0,
+      "open_ns": 15422300
+    },
+    {
+      "repeat": 6,
+      "iteration": 1,
+      "case": 0,
+      "replayed": 257,
+      "checkpoint_revision": 0,
+      "rejected_checkpoints": 0,
+      "open_ns": 13364200
+    },
+    {
+      "repeat": 6,
+      "iteration": 2,
+      "case": 0,
+      "replayed": 257,
+      "checkpoint_revision": 0,
+      "rejected_checkpoints": 0,
+      "open_ns": 14524300
+    },
+    {
+      "repeat": 6,
+      "iteration": 3,
+      "case": 0,
+      "replayed": 257,
+      "checkpoint_revision": 0,
+      "rejected_checkpoints": 0,
+      "open_ns": 12949500
+    },
+    {
+      "repeat": 6,
+      "iteration": 0,
+      "case": 1,
+      "replayed": 33,
+      "checkpoint_revision": 226,
+      "rejected_checkpoints": 0,
+      "open_ns": 9061000
+    },
+    {
+      "repeat": 6,
+      "iteration": 1,
+      "case": 1,
+      "replayed": 33,
+      "checkpoint_revision": 226,
+      "rejected_checkpoints": 0,
+      "open_ns": 9290000
+    },
+    {
+      "repeat": 6,
+      "iteration": 2,
+      "case": 1,
+      "replayed": 33,
+      "checkpoint_revision": 226,
+      "rejected_checkpoints": 0,
+      "open_ns": 11025100
+    },
+    {
+      "repeat": 6,
+      "iteration": 3,
+      "case": 1,
+      "replayed": 33,
+      "checkpoint_revision": 226,
+      "rejected_checkpoints": 0,
+      "open_ns": 10403500
+    },
+    {
+      "repeat": 6,
+      "iteration": 0,
+      "case": 2,
+      "replayed": 193,
+      "checkpoint_revision": 66,
+      "rejected_checkpoints": 1,
+      "open_ns": 14108200
+    },
+    {
+      "repeat": 6,
+      "iteration": 1,
+      "case": 2,
+      "replayed": 193,
+      "checkpoint_revision": 66,
+      "rejected_checkpoints": 1,
+      "open_ns": 14044000
+    },
+    {
+      "repeat": 6,
+      "iteration": 2,
+      "case": 2,
+      "replayed": 193,
+      "checkpoint_revision": 66,
+      "rejected_checkpoints": 1,
+      "open_ns": 13827200
+    },
+    {
+      "repeat": 6,
+      "iteration": 3,
+      "case": 2,
+      "replayed": 193,
+      "checkpoint_revision": 66,
+      "rejected_checkpoints": 1,
+      "open_ns": 12056100
+    },
+    {
+      "repeat": 7,
+      "iteration": 0,
+      "case": 1,
+      "replayed": 33,
+      "checkpoint_revision": 226,
+      "rejected_checkpoints": 0,
+      "open_ns": 7893800
+    },
+    {
+      "repeat": 7,
+      "iteration": 1,
+      "case": 1,
+      "replayed": 33,
+      "checkpoint_revision": 226,
+      "rejected_checkpoints": 0,
+      "open_ns": 8542200
+    },
+    {
+      "repeat": 7,
+      "iteration": 2,
+      "case": 1,
+      "replayed": 33,
+      "checkpoint_revision": 226,
+      "rejected_checkpoints": 0,
+      "open_ns": 8887400
+    },
+    {
+      "repeat": 7,
+      "iteration": 3,
+      "case": 1,
+      "replayed": 33,
+      "checkpoint_revision": 226,
+      "rejected_checkpoints": 0,
+      "open_ns": 8628100
+    },
+    {
+      "repeat": 7,
+      "iteration": 0,
+      "case": 2,
+      "replayed": 193,
+      "checkpoint_revision": 66,
+      "rejected_checkpoints": 1,
+      "open_ns": 10734400
+    },
+    {
+      "repeat": 7,
+      "iteration": 1,
+      "case": 2,
+      "replayed": 193,
+      "checkpoint_revision": 66,
+      "rejected_checkpoints": 1,
+      "open_ns": 10889100
+    },
+    {
+      "repeat": 7,
+      "iteration": 2,
+      "case": 2,
+      "replayed": 193,
+      "checkpoint_revision": 66,
+      "rejected_checkpoints": 1,
+      "open_ns": 11881300
+    },
+    {
+      "repeat": 7,
+      "iteration": 3,
+      "case": 2,
+      "replayed": 193,
+      "checkpoint_revision": 66,
+      "rejected_checkpoints": 1,
+      "open_ns": 11398400
+    },
+    {
+      "repeat": 7,
+      "iteration": 0,
+      "case": 0,
+      "replayed": 257,
+      "checkpoint_revision": 0,
+      "rejected_checkpoints": 0,
+      "open_ns": 12752700
+    },
+    {
+      "repeat": 7,
+      "iteration": 1,
+      "case": 0,
+      "replayed": 257,
+      "checkpoint_revision": 0,
+      "rejected_checkpoints": 0,
+      "open_ns": 13227800
+    },
+    {
+      "repeat": 7,
+      "iteration": 2,
+      "case": 0,
+      "replayed": 257,
+      "checkpoint_revision": 0,
+      "rejected_checkpoints": 0,
+      "open_ns": 14411900
+    },
+    {
+      "repeat": 7,
+      "iteration": 3,
+      "case": 0,
+      "replayed": 257,
+      "checkpoint_revision": 0,
+      "rejected_checkpoints": 0,
+      "open_ns": 13503400
+    }
+  ],
+  "summaries": {
+    "base": {
+      "replayed": 257,
+      "checkpoint_revision": 0,
+      "rejected_checkpoints": 0,
+      "p50_ms": 13.412600000000001,
+      "p95_ms": 15.386,
+      "min_ms": 11.4477,
+      "max_ms": 15.4223
+    },
+    "latest": {
+      "replayed": 33,
+      "checkpoint_revision": 226,
+      "rejected_checkpoints": 0,
+      "p50_ms": 9.1755,
+      "p95_ms": 11.0251,
+      "min_ms": 7.7102,
+      "max_ms": 11.6815
+    },
+    "fallback": {
+      "replayed": 193,
+      "checkpoint_revision": 66,
+      "rejected_checkpoints": 1,
+      "p50_ms": 12.95045,
+      "p95_ms": 14.7585,
+      "min_ms": 10.7344,
+      "max_ms": 15.0626
+    }
+  }
+}

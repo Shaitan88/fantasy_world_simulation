@@ -1,0 +1,27 @@
+Rejected skip due event: due events
+Rejected unfunded loan leaves world and queue intact: insufficient funds
+Rejected same-phase child: causal order
+Rejected occupied anchor: occupied
+Rejected economic place protected: protected economic place
+Loan event Receipt(revision=1, at=Instant(seconds=1), id=TxId(source=1, serial=1), cause=EventCause(event=Event(spec=EventSpec(key=EventKey(source=10, serial=1), at=Instant(seconds=1), phase=0, kind=<EventKind.ECONOMIC_CYCLE: 4>, subject=4, repeat=None), occurrence=0), disposition=<Disposition.STOP: 2>), before=Revisions(world=8, agenda=1, money=4, goods=6, contracts=0), after=Revisions(world=9, agenda=2, money=5, goods=6, contracts=1), created=((1, 9), (2, 10)), watch=None, automatic_action=False) debt 44 debtor cash 50
+Rejected stale prepared all-owner event: stale basis
+Rejected old component snapshot: stale snapshot
+Rejected retire and mutate same entity: structural conflict
+Rejected overwrite of existing snapshot
+Rejected foreign old basis : foreign basis
+Rejected foreign old ticket : foreign ticket
+Rejected reused committed transaction : duplicate transaction
+Rejected reused bootstrap transaction : duplicate transaction
+Rejected wrong world : foreign world
+Rejected truncated : truncated or trailing
+Rejected trailing : truncated or trailing
+Rejected payload corruption : checksum
+Rejected header world corruption : checksum
+Rejected unknown version : version
+Rejected invalid allocator despite valid checksum : entity high water
+Mid: t=4, ID 7 retired, queue=6, hold=5 kg, historical coverage=8 kg, bytes 5592
+Automatic deadline and loss inspection: late 1 security 5 debt kg 10
+Final: at 20 revisions Revisions(world=18, agenda=13, money=7, goods=10, contracts=9) events committed 13 cash debtor/creditor/supply 25 85 110
+Grain seller/buyer/lost kg 6 11 3 money debt 24 goods debt 0 audits OK
+Resumed equals uninterrupted bytes: 8604 SHA256 f0dfa0aed8e9e629877c928265a5cb4c8dd37b0e96bcb1f51b4819fbe3d13c6c
+Item/title, money reservation, provenance, optional components, recurring events survived; bytes 1677

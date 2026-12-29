@@ -1,0 +1,530 @@
+{
+  "version": "0.16.14",
+  "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cpus_affinity": 9,
+  "seed": 2026,
+  "width": 10,
+  "height": 8,
+  "kingdoms": 6,
+  "months": 12,
+  "generation_s": 0.04518779399995765,
+  "tick_samples_s": [
+    0.5026629989999947,
+    0.49078793600006065,
+    0.45067780699992,
+    0.5288165040000194,
+    0.4030038150000337,
+    0.38256677799995487,
+    0.42908452799997576,
+    0.24562642000000778,
+    0.31451621600001545,
+    0.3598373150000498,
+    0.246596511000007,
+    0.3640701840000702
+  ],
+  "simulation_s": 4.718247013000109,
+  "cpu_s": 4.709375048,
+  "validation_s": 0.09604131699995833,
+  "save_s": 0.9119684319999806,
+  "load_s": 0.29486204699992413,
+  "save_bytes": 9614992,
+  "peak_rss_kib": 75688,
+  "population": 332597,
+  "characters": 129,
+  "settlements": 208,
+  "events": 1184,
+  "gold_opening": 40295048,
+  "gold_closing": 40295048,
+  "roundtrip_equal": true,
+  "sha256": "afa19c435d2405380dff17b867267d10c66638c893a106ccc5b9c606dda1e258",
+  "profile": {
+    "months": 3,
+    "total_s": 2.589650218000004,
+    "calls": 5960196,
+    "top_self": [
+      {
+        "file": "economic_ledger.py",
+        "line": 15,
+        "function": "units",
+        "calls": 353112,
+        "self_s": 0.116604126,
+        "cumulative_s": 0.194011294
+      },
+      {
+        "file": "market_exchange.py",
+        "line": 214,
+        "function": "regional_market",
+        "calls": 3,
+        "self_s": 0.101815769,
+        "cumulative_s": 0.537834867
+      },
+      {
+        "file": "economic_ledger.py",
+        "line": 121,
+        "function": "commodity_counters",
+        "calls": 75,
+        "self_s": 0.10157990500000001,
+        "cumulative_s": 0.285177742
+      },
+      {
+        "file": "economic_ledger.py",
+        "line": 153,
+        "function": "custody",
+        "calls": 78,
+        "self_s": 0.07410204100000001,
+        "cumulative_s": 0.13543211200000002
+      },
+      {
+        "file": "economic_ledger.py",
+        "line": 35,
+        "function": "balance",
+        "calls": 84092,
+        "self_s": 0.048339471,
+        "cumulative_s": 0.11607687000000001
+      },
+      {
+        "file": "settlements.py",
+        "line": 96,
+        "function": "road_factor",
+        "calls": 28103,
+        "self_s": 0.048216234000000004,
+        "cumulative_s": 0.095091724
+      },
+      {
+        "file": "models.py",
+        "line": 40,
+        "function": "<genexpr>",
+        "calls": 452598,
+        "self_s": 0.043587512,
+        "cumulative_s": 0.043587512
+      },
+      {
+        "file": "economic_ledger.py",
+        "line": 54,
+        "function": "post",
+        "calls": 20351,
+        "self_s": 0.042072534,
+        "cumulative_s": 0.141998068
+      },
+      {
+        "file": "specialization.py",
+        "line": 102,
+        "function": "refresh",
+        "calls": 3,
+        "self_s": 0.038024903000000006,
+        "cumulative_s": 0.20643612400000003
+      },
+      {
+        "file": "market_exchange.py",
+        "line": 194,
+        "function": "freight_rate",
+        "calls": 13685,
+        "self_s": 0.035488807000000004,
+        "cumulative_s": 0.22190208700000003
+      },
+      {
+        "file": "production.py",
+        "line": 43,
+        "function": "execute",
+        "calls": 3120,
+        "self_s": 0.032878478,
+        "cumulative_s": 0.131338231
+      },
+      {
+        "file": "market_exchange.py",
+        "line": 96,
+        "function": "clear_local",
+        "calls": 960,
+        "self_s": 0.030374661,
+        "cumulative_s": 0.158309682
+      },
+      {
+        "file": "production.py",
+        "line": 28,
+        "function": "run_production",
+        "calls": 240,
+        "self_s": 0.028858308000000003,
+        "cumulative_s": 0.226628252
+      },
+      {
+        "file": "enterprise.py",
+        "line": 30,
+        "function": "active_firms",
+        "calls": 11261,
+        "self_s": 0.024839644,
+        "cumulative_s": 0.026541291
+      },
+      {
+        "file": "commerce.py",
+        "line": 72,
+        "function": "desired",
+        "calls": 26991,
+        "self_s": 0.024422805000000002,
+        "cumulative_s": 0.087830249
+      },
+      {
+        "file": "models.py",
+        "line": 38,
+        "function": "population",
+        "calls": 52114,
+        "self_s": 0.020915861,
+        "cumulative_s": 0.11478800400000001
+      },
+      {
+        "file": "economic_ledger.py",
+        "line": 181,
+        "function": "summarize",
+        "calls": 75,
+        "self_s": 0.019877169,
+        "cumulative_s": 0.022689793
+      },
+      {
+        "file": "environment.py",
+        "line": 108,
+        "function": "travel_factor",
+        "calls": 98602,
+        "self_s": 0.018327069,
+        "cumulative_s": 0.018327069
+      },
+      {
+        "file": "market_exchange.py",
+        "line": 163,
+        "function": "household_market",
+        "calls": 240,
+        "self_s": 0.017638014,
+        "cumulative_s": 0.201283185
+      },
+      {
+        "file": "settlements.py",
+        "line": 31,
+        "function": "road_key",
+        "calls": 28732,
+        "self_s": 0.017382369,
+        "cumulative_s": 0.027373161
+      },
+      {
+        "file": "commerce.py",
+        "line": 26,
+        "function": "q",
+        "calls": 47120,
+        "self_s": 0.01695964,
+        "cumulative_s": 0.042867489
+      },
+      {
+        "file": "economic_ledger.py",
+        "line": 43,
+        "function": "wallet",
+        "calls": 21724,
+        "self_s": 0.016045509,
+        "cumulative_s": 0.020383163000000003
+      },
+      {
+        "file": "settlements.py",
+        "line": 93,
+        "function": "route_roads",
+        "calls": 17030,
+        "self_s": 0.015829037,
+        "cumulative_s": 0.043076376
+      },
+      {
+        "file": "economic_ledger.py",
+        "line": 37,
+        "function": "set",
+        "calls": 36233,
+        "self_s": 0.015401328,
+        "cumulative_s": 0.022319826
+      },
+      {
+        "file": "needs.py",
+        "line": 138,
+        "function": "evaluate",
+        "calls": 391,
+        "self_s": 0.014668363,
+        "cumulative_s": 0.03824103
+      }
+    ],
+    "top_cumulative": [
+      {
+        "file": "simulation.py",
+        "line": 57,
+        "function": "run",
+        "calls": 1,
+        "self_s": 3.0566000000000005e-05,
+        "cumulative_s": 2.615894223
+      },
+      {
+        "file": "simulation.py",
+        "line": 16,
+        "function": "tick",
+        "calls": 3,
+        "self_s": 0.007993212000000001,
+        "cumulative_s": 2.6158636570000002
+      },
+      {
+        "file": "systems/commerce.py",
+        "line": 11,
+        "function": "update",
+        "calls": 3,
+        "self_s": 0.012049141000000001,
+        "cumulative_s": 1.596000279
+      },
+      {
+        "file": "market_exchange.py",
+        "line": 214,
+        "function": "regional_market",
+        "calls": 3,
+        "self_s": 0.101815769,
+        "cumulative_s": 0.537834867
+      },
+      {
+        "file": "economic_ledger.py",
+        "line": 202,
+        "function": "observe",
+        "calls": 72,
+        "self_s": 0.003028484,
+        "cumulative_s": 0.429315426
+      },
+      {
+        "file": "economic_ledger.py",
+        "line": 121,
+        "function": "commodity_counters",
+        "calls": 75,
+        "self_s": 0.10157990500000001,
+        "cumulative_s": 0.285177742
+      },
+      {
+        "file": "commerce.py",
+        "line": 78,
+        "function": "produce",
+        "calls": 240,
+        "self_s": 0.001293412,
+        "cumulative_s": 0.228045139
+      },
+      {
+        "file": "commerce.py",
+        "line": 82,
+        "function": "consume",
+        "calls": 240,
+        "self_s": 0.005181899,
+        "cumulative_s": 0.227689201
+      },
+      {
+        "file": "production.py",
+        "line": 28,
+        "function": "run_production",
+        "calls": 240,
+        "self_s": 0.028858308000000003,
+        "cumulative_s": 0.226628252
+      },
+      {
+        "file": "market_exchange.py",
+        "line": 194,
+        "function": "freight_rate",
+        "calls": 13685,
+        "self_s": 0.035488807000000004,
+        "cumulative_s": 0.22190208700000003
+      },
+      {
+        "file": "specialization.py",
+        "line": 102,
+        "function": "refresh",
+        "calls": 3,
+        "self_s": 0.038024903000000006,
+        "cumulative_s": 0.20643612400000003
+      },
+      {
+        "file": "market_exchange.py",
+        "line": 163,
+        "function": "household_market",
+        "calls": 240,
+        "self_s": 0.017638014,
+        "cumulative_s": 0.201283185
+      },
+      {
+        "file": "economic_ledger.py",
+        "line": 15,
+        "function": "units",
+        "calls": 353112,
+        "self_s": 0.116604126,
+        "cumulative_s": 0.194011294
+      },
+      {
+        "file": "market_exchange.py",
+        "line": 204,
+        "function": "contract_quantity",
+        "calls": 10695,
+        "self_s": 0.010290637,
+        "cumulative_s": 0.18883688
+      },
+      {
+        "file": "settlements.py",
+        "line": 104,
+        "function": "transport_factor",
+        "calls": 15462,
+        "self_s": 0.008708156,
+        "cumulative_s": 0.16381937200000002
+      },
+      {
+        "file": "market_exchange.py",
+        "line": 190,
+        "function": "<genexpr>",
+        "calls": 1200,
+        "self_s": 0.0015971020000000002,
+        "cumulative_s": 0.159906784
+      },
+      {
+        "file": "market_exchange.py",
+        "line": 96,
+        "function": "clear_local",
+        "calls": 960,
+        "self_s": 0.030374661,
+        "cumulative_s": 0.158309682
+      },
+      {
+        "file": "systems/economy.py",
+        "line": 16,
+        "function": "update",
+        "calls": 3,
+        "self_s": 0.008731293000000001,
+        "cumulative_s": 0.15190999700000002
+      },
+      {
+        "file": "economic_ledger.py",
+        "line": 54,
+        "function": "post",
+        "calls": 20351,
+        "self_s": 0.042072534,
+        "cumulative_s": 0.141998068
+      },
+      {
+        "file": "economic_ledger.py",
+        "line": 153,
+        "function": "custody",
+        "calls": 78,
+        "self_s": 0.07410204100000001,
+        "cumulative_s": 0.13543211200000002
+      },
+      {
+        "file": "production.py",
+        "line": 43,
+        "function": "execute",
+        "calls": 3120,
+        "self_s": 0.032878478,
+        "cumulative_s": 0.131338231
+      },
+      {
+        "file": "economic_ledger.py",
+        "line": 35,
+        "function": "balance",
+        "calls": 84092,
+        "self_s": 0.048339471,
+        "cumulative_s": 0.11607687000000001
+      },
+      {
+        "file": "models.py",
+        "line": 38,
+        "function": "population",
+        "calls": 52114,
+        "self_s": 0.020915861,
+        "cumulative_s": 0.11478800400000001
+      },
+      {
+        "file": "systems/warfare.py",
+        "line": 12,
+        "function": "update",
+        "calls": 3,
+        "self_s": 0.001120752,
+        "cumulative_s": 0.10286751000000001
+      },
+      {
+        "file": "settlements.py",
+        "line": 106,
+        "function": "<genexpr>",
+        "calls": 41856,
+        "self_s": 0.012877195000000001,
+        "cumulative_s": 0.10285132500000001
+      },
+      {
+        "file": "enterprise.py",
+        "line": 264,
+        "function": "operate",
+        "calls": 240,
+        "self_s": 0.006562382,
+        "cumulative_s": 0.10189885500000001
+      },
+      {
+        "file": "economic_ledger.py",
+        "line": 78,
+        "function": "service_transfer",
+        "calls": 9981,
+        "self_s": 0.008778922,
+        "cumulative_s": 0.099135424
+      },
+      {
+        "file": "settlements.py",
+        "line": 96,
+        "function": "road_factor",
+        "calls": 28103,
+        "self_s": 0.048216234000000004,
+        "cumulative_s": 0.095091724
+      },
+      {
+        "file": "commerce.py",
+        "line": 72,
+        "function": "desired",
+        "calls": 26991,
+        "self_s": 0.024422805000000002,
+        "cumulative_s": 0.087830249
+      },
+      {
+        "file": "economic_ledger.py",
+        "line": 143,
+        "function": "pay_local",
+        "calls": 1440,
+        "self_s": 0.008457367,
+        "cumulative_s": 0.08736097200000001
+      },
+      {
+        "file": "fiscal.py",
+        "line": 105,
+        "function": "budget",
+        "calls": 18,
+        "self_s": 0.004273669,
+        "cumulative_s": 0.086580317
+      },
+      {
+        "file": "warfare.py",
+        "line": 253,
+        "function": "fight_group",
+        "calls": 2,
+        "self_s": 0.000835358,
+        "cumulative_s": 0.069487533
+      },
+      {
+        "file": "enterprise.py",
+        "line": 146,
+        "function": "purchase_plan",
+        "calls": 450,
+        "self_s": 0.012485744,
+        "cumulative_s": 0.058324475
+      },
+      {
+        "file": "commerce.py",
+        "line": 172,
+        "function": "resolve_caravan",
+        "calls": 489,
+        "self_s": 0.010009963,
+        "cumulative_s": 0.053660467
+      },
+      {
+        "file": "corps.py",
+        "line": 19,
+        "function": "resolve_corps",
+        "calls": 2,
+        "self_s": 0.001046695,
+        "cumulative_s": 0.052461037
+      }
+    ]
+  }
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "buyers": 1000,
+    "workers": 1,
+    "plan_median_s": 0.006705589000034706,
+    "commit_median_s": 0.0011820800000350573,
+    "deals": 293,
+    "remaining": 0,
+    "seller_cash": 14000,
+    "equal": true
+  },
+  {
+    "buyers": 1000,
+    "workers": 2,
+    "plan_median_s": 0.018465274000050158,
+    "commit_median_s": 0.0019443789999513683,
+    "deals": 293,
+    "remaining": 0,
+    "seller_cash": 14000,
+    "equal": true
+  },
+  {
+    "buyers": 1000,
+    "workers": 4,
+    "plan_median_s": 0.02707405600006041,
+    "commit_median_s": 0.001798778999955175,
+    "deals": 293,
+    "remaining": 0,
+    "seller_cash": 14000,
+    "equal": true
+  },
+  {
+    "buyers": 10000,
+    "workers": 1,
+    "plan_median_s": 0.07074377200001436,
+    "commit_median_s": 0.023975889999974243,
+    "deals": 3050,
+    "remaining": 0,
+    "seller_cash": 140000,
+    "equal": true
+  },
+  {
+    "buyers": 10000,
+    "workers": 2,
+    "plan_median_s": 0.08247015200004171,
+    "commit_median_s": 0.042911788999958844,
+    "deals": 3050,
+    "remaining": 0,
+    "seller_cash": 140000,
+    "equal": true
+  },
+  {
+    "buyers": 10000,
+    "workers": 4,
+    "plan_median_s": 0.06239616400000614,
+    "commit_median_s": 0.028875780000021223,
+    "deals": 3050,
+    "remaining": 0,
+    "seller_cash": 140000,
+    "equal": true
+  },
+  {
+    "buyers": 100000,
+    "workers": 1,
+    "plan_median_s": 0.7873648129999538,
+    "commit_median_s": 0.4363672739999629,
+    "deals": 30596,
+    "remaining": 0,
+    "seller_cash": 1400000,
+    "equal": true
+  },
+  {
+    "buyers": 100000,
+    "workers": 2,
+    "plan_median_s": 0.8605561699999953,
+    "commit_median_s": 0.6941531250000708,
+    "deals": 30596,
+    "remaining": 0,
+    "seller_cash": 1400000,
+    "equal": true
+  },
+  {
+    "buyers": 100000,
+    "workers": 4,
+    "plan_median_s": 0.7704149600000392,
+    "commit_median_s": 0.7647172100000716,
+    "deals": 30596,
+    "remaining": 0,
+    "seller_cash": 1400000,
+    "equal": true
+  }
+]

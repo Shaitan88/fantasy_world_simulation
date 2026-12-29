@@ -1,0 +1,251 @@
+{
+  "environment": [
+    "rustc 1.101.0 (4fe83d837 2026-12-22)",
+    "binary: rustc",
+    "commit-hash: 4fe83d837d4fb63f0c49e9bf5c74ea07cb8ced25",
+    "commit-date: 2026-12-22",
+    "host: x86_64-pc-windows-msvc",
+    "release: 1.101.0",
+    "LLVM version: 23.1.8",
+    "Python 3.14.2",
+    "Microsoft Windows NT 10.0.26300.0",
+    "AMD Ryzen 5 3600 6-Core Processor",
+    "12"
+  ],
+  "workload": "registration, designated successors, source restock, one labor order, bulk transport, partial loss and delay",
+  "workers": 1,
+  "rng_seed": null,
+  "warmups": 1,
+  "stats": {
+    "definitions_ns": {
+      "median": 18800600,
+      "min": 14484300,
+      "max": 26581500,
+      "p95": 26581500
+    },
+    "succession_ns": {
+      "median": 3408800,
+      "min": 2682000,
+      "max": 4739500,
+      "p95": 4739500
+    },
+    "inputs_ns": {
+      "median": 1871100,
+      "min": 1776300,
+      "max": 3664600,
+      "p95": 3664600
+    },
+    "start_work_ns": {
+      "median": 947500,
+      "min": 903700,
+      "max": 2881100,
+      "p95": 2881100
+    },
+    "open_work_ns": {
+      "median": 2264000,
+      "min": 2033500,
+      "max": 2542100,
+      "p95": 2542100
+    },
+    "finish_work_ns": {
+      "median": 1500100,
+      "min": 987200,
+      "max": 3019200,
+      "p95": 3019200
+    },
+    "dispatch_ns": {
+      "median": 1531700,
+      "min": 912000,
+      "max": 2416000,
+      "p95": 2416000
+    },
+    "incidents_ns": {
+      "median": 3943400,
+      "min": 2824100,
+      "max": 6030400,
+      "p95": 6030400
+    },
+    "open_incidents_ns": {
+      "median": 2468300,
+      "min": 2334100,
+      "max": 3144900,
+      "p95": 3144900
+    },
+    "arrive_ns": {
+      "median": 1177000,
+      "min": 968800,
+      "max": 1560200,
+      "p95": 1560200
+    },
+    "export_ns": {
+      "median": 2196700,
+      "min": 2021200,
+      "max": 2408100,
+      "p95": 2408100
+    }
+  },
+  "samples": [
+    {
+      "repeat": 1,
+      "definitions_ns": 16011100,
+      "succession_ns": 3408800,
+      "inputs_ns": 2619500,
+      "start_work_ns": 1717200,
+      "open_work_ns": 2033500,
+      "finish_work_ns": 1779700,
+      "dispatch_ns": 912000,
+      "incidents_ns": 3914100,
+      "open_incidents_ns": 2685800,
+      "arrive_ns": 1022000,
+      "export_ns": 2145200,
+      "portable_bytes": 10809,
+      "work_state_bytes": 2449,
+      "replayed_work": 0,
+      "replayed_incidents": 2
+    },
+    {
+      "repeat": 2,
+      "definitions_ns": 20928400,
+      "succession_ns": 3100000,
+      "inputs_ns": 1871100,
+      "start_work_ns": 916900,
+      "open_work_ns": 2527700,
+      "finish_work_ns": 2166700,
+      "dispatch_ns": 2416000,
+      "incidents_ns": 3815200,
+      "open_incidents_ns": 2490400,
+      "arrive_ns": 1442100,
+      "export_ns": 2021200,
+      "portable_bytes": 10809,
+      "work_state_bytes": 2449,
+      "replayed_work": 0,
+      "replayed_incidents": 2
+    },
+    {
+      "repeat": 3,
+      "definitions_ns": 22064200,
+      "succession_ns": 2745300,
+      "inputs_ns": 3664600,
+      "start_work_ns": 1462800,
+      "open_work_ns": 2264000,
+      "finish_work_ns": 1500100,
+      "dispatch_ns": 1424900,
+      "incidents_ns": 3943400,
+      "open_incidents_ns": 2518900,
+      "arrive_ns": 1002100,
+      "export_ns": 2408100,
+      "portable_bytes": 10809,
+      "work_state_bytes": 2449,
+      "replayed_work": 0,
+      "replayed_incidents": 2
+    },
+    {
+      "repeat": 4,
+      "definitions_ns": 26581500,
+      "succession_ns": 3825500,
+      "inputs_ns": 3273300,
+      "start_work_ns": 1778400,
+      "open_work_ns": 2227400,
+      "finish_work_ns": 1292300,
+      "dispatch_ns": 2348600,
+      "incidents_ns": 3762200,
+      "open_incidents_ns": 3144900,
+      "arrive_ns": 1277600,
+      "export_ns": 2349600,
+      "portable_bytes": 10809,
+      "work_state_bytes": 2449,
+      "replayed_work": 0,
+      "replayed_incidents": 2
+    },
+    {
+      "repeat": 5,
+      "definitions_ns": 14484300,
+      "succession_ns": 4739500,
+      "inputs_ns": 2772100,
+      "start_work_ns": 2881100,
+      "open_work_ns": 2468500,
+      "finish_work_ns": 1583600,
+      "dispatch_ns": 1531700,
+      "incidents_ns": 5368800,
+      "open_incidents_ns": 2414900,
+      "arrive_ns": 1510200,
+      "export_ns": 2196700,
+      "portable_bytes": 10809,
+      "work_state_bytes": 2449,
+      "replayed_work": 0,
+      "replayed_incidents": 2
+    },
+    {
+      "repeat": 6,
+      "definitions_ns": 22467700,
+      "succession_ns": 2682000,
+      "inputs_ns": 1779500,
+      "start_work_ns": 915100,
+      "open_work_ns": 2181100,
+      "finish_work_ns": 1414200,
+      "dispatch_ns": 1355700,
+      "incidents_ns": 5916100,
+      "open_incidents_ns": 2410300,
+      "arrive_ns": 1177000,
+      "export_ns": 2369800,
+      "portable_bytes": 10809,
+      "work_state_bytes": 2449,
+      "replayed_work": 0,
+      "replayed_incidents": 2
+    },
+    {
+      "repeat": 7,
+      "definitions_ns": 15040700,
+      "succession_ns": 3906800,
+      "inputs_ns": 1855000,
+      "start_work_ns": 947500,
+      "open_work_ns": 2542100,
+      "finish_work_ns": 3019200,
+      "dispatch_ns": 2020900,
+      "incidents_ns": 5109100,
+      "open_incidents_ns": 2427500,
+      "arrive_ns": 1063500,
+      "export_ns": 2200100,
+      "portable_bytes": 10809,
+      "work_state_bytes": 2449,
+      "replayed_work": 0,
+      "replayed_incidents": 2
+    },
+    {
+      "repeat": 8,
+      "definitions_ns": 16193500,
+      "succession_ns": 3866600,
+      "inputs_ns": 1776300,
+      "start_work_ns": 941100,
+      "open_work_ns": 2104200,
+      "finish_work_ns": 1061600,
+      "dispatch_ns": 1601000,
+      "incidents_ns": 6030400,
+      "open_incidents_ns": 2468300,
+      "arrive_ns": 1560200,
+      "export_ns": 2071700,
+      "portable_bytes": 10809,
+      "work_state_bytes": 2449,
+      "replayed_work": 0,
+      "replayed_incidents": 2
+    },
+    {
+      "repeat": 9,
+      "definitions_ns": 18800600,
+      "succession_ns": 2756900,
+      "inputs_ns": 1842900,
+      "start_work_ns": 903700,
+      "open_work_ns": 2372200,
+      "finish_work_ns": 987200,
+      "dispatch_ns": 933200,
+      "incidents_ns": 2824100,
+      "open_incidents_ns": 2334100,
+      "arrive_ns": 968800,
+      "export_ns": 2048300,
+      "portable_bytes": 10809,
+      "work_state_bytes": 2449,
+      "replayed_work": 0,
+      "replayed_incidents": 2
+    }
+  ]
+}

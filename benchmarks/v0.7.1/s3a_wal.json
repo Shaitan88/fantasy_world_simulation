@@ -1,0 +1,671 @@
+{
+  "engine": "0.7.1",
+  "stage": "S3a",
+  "os": "Windows 11 x64 build 26300",
+  "cpu": "AMD64 Family 23 Model 113 Stepping 0",
+  "logical_cpus": 12,
+  "rustc": "1.101.0 (4fe83d837 2026-12-22)",
+  "profile": "release",
+  "command": "cargo run --release --offline --manifest-path rust/Cargo.toml --example wal_bench",
+  "workload": "secured deal, volatile and durable commit; restart from one frame and from 33 frames",
+  "seed": null,
+  "workers": 1,
+  "warmups": 4,
+  "repetitions": 7,
+  "iterations_per_repetition": 8,
+  "layout": {
+    "base_bytes": 1989,
+    "frame_bytes": 2159,
+    "snapshot_bytes": 4269,
+    "history_wal_bytes": 9431,
+    "history_snapshot_bytes": 9645,
+    "history_frames": 33
+  },
+  "memory": {
+    "sampled_peak_working_set_bytes": 6930432
+  },
+  "exit_code": 0,
+  "samples": [
+    {
+      "repeat": 1,
+      "iteration": 0,
+      "volatile_commit_ns": 15200,
+      "durable_commit_ns": 1145300,
+      "reopen_ns": 1444000,
+      "base_bytes": 1989,
+      "frame_bytes": 2159,
+      "snapshot_bytes": 4269
+    },
+    {
+      "repeat": 1,
+      "iteration": 1,
+      "volatile_commit_ns": 18800,
+      "durable_commit_ns": 1114500,
+      "reopen_ns": 1333600,
+      "base_bytes": 1989,
+      "frame_bytes": 2159,
+      "snapshot_bytes": 4269
+    },
+    {
+      "repeat": 1,
+      "iteration": 2,
+      "volatile_commit_ns": 296100,
+      "durable_commit_ns": 1370300,
+      "reopen_ns": 1179500,
+      "base_bytes": 1989,
+      "frame_bytes": 2159,
+      "snapshot_bytes": 4269
+    },
+    {
+      "repeat": 1,
+      "iteration": 3,
+      "volatile_commit_ns": 21400,
+      "durable_commit_ns": 1309900,
+      "reopen_ns": 1480500,
+      "base_bytes": 1989,
+      "frame_bytes": 2159,
+      "snapshot_bytes": 4269
+    },
+    {
+      "repeat": 1,
+      "iteration": 4,
+      "volatile_commit_ns": 14300,
+      "durable_commit_ns": 1144700,
+      "reopen_ns": 887900,
+      "base_bytes": 1989,
+      "frame_bytes": 2159,
+      "snapshot_bytes": 4269
+    },
+    {
+      "repeat": 1,
+      "iteration": 5,
+      "volatile_commit_ns": 13600,
+      "durable_commit_ns": 8962900,
+      "reopen_ns": 1187200,
+      "base_bytes": 1989,
+      "frame_bytes": 2159,
+      "snapshot_bytes": 4269
+    },
+    {
+      "repeat": 1,
+      "iteration": 6,
+      "volatile_commit_ns": 19500,
+      "durable_commit_ns": 1344700,
+      "reopen_ns": 1210500,
+      "base_bytes": 1989,
+      "frame_bytes": 2159,
+      "snapshot_bytes": 4269
+    },
+    {
+      "repeat": 1,
+      "iteration": 7,
+      "volatile_commit_ns": 21000,
+      "durable_commit_ns": 1049900,
+      "reopen_ns": 1401800,
+      "base_bytes": 1989,
+      "frame_bytes": 2159,
+      "snapshot_bytes": 4269
+    },
+    {
+      "repeat": 2,
+      "iteration": 0,
+      "volatile_commit_ns": 16400,
+      "durable_commit_ns": 1126200,
+      "reopen_ns": 1595000,
+      "base_bytes": 1989,
+      "frame_bytes": 2159,
+      "snapshot_bytes": 4269
+    },
+    {
+      "repeat": 2,
+      "iteration": 1,
+      "volatile_commit_ns": 44300,
+      "durable_commit_ns": 1656900,
+      "reopen_ns": 1316900,
+      "base_bytes": 1989,
+      "frame_bytes": 2159,
+      "snapshot_bytes": 4269
+    },
+    {
+      "repeat": 2,
+      "iteration": 2,
+      "volatile_commit_ns": 24000,
+      "durable_commit_ns": 1325800,
+      "reopen_ns": 2229400,
+      "base_bytes": 1989,
+      "frame_bytes": 2159,
+      "snapshot_bytes": 4269
+    },
+    {
+      "repeat": 2,
+      "iteration": 3,
+      "volatile_commit_ns": 21500,
+      "durable_commit_ns": 1229600,
+      "reopen_ns": 1565000,
+      "base_bytes": 1989,
+      "frame_bytes": 2159,
+      "snapshot_bytes": 4269
+    },
+    {
+      "repeat": 2,
+      "iteration": 4,
+      "volatile_commit_ns": 17900,
+      "durable_commit_ns": 1316400,
+      "reopen_ns": 1086100,
+      "base_bytes": 1989,
+      "frame_bytes": 2159,
+      "snapshot_bytes": 4269
+    },
+    {
+      "repeat": 2,
+      "iteration": 5,
+      "volatile_commit_ns": 16800,
+      "durable_commit_ns": 1209700,
+      "reopen_ns": 1438400,
+      "base_bytes": 1989,
+      "frame_bytes": 2159,
+      "snapshot_bytes": 4269
+    },
+    {
+      "repeat": 2,
+      "iteration": 6,
+      "volatile_commit_ns": 18000,
+      "durable_commit_ns": 1233400,
+      "reopen_ns": 1144900,
+      "base_bytes": 1989,
+      "frame_bytes": 2159,
+      "snapshot_bytes": 4269
+    },
+    {
+      "repeat": 2,
+      "iteration": 7,
+      "volatile_commit_ns": 16800,
+      "durable_commit_ns": 1211100,
+      "reopen_ns": 1336100,
+      "base_bytes": 1989,
+      "frame_bytes": 2159,
+      "snapshot_bytes": 4269
+    },
+    {
+      "repeat": 3,
+      "iteration": 0,
+      "volatile_commit_ns": 20300,
+      "durable_commit_ns": 1418900,
+      "reopen_ns": 1132400,
+      "base_bytes": 1989,
+      "frame_bytes": 2159,
+      "snapshot_bytes": 4269
+    },
+    {
+      "repeat": 3,
+      "iteration": 1,
+      "volatile_commit_ns": 19300,
+      "durable_commit_ns": 1241100,
+      "reopen_ns": 1173600,
+      "base_bytes": 1989,
+      "frame_bytes": 2159,
+      "snapshot_bytes": 4269
+    },
+    {
+      "repeat": 3,
+      "iteration": 2,
+      "volatile_commit_ns": 13900,
+      "durable_commit_ns": 1190000,
+      "reopen_ns": 1063500,
+      "base_bytes": 1989,
+      "frame_bytes": 2159,
+      "snapshot_bytes": 4269
+    },
+    {
+      "repeat": 3,
+      "iteration": 3,
+      "volatile_commit_ns": 14700,
+      "durable_commit_ns": 1092700,
+      "reopen_ns": 911300,
+      "base_bytes": 1989,
+      "frame_bytes": 2159,
+      "snapshot_bytes": 4269
+    },
+    {
+      "repeat": 3,
+      "iteration": 4,
+      "volatile_commit_ns": 15100,
+      "durable_commit_ns": 1073100,
+      "reopen_ns": 937900,
+      "base_bytes": 1989,
+      "frame_bytes": 2159,
+      "snapshot_bytes": 4269
+    },
+    {
+      "repeat": 3,
+      "iteration": 5,
+      "volatile_commit_ns": 15800,
+      "durable_commit_ns": 1206900,
+      "reopen_ns": 1072100,
+      "base_bytes": 1989,
+      "frame_bytes": 2159,
+      "snapshot_bytes": 4269
+    },
+    {
+      "repeat": 3,
+      "iteration": 6,
+      "volatile_commit_ns": 18300,
+      "durable_commit_ns": 1104400,
+      "reopen_ns": 1170300,
+      "base_bytes": 1989,
+      "frame_bytes": 2159,
+      "snapshot_bytes": 4269
+    },
+    {
+      "repeat": 3,
+      "iteration": 7,
+      "volatile_commit_ns": 20100,
+      "durable_commit_ns": 1278100,
+      "reopen_ns": 1437700,
+      "base_bytes": 1989,
+      "frame_bytes": 2159,
+      "snapshot_bytes": 4269
+    },
+    {
+      "repeat": 4,
+      "iteration": 0,
+      "volatile_commit_ns": 17000,
+      "durable_commit_ns": 1394800,
+      "reopen_ns": 1579700,
+      "base_bytes": 1989,
+      "frame_bytes": 2159,
+      "snapshot_bytes": 4269
+    },
+    {
+      "repeat": 4,
+      "iteration": 1,
+      "volatile_commit_ns": 17700,
+      "durable_commit_ns": 1421100,
+      "reopen_ns": 1151300,
+      "base_bytes": 1989,
+      "frame_bytes": 2159,
+      "snapshot_bytes": 4269
+    },
+    {
+      "repeat": 4,
+      "iteration": 2,
+      "volatile_commit_ns": 41200,
+      "durable_commit_ns": 1243600,
+      "reopen_ns": 1203000,
+      "base_bytes": 1989,
+      "frame_bytes": 2159,
+      "snapshot_bytes": 4269
+    },
+    {
+      "repeat": 4,
+      "iteration": 3,
+      "volatile_commit_ns": 23000,
+      "durable_commit_ns": 1400600,
+      "reopen_ns": 1208100,
+      "base_bytes": 1989,
+      "frame_bytes": 2159,
+      "snapshot_bytes": 4269
+    },
+    {
+      "repeat": 4,
+      "iteration": 4,
+      "volatile_commit_ns": 15200,
+      "durable_commit_ns": 1253600,
+      "reopen_ns": 1378400,
+      "base_bytes": 1989,
+      "frame_bytes": 2159,
+      "snapshot_bytes": 4269
+    },
+    {
+      "repeat": 4,
+      "iteration": 5,
+      "volatile_commit_ns": 17100,
+      "durable_commit_ns": 1179100,
+      "reopen_ns": 1223800,
+      "base_bytes": 1989,
+      "frame_bytes": 2159,
+      "snapshot_bytes": 4269
+    },
+    {
+      "repeat": 4,
+      "iteration": 6,
+      "volatile_commit_ns": 17700,
+      "durable_commit_ns": 1356300,
+      "reopen_ns": 1109400,
+      "base_bytes": 1989,
+      "frame_bytes": 2159,
+      "snapshot_bytes": 4269
+    },
+    {
+      "repeat": 4,
+      "iteration": 7,
+      "volatile_commit_ns": 16100,
+      "durable_commit_ns": 1154400,
+      "reopen_ns": 909000,
+      "base_bytes": 1989,
+      "frame_bytes": 2159,
+      "snapshot_bytes": 4269
+    },
+    {
+      "repeat": 5,
+      "iteration": 0,
+      "volatile_commit_ns": 21100,
+      "durable_commit_ns": 1214900,
+      "reopen_ns": 1013800,
+      "base_bytes": 1989,
+      "frame_bytes": 2159,
+      "snapshot_bytes": 4269
+    },
+    {
+      "repeat": 5,
+      "iteration": 1,
+      "volatile_commit_ns": 27100,
+      "durable_commit_ns": 1562300,
+      "reopen_ns": 1564800,
+      "base_bytes": 1989,
+      "frame_bytes": 2159,
+      "snapshot_bytes": 4269
+    },
+    {
+      "repeat": 5,
+      "iteration": 2,
+      "volatile_commit_ns": 21500,
+      "durable_commit_ns": 1237500,
+      "reopen_ns": 1787300,
+      "base_bytes": 1989,
+      "frame_bytes": 2159,
+      "snapshot_bytes": 4269
+    },
+    {
+      "repeat": 5,
+      "iteration": 3,
+      "volatile_commit_ns": 13700,
+      "durable_commit_ns": 1105000,
+      "reopen_ns": 1100000,
+      "base_bytes": 1989,
+      "frame_bytes": 2159,
+      "snapshot_bytes": 4269
+    },
+    {
+      "repeat": 5,
+      "iteration": 4,
+      "volatile_commit_ns": 14400,
+      "durable_commit_ns": 1186300,
+      "reopen_ns": 1439600,
+      "base_bytes": 1989,
+      "frame_bytes": 2159,
+      "snapshot_bytes": 4269
+    },
+    {
+      "repeat": 5,
+      "iteration": 5,
+      "volatile_commit_ns": 21200,
+      "durable_commit_ns": 1171300,
+      "reopen_ns": 1229700,
+      "base_bytes": 1989,
+      "frame_bytes": 2159,
+      "snapshot_bytes": 4269
+    },
+    {
+      "repeat": 5,
+      "iteration": 6,
+      "volatile_commit_ns": 20900,
+      "durable_commit_ns": 1201800,
+      "reopen_ns": 1452800,
+      "base_bytes": 1989,
+      "frame_bytes": 2159,
+      "snapshot_bytes": 4269
+    },
+    {
+      "repeat": 5,
+      "iteration": 7,
+      "volatile_commit_ns": 17100,
+      "durable_commit_ns": 1179300,
+      "reopen_ns": 1008700,
+      "base_bytes": 1989,
+      "frame_bytes": 2159,
+      "snapshot_bytes": 4269
+    },
+    {
+      "repeat": 6,
+      "iteration": 0,
+      "volatile_commit_ns": 14300,
+      "durable_commit_ns": 1460300,
+      "reopen_ns": 1293400,
+      "base_bytes": 1989,
+      "frame_bytes": 2159,
+      "snapshot_bytes": 4269
+    },
+    {
+      "repeat": 6,
+      "iteration": 1,
+      "volatile_commit_ns": 16900,
+      "durable_commit_ns": 1114800,
+      "reopen_ns": 1091600,
+      "base_bytes": 1989,
+      "frame_bytes": 2159,
+      "snapshot_bytes": 4269
+    },
+    {
+      "repeat": 6,
+      "iteration": 2,
+      "volatile_commit_ns": 19800,
+      "durable_commit_ns": 1182900,
+      "reopen_ns": 1082700,
+      "base_bytes": 1989,
+      "frame_bytes": 2159,
+      "snapshot_bytes": 4269
+    },
+    {
+      "repeat": 6,
+      "iteration": 3,
+      "volatile_commit_ns": 18800,
+      "durable_commit_ns": 1305200,
+      "reopen_ns": 1333800,
+      "base_bytes": 1989,
+      "frame_bytes": 2159,
+      "snapshot_bytes": 4269
+    },
+    {
+      "repeat": 6,
+      "iteration": 4,
+      "volatile_commit_ns": 26600,
+      "durable_commit_ns": 1169900,
+      "reopen_ns": 1325000,
+      "base_bytes": 1989,
+      "frame_bytes": 2159,
+      "snapshot_bytes": 4269
+    },
+    {
+      "repeat": 6,
+      "iteration": 5,
+      "volatile_commit_ns": 15500,
+      "durable_commit_ns": 1161300,
+      "reopen_ns": 1299400,
+      "base_bytes": 1989,
+      "frame_bytes": 2159,
+      "snapshot_bytes": 4269
+    },
+    {
+      "repeat": 6,
+      "iteration": 6,
+      "volatile_commit_ns": 23400,
+      "durable_commit_ns": 1345500,
+      "reopen_ns": 1086400,
+      "base_bytes": 1989,
+      "frame_bytes": 2159,
+      "snapshot_bytes": 4269
+    },
+    {
+      "repeat": 6,
+      "iteration": 7,
+      "volatile_commit_ns": 17300,
+      "durable_commit_ns": 1160100,
+      "reopen_ns": 980300,
+      "base_bytes": 1989,
+      "frame_bytes": 2159,
+      "snapshot_bytes": 4269
+    },
+    {
+      "repeat": 7,
+      "iteration": 0,
+      "volatile_commit_ns": 31200,
+      "durable_commit_ns": 1334300,
+      "reopen_ns": 981700,
+      "base_bytes": 1989,
+      "frame_bytes": 2159,
+      "snapshot_bytes": 4269
+    },
+    {
+      "repeat": 7,
+      "iteration": 1,
+      "volatile_commit_ns": 22000,
+      "durable_commit_ns": 1517800,
+      "reopen_ns": 1426700,
+      "base_bytes": 1989,
+      "frame_bytes": 2159,
+      "snapshot_bytes": 4269
+    },
+    {
+      "repeat": 7,
+      "iteration": 2,
+      "volatile_commit_ns": 17000,
+      "durable_commit_ns": 1132300,
+      "reopen_ns": 1036000,
+      "base_bytes": 1989,
+      "frame_bytes": 2159,
+      "snapshot_bytes": 4269
+    },
+    {
+      "repeat": 7,
+      "iteration": 3,
+      "volatile_commit_ns": 15600,
+      "durable_commit_ns": 973100,
+      "reopen_ns": 1332800,
+      "base_bytes": 1989,
+      "frame_bytes": 2159,
+      "snapshot_bytes": 4269
+    },
+    {
+      "repeat": 7,
+      "iteration": 4,
+      "volatile_commit_ns": 14000,
+      "durable_commit_ns": 1202200,
+      "reopen_ns": 1298400,
+      "base_bytes": 1989,
+      "frame_bytes": 2159,
+      "snapshot_bytes": 4269
+    },
+    {
+      "repeat": 7,
+      "iteration": 5,
+      "volatile_commit_ns": 14600,
+      "durable_commit_ns": 1131600,
+      "reopen_ns": 1055700,
+      "base_bytes": 1989,
+      "frame_bytes": 2159,
+      "snapshot_bytes": 4269
+    },
+    {
+      "repeat": 7,
+      "iteration": 6,
+      "volatile_commit_ns": 35700,
+      "durable_commit_ns": 1191500,
+      "reopen_ns": 1127400,
+      "base_bytes": 1989,
+      "frame_bytes": 2159,
+      "snapshot_bytes": 4269
+    },
+    {
+      "repeat": 7,
+      "iteration": 7,
+      "volatile_commit_ns": 15900,
+      "durable_commit_ns": 1119100,
+      "reopen_ns": 745500,
+      "base_bytes": 1989,
+      "frame_bytes": 2159,
+      "snapshot_bytes": 4269
+    }
+  ],
+  "history_samples": [
+    {
+      "history_repeat": 1,
+      "history_frames": 33,
+      "history_wal_bytes": 9431,
+      "history_snapshot_bytes": 9645,
+      "history_reopen_ns": 1293800
+    },
+    {
+      "history_repeat": 2,
+      "history_frames": 33,
+      "history_wal_bytes": 9431,
+      "history_snapshot_bytes": 9645,
+      "history_reopen_ns": 1436100
+    },
+    {
+      "history_repeat": 3,
+      "history_frames": 33,
+      "history_wal_bytes": 9431,
+      "history_snapshot_bytes": 9645,
+      "history_reopen_ns": 1668400
+    },
+    {
+      "history_repeat": 4,
+      "history_frames": 33,
+      "history_wal_bytes": 9431,
+      "history_snapshot_bytes": 9645,
+      "history_reopen_ns": 2074200
+    },
+    {
+      "history_repeat": 5,
+      "history_frames": 33,
+      "history_wal_bytes": 9431,
+      "history_snapshot_bytes": 9645,
+      "history_reopen_ns": 1592100
+    },
+    {
+      "history_repeat": 6,
+      "history_frames": 33,
+      "history_wal_bytes": 9431,
+      "history_snapshot_bytes": 9645,
+      "history_reopen_ns": 1656800
+    },
+    {
+      "history_repeat": 7,
+      "history_frames": 33,
+      "history_wal_bytes": 9431,
+      "history_snapshot_bytes": 9645,
+      "history_reopen_ns": 1625800
+    }
+  ],
+  "summaries": {
+    "volatile_commit_ns": {
+      "p50_us": 17.799999999999997,
+      "p95_us": 41.2,
+      "p99_us": 296.1,
+      "min_us": 13.6,
+      "max_us": 296.1
+    },
+    "durable_commit_ns": {
+      "p50_us": 1208.3000000000002,
+      "p95_us": 1562.3,
+      "p99_us": 8962.9,
+      "min_us": 973.1,
+      "max_us": 8962.9
+    },
+    "reopen_ns": {
+      "p50_us": 1205.55,
+      "p95_us": 1595.0,
+      "p99_us": 2229.4,
+      "min_us": 745.5,
+      "max_us": 2229.4
+    },
+    "history_reopen_ns": {
+      "p50_us": 1625.8,
+      "p95_us": 2074.2,
+      "p99_us": 2074.2,
+      "min_us": 1293.8,
+      "max_us": 2074.2
+    }
+  }
+}

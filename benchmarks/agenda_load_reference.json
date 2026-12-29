@@ -1,0 +1,9 @@
+{
+  "initial_pending": 100000,
+  "edits": 20000,
+  "processed": 90000,
+  "insert_s": 1.3406850519995714,
+  "edit_s": 0.2543833889999405,
+  "execute_s": 1.863707582999723,
+  "matching_order": true
+}

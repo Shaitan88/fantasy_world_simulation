@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="371" viewBox="0 0 720 371" role="img">
+<title>Время проверки графа составного плана</title>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Segoe UI, sans-serif" fill="#192530">
+<text x="72" y="31" font-size="21" font-weight="600">Проверка графа S2a</text>
+<text x="72" y="54" font-size="13">Медиана и диапазон семи серий · 128 проверок на серию · release</text>
+<line x1="72" x2="680" y1="290.0" y2="290.0" stroke="#dce4eb"/>
+<text x="62" y="294.0" text-anchor="end" font-size="12">0</text>
+<line x1="72" x2="680" y1="247.6" y2="247.6" stroke="#dce4eb"/>
+<text x="62" y="251.6" text-anchor="end" font-size="12">100</text>
+<line x1="72" x2="680" y1="205.2" y2="205.2" stroke="#dce4eb"/>
+<text x="62" y="209.2" text-anchor="end" font-size="12">200</text>
+<line x1="72" x2="680" y1="162.8" y2="162.8" stroke="#dce4eb"/>
+<text x="62" y="166.8" text-anchor="end" font-size="12">300</text>
+<line x1="72" x2="680" y1="120.4" y2="120.4" stroke="#dce4eb"/>
+<text x="62" y="124.4" text-anchor="end" font-size="12">400</text>
+<line x1="72" x2="680" y1="78.0" y2="78.0" stroke="#dce4eb"/>
+<text x="62" y="82.0" text-anchor="end" font-size="12">500</text>
+<text x="71" y="72" text-anchor="end" font-size="12">мкс</text>
+<rect x="140" y="267.7" width="72" height="22.3" fill="#3b6ea8"/>
+<path d="M 168 262.2 h 16 M 176 262.2 V 270.1 M 168 270.1 h 16" stroke="#1b2530" stroke-width="2" fill="none"/>
+<text x="225" y="271.7" font-size="13">52.5</text>
+<text x="176" y="311" text-anchor="middle" font-size="13">128</text>
+<rect x="342" y="194.7" width="72" height="95.3" fill="#3b6ea8"/>
+<path d="M 370 176.2 h 16 M 378 176.2 V 197.6 M 370 197.6 h 16" stroke="#1b2530" stroke-width="2" fill="none"/>
+<text x="427" y="198.7" font-size="13">224.9</text>
+<text x="378" y="311" text-anchor="middle" font-size="13">512</text>
+<rect x="544" y="99.1" width="72" height="190.9" fill="#3b6ea8"/>
+<path d="M 572 90.8 h 16 M 580 90.8 V 106.4 M 572 106.4 h 16" stroke="#1b2530" stroke-width="2" fill="none"/>
+<text x="629" y="103.1" font-size="13">450.3</text>
+<text x="580" y="311" text-anchor="middle" font-size="13">1024</text>
+<text x="377" y="340" text-anchor="middle" font-size="13">Операций в цепочке</text>
+</g></svg>

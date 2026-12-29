@@ -1,0 +1,24 @@
+[
+  {
+    "entities": 10000,
+    "mutations": 5500,
+    "matched": 500,
+    "spawn_s": 0.04630501799965714,
+    "commit_s": 0.030849477000174375,
+    "full_projection_filter_median_s": 0.03625124100017274,
+    "selective_projection_median_s": 0.0031430620001628995,
+    "repeats": 5,
+    "python": "3.12.16"
+  },
+  {
+    "entities": 100000,
+    "mutations": 55000,
+    "matched": 5000,
+    "spawn_s": 0.5028773610001736,
+    "commit_s": 0.4767831029998888,
+    "full_projection_filter_median_s": 0.5360495760000958,
+    "selective_projection_median_s": 0.03716259300017555,
+    "repeats": 5,
+    "python": "3.12.16"
+  }
+]

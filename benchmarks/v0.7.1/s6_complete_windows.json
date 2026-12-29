@@ -1,0 +1,197 @@
+{
+  "environment": [
+    "rustc 1.101.0 (4fe83d837 2026-12-22)",
+    "binary: rustc",
+    "commit-hash: 4fe83d837d4fb63f0c49e9bf5c74ea07cb8ced25",
+    "commit-date: 2026-12-22",
+    "host: x86_64-pc-windows-msvc",
+    "release: 1.101.0",
+    "LLVM version: 23.1.8",
+    "Python 3.14.2",
+    "Microsoft Windows NT 10.0.26300.0",
+    "AMD Ryzen 5 3600 6-Core Processor",
+    "12"
+  ],
+  "workload": "merchant hall with shares, inherited title and claim, creditor replacement, limited guarantee and competing mandates",
+  "workers": 1,
+  "rng_seed": null,
+  "warmups": 1,
+  "stats": {
+    "setup_ns": {
+      "median": 13145200,
+      "min": 12565600,
+      "max": 14622000,
+      "p95": 14622000
+    },
+    "transition_ns": {
+      "median": 4007600,
+      "min": 3505600,
+      "max": 4664400,
+      "p95": 4664400
+    },
+    "rights_ns": {
+      "median": 4894000,
+      "min": 4541000,
+      "max": 5860200,
+      "p95": 5860200
+    },
+    "guarantee_ns": {
+      "median": 1257900,
+      "min": 974600,
+      "max": 1393300,
+      "p95": 1393300
+    },
+    "enforce_hold_ns": {
+      "median": 918500,
+      "min": 852400,
+      "max": 1217700,
+      "p95": 1217700
+    },
+    "restart_ns": {
+      "median": 2347800,
+      "min": 2199300,
+      "max": 2511600,
+      "p95": 2511600
+    },
+    "enforce_remaining_ns": {
+      "median": 1985700,
+      "min": 1812900,
+      "max": 2345100,
+      "p95": 2345100
+    },
+    "export_ns": {
+      "median": 1805500,
+      "min": 1698900,
+      "max": 2079800,
+      "p95": 2079800
+    }
+  },
+  "samples": [
+    {
+      "repeat": 1,
+      "setup_ns": 12565600,
+      "transition_ns": 4554100,
+      "rights_ns": 4894000,
+      "guarantee_ns": 974600,
+      "enforce_hold_ns": 911100,
+      "restart_ns": 2199300,
+      "enforce_remaining_ns": 2026600,
+      "export_ns": 1805500,
+      "portable_bytes": 12599,
+      "hot_bytes": 2698,
+      "replayed": 3
+    },
+    {
+      "repeat": 2,
+      "setup_ns": 12729400,
+      "transition_ns": 3505600,
+      "rights_ns": 4636300,
+      "guarantee_ns": 1327900,
+      "enforce_hold_ns": 879000,
+      "restart_ns": 2347800,
+      "enforce_remaining_ns": 1876100,
+      "export_ns": 2079800,
+      "portable_bytes": 12599,
+      "hot_bytes": 2698,
+      "replayed": 3
+    },
+    {
+      "repeat": 3,
+      "setup_ns": 13110500,
+      "transition_ns": 4007600,
+      "rights_ns": 5860200,
+      "guarantee_ns": 1257900,
+      "enforce_hold_ns": 895700,
+      "restart_ns": 2220800,
+      "enforce_remaining_ns": 1812900,
+      "export_ns": 1900600,
+      "portable_bytes": 12599,
+      "hot_bytes": 2698,
+      "replayed": 3
+    },
+    {
+      "repeat": 4,
+      "setup_ns": 14347100,
+      "transition_ns": 3871100,
+      "rights_ns": 4650000,
+      "guarantee_ns": 1315300,
+      "enforce_hold_ns": 1094100,
+      "restart_ns": 2426300,
+      "enforce_remaining_ns": 2308900,
+      "export_ns": 1810700,
+      "portable_bytes": 12599,
+      "hot_bytes": 2698,
+      "replayed": 3
+    },
+    {
+      "repeat": 5,
+      "setup_ns": 12980200,
+      "transition_ns": 4585000,
+      "rights_ns": 4541000,
+      "guarantee_ns": 995900,
+      "enforce_hold_ns": 918500,
+      "restart_ns": 2210100,
+      "enforce_remaining_ns": 1985700,
+      "export_ns": 1735300,
+      "portable_bytes": 12599,
+      "hot_bytes": 2698,
+      "replayed": 3
+    },
+    {
+      "repeat": 6,
+      "setup_ns": 14166300,
+      "transition_ns": 4081700,
+      "rights_ns": 4700100,
+      "guarantee_ns": 1362300,
+      "enforce_hold_ns": 1134500,
+      "restart_ns": 2367700,
+      "enforce_remaining_ns": 2063800,
+      "export_ns": 1883600,
+      "portable_bytes": 12599,
+      "hot_bytes": 2698,
+      "replayed": 3
+    },
+    {
+      "repeat": 7,
+      "setup_ns": 13550700,
+      "transition_ns": 4664400,
+      "rights_ns": 4967700,
+      "guarantee_ns": 1019300,
+      "enforce_hold_ns": 852400,
+      "restart_ns": 2511600,
+      "enforce_remaining_ns": 1838200,
+      "export_ns": 1705500,
+      "portable_bytes": 12599,
+      "hot_bytes": 2698,
+      "replayed": 3
+    },
+    {
+      "repeat": 8,
+      "setup_ns": 13145200,
+      "transition_ns": 3645900,
+      "rights_ns": 4951900,
+      "guarantee_ns": 1121500,
+      "enforce_hold_ns": 1044200,
+      "restart_ns": 2508300,
+      "enforce_remaining_ns": 2345100,
+      "export_ns": 1734400,
+      "portable_bytes": 12599,
+      "hot_bytes": 2698,
+      "replayed": 3
+    },
+    {
+      "repeat": 9,
+      "setup_ns": 14622000,
+      "transition_ns": 3641300,
+      "rights_ns": 5256500,
+      "guarantee_ns": 1393300,
+      "enforce_hold_ns": 1217700,
+      "restart_ns": 2253300,
+      "enforce_remaining_ns": 1961000,
+      "export_ns": 1698900,
+      "portable_bytes": 12599,
+      "hot_bytes": 2698,
+      "replayed": 3
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "engine": "0.7.1",
+  "stage": "S2b",
+  "os": "Windows 11 x64 build 26300",
+  "cpu": "AMD64 Family 23 Model 113 Stepping 0",
+  "logical_cpus": 12,
+  "rustc": "1.101.0 (4fe83d837 2026-12-22)",
+  "profile": "release",
+  "command": "cargo run --release --offline --manifest-path rust/Cargo.toml --example composite_stage",
+  "scope": "prepare_composite, including graph validation and owner staging",
+  "workload": "eight independent operations on the same touched state and two world sizes",
+  "seed": null,
+  "workers": 1,
+  "warmups_per_size": 32,
+  "repetitions": 7,
+  "iterations_per_repetition": 128,
+  "exit_code": 0,
+  "samples": [
+    {
+      "entities": 3,
+      "operations": 8,
+      "repeat": 1,
+      "iterations": 128,
+      "total_prepare_ns": 1392000
+    },
+    {
+      "entities": 50003,
+      "operations": 8,
+      "repeat": 1,
+      "iterations": 128,
+      "total_prepare_ns": 2665000
+    },
+    {
+      "entities": 50003,
+      "operations": 8,
+      "repeat": 2,
+      "iterations": 128,
+      "total_prepare_ns": 1351700
+    },
+    {
+      "entities": 3,
+      "operations": 8,
+      "repeat": 2,
+      "iterations": 128,
+      "total_prepare_ns": 1099000
+    },
+    {
+      "entities": 3,
+      "operations": 8,
+      "repeat": 3,
+      "iterations": 128,
+      "total_prepare_ns": 1072700
+    },
+    {
+      "entities": 50003,
+      "operations": 8,
+      "repeat": 3,
+      "iterations": 128,
+      "total_prepare_ns": 1083000
+    },
+    {
+      "entities": 50003,
+      "operations": 8,
+      "repeat": 4,
+      "iterations": 128,
+      "total_prepare_ns": 1096600
+    },
+    {
+      "entities": 3,
+      "operations": 8,
+      "repeat": 4,
+      "iterations": 128,
+      "total_prepare_ns": 1061200
+    },
+    {
+      "entities": 3,
+      "operations": 8,
+      "repeat": 5,
+      "iterations": 128,
+      "total_prepare_ns": 1052200
+    },
+    {
+      "entities": 50003,
+      "operations": 8,
+      "repeat": 5,
+      "iterations": 128,
+      "total_prepare_ns": 1087400
+    },
+    {
+      "entities": 50003,
+      "operations": 8,
+      "repeat": 6,
+      "iterations": 128,
+      "total_prepare_ns": 1246300
+    },
+    {
+      "entities": 3,
+      "operations": 8,
+      "repeat": 6,
+      "iterations": 128,
+      "total_prepare_ns": 1075400
+    },
+    {
+      "entities": 3,
+      "operations": 8,
+      "repeat": 7,
+      "iterations": 128,
+      "total_prepare_ns": 1044800
+    },
+    {
+      "entities": 50003,
+      "operations": 8,
+      "repeat": 7,
+      "iterations": 128,
+      "total_prepare_ns": 1079100
+    }
+  ],
+  "summaries": [
+    {
+      "entities": 3,
+      "median_us": 8.38046875,
+      "min_us": 8.1625,
+      "max_us": 10.875
+    },
+    {
+      "entities": 50003,
+      "median_us": 8.5671875,
+      "min_us": 8.43046875,
+      "max_us": 20.8203125
+    }
+  ]
+}
