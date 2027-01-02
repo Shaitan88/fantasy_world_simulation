@@ -1,4 +1,4 @@
-# Navigation for future agents (v0.7.1)
+# Navigation for future agents (v0.7.8)
 
 ## S8 Linux scale workloads
 
@@ -24,6 +24,10 @@
   using plain recovery. The `s8_wal` example prepares the paired fixtures,
   measures a fresh checkpoint publication with a reset Linux VmHWM and
   injects a synced partial frame before the driver kills the writer.
+- `benchmarks/v0.7.8/run_s8_durability_linux.sh` checks the operational
+  RSS budgets at 200,000 frames. It creates a complete donor frame through
+  the normal commit API, then tests durable prefixes ending inside the
+  payload and footer in fresh copies.
 
 ## S7 settlement campaign
 

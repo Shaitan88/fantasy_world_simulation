@@ -1,9 +1,9 @@
-# Dark World Engine 2.0 — v0.7.7
+# Dark World Engine 2.0 — v0.7.8
 Separate Rust technical engine; not a full simulator or a Python 1.x save upgrade.
 v0.7.0 was accepted on native Windows 28.12.2026 (54 Rust tests each in debug/release,
 47 Python tests, 8 demos; formatting advisory). v0.7.1 also passed native Windows acceptance: 61 Rust tests in each profile, 47 Python tests, 8 demos. 37 PASS, fmt advisory; both profile runs passed.
 
-## Current v0.7.7 working tree
+## Current v0.7.8 working tree
 
 - Native Linux x86_64 is the development and acceptance target as of 2027-01-01.
   Windows MSVC results, including the stable and Rust 1.70.0 gates, are historical.
@@ -72,6 +72,11 @@ v0.7.0 was accepted on native Windows 28.12.2026 (54 Rust tests each in debug/re
   a stopped writer, run
   `bash benchmarks/v0.7.1/run_s8_policy_linux.sh NEW_OUTPUT_DIRECTORY`.
   [WAL policy measurements](docs/reports/v0.7.1_S8_wal_policy_linux.md).
+  For the 200,000-frame durability and memory-budget run, use
+  `bash benchmarks/v0.7.8/run_s8_durability_linux.sh NEW_OUTPUT_DIRECTORY`.
+  [Durability report](docs/reports/v0.7.8_S8_durability_linux.md).
+
+Commit version labels and earlier Linux milestones are recorded in [CHANGELOG.md](CHANGELOG.md).
 
 ## Release 0.7.1
 - Checked runtime leases, focused lint review, bounded optional profiling (scheduler, coordinator, checkpoint).

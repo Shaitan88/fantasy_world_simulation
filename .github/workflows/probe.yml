@@ -2,9 +2,23 @@ name: Engine 2 prototype contracts
 on: [push, pull_request]
 jobs:
   contracts:
-    runs-on: windows-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-latest
+            target: x86_64-unknown-linux-gnu
+            platform: linux
+          - os: windows-latest
+            target: x86_64-pc-windows-msvc
+            platform: windows
+    runs-on: ${{ matrix.os }}
+    env:
+      RUSTUP_TOOLCHAIN: 1.101.0
     steps:
       - uses: actions/checkout@v4
+      - run: rustup toolchain install 1.101.0 --profile minimal -c clippy -c rustfmt
+      - run: cargo fetch --locked --manifest-path rust/Cargo.toml --target ${{ matrix.target }}
       - run: python -m unittest test_profiles test_native_runner -v
       - run: python run_native_checks.py --full --python-reference --clippy --format-check
       - run: cargo fmt --manifest-path rust/Cargo.toml --all -- --check
@@ -12,12 +26,21 @@ jobs:
       - if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: native-check-windows
+          name: native-check-${{ matrix.platform }}
           path: native_check_logs/*.zip
           if-no-files-found: warn
   msrv:
-    runs-on: windows-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-latest
+            target: x86_64-unknown-linux-gnu
+          - os: windows-latest
+            target: x86_64-pc-windows-msvc
+    runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4
       - run: rustup toolchain install 1.70.0 --profile minimal
+      - run: cargo +1.70.0 fetch --locked --manifest-path rust/Cargo.toml --target ${{ matrix.target }}
       - run: cargo +1.70.0 test --offline --all-targets --manifest-path rust/Cargo.toml

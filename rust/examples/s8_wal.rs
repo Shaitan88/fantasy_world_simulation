@@ -12,10 +12,18 @@ mod linux {
     use darkworld_kernel_probe::simulation::{Economy, Mode, Plan, Simulation};
     use darkworld_kernel_probe::units::Money;
     use darkworld_kernel_probe::{draw, save, settlements, wal::DurableSimulation};
-    use std::{collections::BTreeSet, fs, io::Write, path::Path, time::Instant};
+    use std::{
+        collections::BTreeSet,
+        fs,
+        io::{Read, Seek, SeekFrom, Write},
+        path::{Path, PathBuf},
+        time::Instant,
+    };
 
     const SOURCE: u64 = 800;
     const TAIL: u64 = 128;
+    const FRAME_HEADER_BYTES: usize = 44;
+    const FRAME_FOOTER_BYTES: usize = 8;
     const MATRIX_TAILS: [u64; 2] = [TAIL, 10_000];
 
     fn transfer(sim: &Simulation, seed: u64, index: u64) -> Plan {
@@ -178,7 +186,8 @@ mod linux {
         }
     }
 
-    fn build(dir: &Path, seed: u64, frames: u64, extras: Option<u64>, extend: bool) {
+    fn build(dir: &Path, seed: u64, frames: u64, extras: Option<u64>, extend: bool, tail: u64) {
+        assert!(tail < frames, "checkpoint tail must fit fixture history");
         let start = Instant::now();
         let mut store = if extend {
             DurableSimulation::open(dir)
@@ -195,11 +204,11 @@ mod linux {
             .revision_number()
             .checked_sub(base)
             .expect("opening revision");
-        assert!(existing < frames - TAIL);
+        assert!(existing < frames - tail);
         let mut checkpoint = None;
         for index in existing + 1..=frames {
             record_frame(&mut store, seed, index);
-            if index == frames - TAIL {
+            if index == frames - tail {
                 checkpoint = Some(
                     store
                         .publish_hot_checkpoint()
@@ -242,11 +251,50 @@ mod linux {
         }
     }
 
+    fn segment_path(dir: &Path, start: u64, extras: Option<u64>) -> PathBuf {
+        if start == 1 + u64::from(extras.is_none()) {
+            dir.join("wal.log")
+        } else {
+            dir.join(format!("wal-{start:020}.seg"))
+        }
+    }
+
+    fn inject_tear(store: &DurableSimulation, dir: &Path, extras: Option<u64>, bytes: &[u8]) -> ! {
+        let head = store.simulation().revision_number();
+        let last = store
+            .location_at_revision(head)
+            .expect("locate active WAL segment");
+        let mut file = fs::OpenOptions::new()
+            .append(true)
+            .open(segment_path(dir, last.segment_start, extras))
+            .expect("open fixture tail");
+        file.write_all(bytes).expect("inject partial frame");
+        file.sync_all().expect("sync partial frame before signal");
+        fs::write(dir.join("tear-ready"), b"durable incomplete frame")
+            .expect("signal fault barrier");
+        loop {
+            std::thread::park();
+            std::hint::black_box(store);
+        }
+    }
+
+    fn partial_frame<'a>(frame: &'a [u8], part: &str) -> &'a [u8] {
+        assert!(frame.starts_with(b"DWE2REC1") && frame.ends_with(b"DWE2END1"));
+        assert!(frame.len() >= FRAME_HEADER_BYTES + FRAME_FOOTER_BYTES + 2);
+        let payload = frame.len() - FRAME_HEADER_BYTES - FRAME_FOOTER_BYTES;
+        let stop = match part {
+            "payload" => FRAME_HEADER_BYTES + payload / 2,
+            "footer" => frame.len() - FRAME_FOOTER_BYTES / 2,
+            _ => panic!("expected payload or footer"),
+        };
+        &frame[..stop]
+    }
+
     pub fn run() {
         let mut args = std::env::args().skip(1);
         let command = args
             .next()
-            .expect("build/extend/matrix/open/profile/verify/repair/snapshot/publish/tear");
+            .expect("build/extend/matrix/open/profile/verify/repair/snapshot/publish/tear/frame");
         let dir = args.next().expect("database directory");
         let frames: u64 = args.next().expect("frames").parse().unwrap();
         let seed: u64 = args.next().expect("seed").parse().unwrap();
@@ -276,7 +324,7 @@ mod linux {
             .next()
             .map_or(TAIL, |value| value.parse().expect("hot tail size"));
         if matches!(command.as_str(), "build" | "extend") {
-            build(dir, seed, frames, extras, command == "extend");
+            build(dir, seed, frames, extras, command == "extend", tail);
             return;
         }
         if command == "snapshot" {
@@ -305,10 +353,13 @@ mod linux {
             if info.hot_checkpoint { tail } else { frames }
         );
         assert_eq!(info.skipped_archive_frames + info.replayed, frames);
-        assert_eq!(
-            info.discarded_tail_bytes,
-            if command == "repair" { 8 } else { 0 }
-        );
+        let discarded = if command == "repair" {
+            args.next()
+                .map_or(8, |value| value.parse().expect("discarded byte count"))
+        } else {
+            0
+        };
+        assert_eq!(info.discarded_tail_bytes, discarded);
         if command == "publish" {
             let stem = format!("hot-{:020}", store.simulation().revision_number());
             assert!(["ref", "index", "state"]
@@ -325,24 +376,26 @@ mod linux {
             let state_bytes = fs::metadata(&point).unwrap().len();
             let index_bytes = fs::metadata(point.with_extension("index")).unwrap().len();
             println!("{publish_us},{before},{publish_peak},{state_bytes},{index_bytes}");
+        } else if command == "frame" {
+            let destination = args.next().expect("donor frame destination");
+            let next = store.simulation().revision_number() + 1;
+            record_frame(&mut store, seed, frames + 1);
+            let location = store
+                .location_at_revision(next)
+                .expect("locate committed donor frame");
+            let mut segment =
+                fs::File::open(segment_path(dir, location.segment_start, extras)).unwrap();
+            segment.seek(SeekFrom::Start(location.offset)).unwrap();
+            let mut bytes = Vec::new();
+            segment.read_to_end(&mut bytes).unwrap();
+            fs::write(destination, bytes).expect("write fixture donor frame");
         } else if command == "tear" {
-            let head = store.simulation().revision_number();
-            let last = store
-                .location_at_revision(head)
-                .expect("locate active WAL segment");
-            let first = 1 + u64::from(extras.is_none());
-            let segment = if last.segment_start == first {
-                dir.join("wal.log")
+            if let Some(part) = args.next() {
+                let donor =
+                    fs::read(args.next().expect("donor frame path")).expect("read donor frame");
+                inject_tear(&store, dir, extras, partial_frame(&donor, &part));
             } else {
-                dir.join(format!("wal-{:020}.seg", last.segment_start))
-            };
-            let mut file = fs::OpenOptions::new().append(true).open(segment).unwrap();
-            file.write_all(b"DWE2REC1").unwrap();
-            file.sync_all().unwrap();
-            fs::write(dir.join("tear-ready"), b"durable incomplete header").unwrap();
-            loop {
-                std::thread::park();
-                std::hint::black_box(&store);
+                inject_tear(&store, dir, extras, b"DWE2REC1");
             }
         } else if command == "verify" {
             let sim = store.simulation();

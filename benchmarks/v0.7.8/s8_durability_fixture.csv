@@ -1,0 +1,2 @@
+seed,frames,segments,wal_bytes,hot_state_bytes,hot_index_bytes,build_us,build_peak_kib,base_bytes,entities,accounts,lots
+42,200000,19,108600904,33181074,13680056,5713301,510300,25726390,250006,250004,25000
