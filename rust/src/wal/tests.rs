@@ -217,6 +217,7 @@ fn kill_at(dir: &Path, fault: &str) {
         );
         thread::sleep(Duration::from_millis(10));
     }
+    assert!(matches!(DurableSimulation::open(dir), Err(Error::Io(_))));
     child.0.kill().unwrap();
     assert!(!child.0.wait().unwrap().success());
 }
@@ -672,6 +673,41 @@ fn checkpoint_cannot_hide_a_torn_sealed_segment_or_missing_committed_segment() {
 }
 
 #[test]
+fn timed_open_preserves_recovery_from_the_base_and_hot_checkpoint() {
+    let scratch = Scratch::new();
+    let dir = scratch.db();
+    let mut store = DurableSimulation::create(&dir, scenario::opening()).unwrap();
+    first_deal(&mut store);
+    let marker = store
+        .publish_hot_checkpoint()
+        .unwrap()
+        .with_extension("ref");
+    let last = step(&mut store, 101);
+    let expected = store.export_snapshot().unwrap();
+    drop(store);
+
+    for hot in [true, false] {
+        if !hot {
+            fs::rename(&marker, marker.with_extension("hidden")).unwrap();
+        }
+        let (ordinary, expected_recovery) = DurableSimulation::open(&dir).unwrap();
+        assert_eq!(ordinary.export_snapshot().unwrap(), expected);
+        drop(ordinary);
+
+        let (profiled, recovery, timings) = DurableSimulation::open_profiled(&dir).unwrap();
+        assert_eq!(recovery, expected_recovery);
+        assert_eq!(recovery.hot_checkpoint, hot);
+        assert_eq!(profiled.export_snapshot().unwrap(), expected);
+        assert_eq!(profiled.receipt(data::tx(101)), Some(&last));
+        if !hot {
+            assert!(timings.hot_index_and_checksum.is_zero());
+            assert!(timings.hot_state_decode.is_zero());
+            assert!(timings.hot_archive_boundaries.is_zero());
+        }
+    }
+}
+
+#[test]
 fn hot_recovery_keeps_live_state_and_dedup_across_two_generations() {
     let dir = Scratch::new();
     let mut store = DurableSimulation::create(dir.db(), scenario::opening()).unwrap();
@@ -861,4 +897,41 @@ fn hot_recovery_repairs_torn_next_frame_after_process_termination() {
     assert!(store.receipt(data::tx(101)).is_none());
     store.verify_archive().unwrap();
     assert_eq!(step(&mut store, 101).revision, 4);
+}
+
+#[cfg(target_os = "linux")]
+#[test]
+fn closing_writer_releases_lock_even_with_inherited_descriptor() {
+    let scratch = Scratch::new();
+    let dir = scratch.db();
+    let store = DurableSimulation::create(&dir, scenario::opening()).unwrap();
+    let inherited = store._lock.0.try_clone().unwrap();
+    assert!(matches!(DurableSimulation::open(&dir), Err(Error::Io(_))));
+
+    drop(store);
+
+    for serial in 100..108 {
+        let (mut reopened, _) = DurableSimulation::open(&dir).unwrap();
+        assert!(matches!(
+            DurableSimulation::open(&dir),
+            Err(Error::Io(error)) if error.kind() == io::ErrorKind::WouldBlock
+        ));
+        reopened
+            .execute(
+                Mode::Idle {
+                    at: reopened.simulation().now(),
+                },
+                Plan::new(data::tx(serial), data::entity(2), "writer handoff"),
+            )
+            .unwrap();
+    }
+
+    let (reopened, recovery) = DurableSimulation::open(&dir).unwrap();
+    drop(inherited);
+    assert_eq!(recovery.replayed, 8);
+    assert!(reopened.receipt(data::tx(107)).is_some());
+    assert!(matches!(
+        DurableSimulation::open(&dir),
+        Err(Error::Io(error)) if error.kind() == io::ErrorKind::WouldBlock
+    ));
 }

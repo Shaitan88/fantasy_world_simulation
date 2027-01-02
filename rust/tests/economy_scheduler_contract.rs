@@ -152,6 +152,16 @@ fn money_goods_titles_and_nested_deal_are_deterministic_at_all_worker_counts() {
             .run(&mut sim, basis, &tasks)
             .unwrap();
         certify(&trace, &sim);
+        for serial in [261, 262] {
+            let receipt = sim
+                .execute(
+                    sim.basis(),
+                    data::mode(&sim),
+                    Plan::new(data::tx(serial), data::entity(2), "process scheduled event"),
+                )
+                .unwrap();
+            assert_eq!(receipt.automatic_action, serial == 262);
+        }
         let sample = (trace, save::encode(&sim).unwrap());
         if let Some(first) = &expected {
             assert_eq!(first, &sample);
@@ -245,7 +255,7 @@ fn stale_basis_and_cancellation_stop_dependents_without_preventing_other_tasks()
     assert!(matches!(trace[2].outcome, Outcome::Committed(_)));
 }
 
-#[cfg(windows)]
+#[cfg(any(windows, target_os = "linux"))]
 #[test]
 fn durable_scheduler_restores_same_bytes_and_keeps_cold_history() {
     use darkworld_kernel_probe::wal::DurableSimulation;

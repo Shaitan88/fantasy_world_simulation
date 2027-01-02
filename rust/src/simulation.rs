@@ -563,7 +563,7 @@ pub struct Prepared {
     economy: EconomicPrepared,
     entry: Entry,
 }
-#[cfg(windows)]
+#[cfg(any(windows, target_os = "linux"))]
 pub(crate) struct WalRecord {
     pub entry: Entry,
     pub money: Option<l::JournalBatch>,
@@ -571,7 +571,7 @@ pub(crate) struct WalRecord {
     pub contracts: Vec<c::Entry>,
 }
 
-#[cfg(windows)]
+#[cfg(any(windows, target_os = "linux"))]
 impl Prepared {
     pub(crate) fn wal_record(&self) -> WalRecord {
         let mut entry = self.entry.clone();
@@ -727,12 +727,12 @@ impl Simulation {
         self.journal_base
     }
 
-    #[cfg(windows)]
+    #[cfg(any(windows, target_os = "linux"))]
     pub(crate) fn revision(&self) -> u64 {
         self.revision
     }
 
-    #[cfg(windows)]
+    #[cfg(any(windows, target_os = "linux"))]
     pub(crate) fn entry_at_revision(&self, revision: u64) -> Option<&Entry> {
         let index = revision
             .checked_sub(self.journal_base.unwrap_or(0))?
@@ -1976,7 +1976,7 @@ impl Simulation {
         Ok(ids)
     }
     pub fn audit(&self) -> Result<(), Error> {
-        #[cfg(windows)]
+        #[cfg(any(windows, target_os = "linux"))]
         if let Some(floor) = self.journal_base {
             return self.audit_hot(floor);
         }
@@ -2504,7 +2504,7 @@ impl Simulation {
     }
 }
 
-#[cfg(windows)]
+#[cfg(any(windows, target_os = "linux"))]
 impl Simulation {
     fn audit_hot(&self, mut revision: u64) -> Result<(), Error> {
         self.world.validate()?;

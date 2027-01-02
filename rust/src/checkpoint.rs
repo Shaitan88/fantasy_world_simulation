@@ -65,7 +65,7 @@ pub(crate) struct Checkpoint {
     pub journal: Vec<s::Entry>,
 }
 
-#[cfg(windows)]
+#[cfg(any(windows, target_os = "linux"))]
 pub(crate) mod hot {
     use super::*;
     use crate::{holds, property, units::Money};

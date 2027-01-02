@@ -1,7 +1,7 @@
 use super::*;
 use crate::simulation::{EconomicAction, Economy, Entry};
 use std::collections::{BTreeMap, BTreeSet};
-use std::ops::Bound::{Excluded, Unbounded};
+use std::ops::Bound::{Excluded, Included};
 use std::sync::OnceLock;
 
 #[path = "cold_index.rs"]
@@ -317,10 +317,17 @@ impl History {
     }
 
     pub fn replay(&self, dir: &Path, sim: &mut Simulation) -> Result<u64, Error> {
+        self.replay_through(dir, sim, self.head())
+    }
+
+    pub fn replay_through(&self, dir: &Path, sim: &mut Simulation, end: u64) -> Result<u64, Error> {
         let start = sim_revision(sim);
+        if end < start || end > self.head() {
+            return Err(Error::ReplayMismatch { revision: end });
+        }
         let mut segment = None::<(u64, File)>;
         let mut replayed = 0;
-        for (&revision, row) in self.frames.range((Excluded(start), Unbounded)) {
+        for (&revision, row) in self.frames.range((Excluded(start), Included(end))) {
             if !matches!(&segment, Some((start, _)) if *start == row.location.segment_start) {
                 segment = Some((
                     row.location.segment_start,
@@ -344,6 +351,20 @@ impl History {
             replayed += 1;
         }
         Ok(replayed)
+    }
+
+    pub fn verify_prepared(&self, dir: &Path, prepared: &Prepared) -> Result<(), Error> {
+        let record = prepared.wal_record();
+        let revision = record.entry.receipt.revision;
+        let mismatch = Error::ReplayMismatch { revision };
+        let row = self.frames.get(&revision).ok_or(mismatch)?;
+        let mut file = archive_reader(&self.path(dir, row.location.segment_start))?;
+        file.seek(SeekFrom::Start(row.location.offset))?;
+        let payload = self.read_indexed(&mut file, revision, row)?;
+        if save::encode_wal_record(&record, MAX_FRAME_PAYLOAD)? != payload {
+            return Err(Error::ReplayMismatch { revision });
+        }
+        Ok(())
     }
 }
 

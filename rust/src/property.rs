@@ -191,7 +191,7 @@ fn index_remove(index: &mut BTreeMap<EntityId, BTreeSet<AssetId>>, k: EntityId, 
     }
 }
 impl Book {
-    #[cfg(windows)]
+    #[cfg(any(windows, target_os = "linux"))]
     pub(crate) fn from_hot(rows: Vec<Asset>, now: Instant) -> Result<Self, PropertyError> {
         let mut book = Self::default();
         let mut stage = Changes::new();

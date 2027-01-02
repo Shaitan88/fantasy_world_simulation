@@ -4,3 +4,7 @@ __pycache__/
 runs/
 native_check_logs/
 profile_runs/
+
+# Local crash dumps
+/rust/core
+/rust/core.*

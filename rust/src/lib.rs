@@ -1,7 +1,7 @@
 //! Experimental deterministic intent/commit contract, not the legacy economy.
 //! No external dependencies and no unsafe code.
 #![forbid(unsafe_code)]
-#[cfg(all(test, windows))]
+#[cfg(all(test, any(windows, target_os = "linux")))]
 extern crate self as darkworld_kernel_probe;
 pub mod components;
 pub mod composite;
@@ -18,8 +18,8 @@ pub mod profile;
 pub mod property;
 mod runtime_id;
 pub mod scheduler;
-pub mod simulation;
 pub mod settlements;
+pub mod simulation;
 mod storage;
 pub mod time;
 pub mod timeline;
@@ -390,5 +390,5 @@ mod tests {
 
 mod checkpoint;
 pub mod save;
-#[cfg(windows)]
+#[cfg(any(windows, target_os = "linux"))]
 pub mod wal;

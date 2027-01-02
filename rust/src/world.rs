@@ -70,7 +70,7 @@ pub(crate) struct PreparedWorld {
     spawns: Vec<(u64, Kind, String, Presence, EntityId)>,
 }
 impl PreparedWorld {
-    #[cfg(windows)]
+    #[cfg(any(windows, target_os = "linux"))]
     pub(crate) fn revision(&self) -> u64 {
         self.revision
     }

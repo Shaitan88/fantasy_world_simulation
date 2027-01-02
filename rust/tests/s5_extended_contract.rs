@@ -296,7 +296,7 @@ fn partial_and_total_transport_losses_release_capacity_and_preserve_mass() {
     sim.audit().unwrap();
 }
 
-#[cfg(windows)]
+#[cfg(any(windows, target_os = "linux"))]
 #[test]
 fn windows_wal_restores_succession_work_and_partial_loss_without_double_application() {
     use darkworld_kernel_probe::wal::DurableSimulation;

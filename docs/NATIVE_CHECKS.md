@@ -1,4 +1,24 @@
-# Native acceptance — v0.7.0 (Windows)
+# Нативная приёмка
+
+## Linux x86_64 — v0.7.1, S7
+
+Из корня проекта с Rust stable, Rust 1.70.0 и Python 3:
+
+```bash
+cargo fetch --locked --manifest-path rust/Cargo.toml --target x86_64-unknown-linux-gnu
+cargo +1.70.0 fetch --locked --manifest-path rust/Cargo.toml --target x86_64-unknown-linux-gnu
+python -m unittest test_profiles test_native_runner -v
+python run_native_checks.py --full --python-reference --clippy --format-check
+cargo +1.70.0 test --manifest-path rust/Cargo.toml --offline --all-targets
+cargo clippy --manifest-path rust/Cargo.toml --offline --all-targets -- -D warnings
+```
+
+Linux проверяет обычные снимки, продолжение кампании, единственного писателя,
+контрольные точки, обрывы сегментов и остановку между коммитами посреди дня.
+Второй `fetch` заполняет кэш старого Cargo перед офлайн-проверкой MSRV.
+Отчёт запуска находится в `native_check_logs/`.
+
+## Историческая приёмка v0.7.0 (Windows)
 Это пакет проверки текущего Rust-кандидата, а не новый игровой релиз. Hotfix r2: исправлены два benchmark binaries (E0252), core library не изменена. 20 integration tests, включая 11 сценариев, и все прежние тесты. Нет внешних Cargo dependencies.
 
 ## Запуск (runner r3)

@@ -56,11 +56,13 @@ pub(super) fn recover(
     dir: &Path,
     root: &History,
     base_header: &[u8; LOG_HEADER],
+    mut timings: Option<&mut OpenTimings>,
 ) -> Result<(Option<Generation>, u64), Error> {
     let mut revisions = marker_revisions(dir)?;
     revisions.sort_unstable_by(|a, b| b.cmp(a));
     let mut rejected = 0;
     for revision in revisions {
+        let mut clock = timings.as_ref().map(|_| WallClock::now());
         let Some(reference) = read_marker(dir, root.root, revision) else {
             rejected += 1;
             continue;
@@ -91,7 +93,18 @@ pub(super) fn recover(
             rejected += 1;
             continue;
         }
-        let Ok(sim) = save::hot::decode(&state, crate::entity::WorldKey::new(root.world)) else {
+        lap(
+            &mut clock,
+            timings
+                .as_deref_mut()
+                .map(|t| &mut t.hot_index_and_checksum),
+        );
+        let decoded = save::hot::decode(&state, crate::entity::WorldKey::new(root.world));
+        lap(
+            &mut clock,
+            timings.as_deref_mut().map(|t| &mut t.hot_state_decode),
+        );
+        let Ok(sim) = decoded else {
             rejected += 1;
             continue;
         };
@@ -100,6 +113,12 @@ pub(super) fn recover(
             continue;
         }
         let skipped_bytes = history.verify_prefix(dir, base_header)?;
+        lap(
+            &mut clock,
+            timings
+                .as_deref_mut()
+                .map(|t| &mut t.hot_archive_boundaries),
+        );
         return Ok((
             Some(Generation {
                 sim,

@@ -1,4 +1,4 @@
-"""Engine 2.0 v0.7.1 acceptance runner r3; Python stdlib only.
+"""Engine 2.0 v0.7.7 acceptance runner r3; Python stdlib only.
 
 Use real subprocess return codes, not log-text inference. No source edits,
 installations, or network dependencies. Windows and POSIX process cleanup.
@@ -237,7 +237,7 @@ def main():
     stamp = dt.datetime.now().strftime("%Y%m%d-%H%M%S-%f")
     r = Runner(root, root / "native_check_logs" / stamp,
                args.build_timeout_seconds, args.test_timeout_seconds)
-    r.note("Dark World Engine 2.0 v0.7.1 native acceptance runner r3 (Python subprocess)")
+    r.note("Dark World Engine 2.0 v0.7.7 native acceptance runner r3 (Python subprocess)")
     r.note("Started: " + dt.datetime.now().astimezone().isoformat())
     r.note(f"Options: {vars(args)}")
     (r.log_dir / "environment.txt").write_text(

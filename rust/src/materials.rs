@@ -454,7 +454,7 @@ pub struct Store {
     lost_mass: u128,
     holds: Book<LotId>,
     property: property::Book,
-    #[cfg(windows)]
+    #[cfg(any(windows, target_os = "linux"))]
     compact: bool,
 }
 fn add_amount<K: Ord>(map: &mut BTreeMap<K, u64>, key: K, n: u64) -> Result<(), Error> {
@@ -493,7 +493,7 @@ impl Store {
             lost_mass: 0,
             holds: Book::default(),
             property: property::Book::default(),
-            #[cfg(windows)]
+            #[cfg(any(windows, target_os = "linux"))]
             compact: false,
         })
     }
@@ -1381,7 +1381,7 @@ impl Store {
         &self,
         mut claims: BTreeMap<u64, Vec<LienClaim>>,
     ) -> Result<(), Error> {
-        #[cfg(windows)]
+        #[cfg(any(windows, target_os = "linux"))]
         if self.compact {
             if !claims.is_empty() {
                 return Err(Error::Invariant);
@@ -1534,7 +1534,7 @@ impl Store {
 }
 
 impl Store {
-    #[cfg(windows)]
+    #[cfg(any(windows, target_os = "linux"))]
     pub(crate) fn hot(&self) -> crate::checkpoint::hot::Store {
         crate::checkpoint::hot::Store {
             revision: self.revision,
@@ -1557,7 +1557,7 @@ impl Store {
         }
     }
 
-    #[cfg(windows)]
+    #[cfg(any(windows, target_os = "linux"))]
     pub(crate) fn from_hot(
         key: WorldKey,
         state: crate::checkpoint::hot::Store,

@@ -337,7 +337,7 @@ fn same_rank_uses_due_time_then_stable_obligation_id() {
     sim.audit().unwrap();
 }
 
-#[cfg(windows)]
+#[cfg(any(windows, target_os = "linux"))]
 #[test]
 fn wal_preserves_inherited_shares_and_rank_after_a_torn_enforcement_tail() {
     use darkworld_kernel_probe::wal::{DurableSimulation, Error as WalError};

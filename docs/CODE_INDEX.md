@@ -1,4 +1,49 @@
-# Navigation for future agents (v0.6.4)
+# Navigation for future agents (v0.7.1)
+
+## S8 Linux scale workloads
+
+- `examples/economy_scheduler.rs --s8` exercises independent transfers,
+  eight contended account pairs and a single contended pair across different
+  seeds, worker counts and input orders. It compares traces and canonical
+  snapshots and checks balances against a sequential reference.
+- `examples/s8_wal.rs` builds a history of real transfers, measures recovery
+  with Linux `VmHWM`, verifies the full archive and tests a torn final frame.
+  `benchmarks/v0.7.1/run_s8_linux.sh` runs the matrix and keeps its artifacts.
+- `tests/s8_mixed_contract.rs` exercises 64 independent trading sites.
+  At each site, four plans compete for cash, a source lot and the same title.
+  The suite compares canonical snapshots and traces across seeds and worker
+  counts and checks both accepted transfers and rollback of rejected plans.
+- `examples/support/s8_opening.rs` builds the paired control and large
+  opening snapshots. `benchmarks/v0.7.1/run_s8_large_base_linux.sh` measures
+  standalone loading, base replay and hot recovery for the same WAL workload.
+- `wal::DurableSimulation::open_profiled` runs normal recovery with phase
+  timings. `OpenTimings` includes disjoint top-level phases and nested hot
+  checkpoint timings. `benchmarks/v0.7.1/run_s8_crossover_linux.sh` compares
+  replay and hot recovery while extending the same large database.
+- `benchmarks/v0.7.1/run_s8_policy_linux.sh` compares base sizes and WAL tails
+  using plain recovery. The `s8_wal` example prepares the paired fixtures,
+  measures a fresh checkpoint publication with a reset Linux VmHWM and
+  injects a synced partial frame before the driver kills the writer.
+
+## S7 settlement campaign
+
+- `population.rs` tracks cohort counts and named membership. `world.rs` integrates
+  demographic edits with structural transactions and audits.
+- `settlements::opening` creates the two-settlement scenario. `play_day` performs
+  production, shipments, trade, budget settlement, consumption and migration.
+  `settlements::reconcile` independently reconstructs balances, mass and headcounts
+  from opening values and daily flows, including the port capacity allowed by
+  overdue debt and actual tax receipts.
+- `save.rs` and `save_wire.rs` carry the cohort registry in DWE2SNAP v9.
+  `tests/s7_contract.rs` covers the campaign, snapshot continuation and population
+  edits and WAL recovery on Linux and Windows. The market module tests
+  a shipment drawn from multiple stock lots. `settlements::resume_durable_day`
+  verifies the committed prefix of an interrupted day against WAL before
+  applying the missing suffix. Its process-exit test is in `settlements/durable.rs`.
+- `wal.rs` owns the writer lock and publication. Linux uses `rustix` for the
+  lock and syncs directories after publishing files. `wal/tests.rs` drives
+  interruption, cross-process exclusion, archive and recovery tests.
+- `examples/s7_campaign.rs` emits timings or the daily CSV chronicle with `--trace`.
 Read ENTITY_STORAGE.md before touching registry, MIGRATION.md before importing.
 | File | Primary contract |
 |---|---|

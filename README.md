@@ -1,12 +1,13 @@
-# Dark World Engine 2.0 — v0.7.1
+# Dark World Engine 2.0 — v0.7.7
 Separate Rust technical engine; not a full simulator or a Python 1.x save upgrade.
 v0.7.0 was accepted on native Windows 28.12.2026 (54 Rust tests each in debug/release,
 47 Python tests, 8 demos; formatting advisory). v0.7.1 also passed native Windows acceptance: 61 Rust tests in each profile, 47 Python tests, 8 demos. 37 PASS, fmt advisory; both profile runs passed.
 
-## Current v0.7.1 working tree
+## Current v0.7.7 working tree
 
-- Windows x64 with Rust MSVC is the development and acceptance target.
-  S1.1 verified stable and Rust 1.70.0 on Windows. The workflow defines Windows jobs for both toolchains. [S1.1 report](docs/reports/v0.7.1_S1.1.md).
+- Native Linux x86_64 is the development and acceptance target as of 2027-01-01.
+  Windows MSVC results, including the stable and Rust 1.70.0 gates, are historical.
+  [S1.1 report](docs/reports/v0.7.1_S1.1.md).
 - S2a adds `composite::CompositePlan` and `Simulation::execute_composite` for
   the legacy-representable subset. Windows and Linux-musl passed 71 Rust tests
   per profile. Multi-action owner staging and local-ID resolution are planned
@@ -50,6 +51,27 @@ v0.7.0 was accepted on native Windows 28.12.2026 (54 Rust tests each in debug/re
   designated inheritance, changes of parties, guarantees and ranked enforcement.
   [Escrow](docs/S6_ESCROW.md), [rights and enforcement](docs/S6_RIGHTS.md),
   [Windows report](docs/reports/v0.7.1_S6_complete.md).
+
+- S7 runs a two-settlement campaign with production, cargo, trade, public
+  spending and migration. Standalone snapshots preserve cohorts and named
+  membership. Overdue handling charges reduce port capacity until actual
+  payments free credit. Linux WAL supports restarting after an interruption,
+  including inside a campaign day. [S7 acceptance](docs/reports/v0.7.1_S7_complete_linux.md).
+
+- S8 exercises deterministic economic contention and measures Linux WAL
+  recovery with long histories. Run
+  `bash benchmarks/v0.7.1/run_s8_linux.sh NEW_OUTPUT_DIRECTORY` from the
+  project root on the filesystem being measured.
+  [S8 measurements](docs/reports/v0.7.1_S8_linux.md).
+  For mixed deals and paired small/large opening snapshots, see the
+  [S8 mixed and large-base report](docs/reports/v0.7.1_S8_mixed_large_linux.md).
+  To measure recovery phases and the checkpoint crossover, run
+  `bash benchmarks/v0.7.1/run_s8_crossover_linux.sh NEW_OUTPUT_DIRECTORY`.
+  [Crossover measurements](docs/reports/v0.7.1_S8_wal_crossover_linux.md).
+  To compare base sizes and WAL tails, measure publication, and recover after
+  a stopped writer, run
+  `bash benchmarks/v0.7.1/run_s8_policy_linux.sh NEW_OUTPUT_DIRECTORY`.
+  [WAL policy measurements](docs/reports/v0.7.1_S8_wal_policy_linux.md).
 
 ## Release 0.7.1
 - Checked runtime leases, focused lint review, bounded optional profiling (scheduler, coordinator, checkpoint).
@@ -109,7 +131,25 @@ Added stable EntityId + WorldKey, persistent scoped reference, runtime instance+
 - rust/ — dependency-free sample Rust crate, no unsafe; not current fantasy simulator.
 - fixtures/reference_v1.json — independent golden transaction example. Rust tests encode its expected deals, RNG vectors and totals.
 
-## Windows development and acceptance
+## Native Linux development and acceptance
+
+From the project root:
+
+```bash
+cargo fetch --locked --manifest-path rust/Cargo.toml --target x86_64-unknown-linux-gnu
+cargo +1.70.0 fetch --locked --manifest-path rust/Cargo.toml --target x86_64-unknown-linux-gnu
+cargo test --manifest-path rust/Cargo.toml --offline --test s7_contract
+python run_native_checks.py --full --python-reference --clippy --format-check
+cargo +1.70.0 test --manifest-path rust/Cargo.toml --offline
+cargo run --manifest-path rust/Cargo.toml --offline --release --example s7_campaign -- --trace
+```
+
+The fetch commands prime the dependency cache for each toolchain. The Linux
+WAL uses an exclusive advisory lock and syncs files and directories when
+publishing snapshots or journal segments. Use a local filesystem that honors
+these operations. [Durability contract](docs/WAL_S3.md#linux-x86_64--s7).
+
+## Historical Windows development and acceptance
 From the extracted folder:
 ```powershell
 cd reference

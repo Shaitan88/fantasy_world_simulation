@@ -316,7 +316,7 @@ pub struct Book {
     enforcement: BTreeSet<rights::EnforcementKey>,
     used: BTreeSet<l::TxId>,
     journal: Vec<Entry>,
-    #[cfg(windows)]
+    #[cfg(any(windows, target_os = "linux"))]
     compact: bool,
 }
 #[derive(Debug)]
@@ -371,7 +371,7 @@ enum Settlement {
     Goods(m::Prepared),
 }
 impl Prepared {
-    #[cfg(windows)]
+    #[cfg(any(windows, target_os = "linux"))]
     pub(crate) fn wal_evidence(
         &self,
     ) -> (&Entry, Option<&l::JournalBatch>, Option<&m::JournalBatch>) {
@@ -538,7 +538,7 @@ impl Book {
             enforcement: BTreeSet::new(),
             used: BTreeSet::new(),
             journal: vec![],
-            #[cfg(windows)]
+            #[cfg(any(windows, target_os = "linux"))]
             compact: false,
         })
     }
@@ -900,7 +900,7 @@ impl Book {
         self.revision
     }
     pub fn audit(&self) -> Result<(), Error> {
-        #[cfg(windows)]
+        #[cfg(any(windows, target_os = "linux"))]
         if self.compact {
             let mut due = BTreeSet::new();
             let mut securities = BTreeMap::new();
@@ -1447,7 +1447,7 @@ pub fn audit_links(book: &Book, money: &l::Ledger, goods: &m::Store) -> Result<(
 }
 
 impl Book {
-    #[cfg(windows)]
+    #[cfg(any(windows, target_os = "linux"))]
     pub(crate) fn hot(&self) -> crate::checkpoint::hot::Book {
         crate::checkpoint::hot::Book {
             revision: self.revision,
@@ -1458,7 +1458,7 @@ impl Book {
         }
     }
 
-    #[cfg(windows)]
+    #[cfg(any(windows, target_os = "linux"))]
     pub(crate) fn from_hot(
         key: WorldKey,
         state: crate::checkpoint::hot::Book,

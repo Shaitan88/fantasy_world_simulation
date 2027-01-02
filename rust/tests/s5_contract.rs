@@ -178,7 +178,7 @@ fn s5_transport_reserves_space_and_custody_until_its_event() {
     sim.audit().unwrap();
 }
 
-#[cfg(windows)]
+#[cfg(any(windows, target_os = "linux"))]
 #[test]
 fn s5_wal_replays_dispatch_once_then_restores_hot_cargo_and_closures() {
     use darkworld_kernel_probe::wal::DurableSimulation;

@@ -213,7 +213,7 @@ fn expiry_is_protected_and_an_already_released_reserve_expires_as_a_no_op() {
     sim.audit().unwrap();
 }
 
-#[cfg(windows)]
+#[cfg(any(windows, target_os = "linux"))]
 #[test]
 fn wal_replays_only_the_surviving_claim_and_recovers_expiry_after_a_torn_tail() {
     use darkworld_kernel_probe::wal::DurableSimulation;

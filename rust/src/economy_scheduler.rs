@@ -152,7 +152,7 @@ pub enum Error {
     Scope(TaskId),
     Worker(ScheduleError),
     Commit(crate::simulation::Error),
-    #[cfg(windows)]
+    #[cfg(any(windows, target_os = "linux"))]
     Durable(crate::wal::Error),
 }
 
@@ -193,7 +193,7 @@ impl Scheduler {
         self.run_inner(sim, basis, tasks, Some(meter))
     }
 
-    #[cfg(windows)]
+    #[cfg(any(windows, target_os = "linux"))]
     pub fn run_durable(
         &mut self,
         store: &mut crate::wal::DurableSimulation,
@@ -349,7 +349,7 @@ impl Target for Simulation {
         self.commit(prepared).map_err(Error::Commit)
     }
 }
-#[cfg(windows)]
+#[cfg(any(windows, target_os = "linux"))]
 impl Target for crate::wal::DurableSimulation {
     fn state(&self) -> &Simulation {
         self.simulation()

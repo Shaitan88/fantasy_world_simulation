@@ -84,7 +84,7 @@ def main():
     root=Path(__file__).resolve().parent
     stamp=dt.datetime.now().strftime("%Y%m%d-%H%M%S-%f")
     r=Runner(root,root/"profile_runs"/stamp,args.timeout,args.timeout)
-    r.note("DWE2 v0.7.1 release profiling; diagnostic clocks only when --profile")
+    r.note("DWE2 v0.7.7 release profiling; diagnostic clocks only when --profile")
     r.note(f"OS={platform.platform()} CPU={platform.processor()} logical={cpu} workers={workers} seed=2026 repeats={repeats}")
     cargo=shutil.which("cargo")
     rows=[]

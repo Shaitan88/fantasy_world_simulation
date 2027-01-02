@@ -287,7 +287,7 @@ pub struct Ledger {
     used: BTreeSet<TxId>,
     journal: Vec<JournalBatch>,
     holds: Book<AccountId>,
-    #[cfg(windows)]
+    #[cfg(any(windows, target_os = "linux"))]
     compact: bool,
 }
 impl Ledger {
@@ -309,7 +309,7 @@ impl Ledger {
             used: BTreeSet::new(),
             journal: vec![],
             holds: Book::default(),
-            #[cfg(windows)]
+            #[cfg(any(windows, target_os = "linux"))]
             compact: false,
         })
     }
@@ -1044,7 +1044,7 @@ impl Ledger {
     }
     /// Replay from bootstrap metadata and check the current balances independently.
     pub fn audit(&self) -> Result<(), LedgerError> {
-        #[cfg(windows)]
+        #[cfg(any(windows, target_os = "linux"))]
         if self.compact {
             return self.audit_current();
         }
@@ -1142,7 +1142,7 @@ impl Ledger {
 }
 
 impl Ledger {
-    #[cfg(windows)]
+    #[cfg(any(windows, target_os = "linux"))]
     pub(crate) fn hot(&self) -> crate::checkpoint::hot::Ledger {
         crate::checkpoint::hot::Ledger {
             revision: self.revision,
@@ -1156,7 +1156,7 @@ impl Ledger {
         }
     }
 
-    #[cfg(windows)]
+    #[cfg(any(windows, target_os = "linux"))]
     pub(crate) fn from_hot(
         key: WorldKey,
         state: crate::checkpoint::hot::Ledger,

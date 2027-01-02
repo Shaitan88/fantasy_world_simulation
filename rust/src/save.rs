@@ -253,7 +253,7 @@ impl<A: Wire, B: Wire, C: Wire> Wire for (A, B, C) {
         Ok((A::get(r)?, B::get(r)?, C::get(r)?))
     }
 }
-#[cfg(windows)]
+#[cfg(any(windows, target_os = "linux"))]
 #[path = "save_hot.rs"]
 pub(crate) mod hot;
 #[path = "save_wire.rs"]
@@ -267,10 +267,10 @@ pub(crate) fn checksum(prefix: &[u8], payload: &[u8]) -> u64 {
             (h ^ b as u64).wrapping_mul(0x100000001b3)
         })
 }
-#[cfg(windows)]
+#[cfg(any(windows, target_os = "linux"))]
 const WAL_DECODE_ITEMS: usize = 2_000_000;
 
-#[cfg(windows)]
+#[cfg(any(windows, target_os = "linux"))]
 pub(crate) fn encode_wal_record(
     record: &crate::simulation::WalRecord,
     limit: usize,
@@ -285,7 +285,7 @@ pub(crate) fn encode_wal_record(
     Ok(writer.bytes)
 }
 
-#[cfg(windows)]
+#[cfg(any(windows, target_os = "linux"))]
 pub(crate) fn decode_wal_record(bytes: &[u8]) -> Result<crate::simulation::WalRecord> {
     let mut reader = Reader::new(bytes, 9);
     reader.remaining_items = WAL_DECODE_ITEMS;

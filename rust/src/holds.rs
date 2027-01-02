@@ -116,7 +116,7 @@ pub(crate) fn add<K: Ord>(map: &mut BTreeMap<K, u128>, key: K, n: u128) -> Resul
     Ok(())
 }
 impl<K: Ord + Copy> Book<K> {
-    #[cfg(windows)]
+    #[cfg(any(windows, target_os = "linux"))]
     pub(crate) fn hot(&self) -> crate::checkpoint::hot::Holds<K> {
         crate::checkpoint::hot::Holds {
             active: self.reservations(),
@@ -124,7 +124,7 @@ impl<K: Ord + Copy> Book<K> {
         }
     }
 
-    #[cfg(windows)]
+    #[cfg(any(windows, target_os = "linux"))]
     pub(crate) fn from_hot(
         state: crate::checkpoint::hot::Holds<K>,
         now: Instant,

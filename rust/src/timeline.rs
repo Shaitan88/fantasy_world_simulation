@@ -115,7 +115,7 @@ pub(crate) struct PreparedAgenda {
     edits: Vec<Edit>,
     finish: Option<(Event, Option<Event>, u64)>,
 }
-#[cfg(windows)]
+#[cfg(any(windows, target_os = "linux"))]
 impl PreparedAgenda {
     pub(crate) fn revision(&self) -> u64 {
         self.revision

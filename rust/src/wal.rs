@@ -1,4 +1,4 @@
-//! Windows single-writer journal. A receipt is returned only after the frame is synced.
+//! Single-writer journal for Windows and Linux. A receipt is returned after frame sync.
 //! An I/O error is ambiguous; drop the writer and reopen to determine what survived.
 use crate::composite::{CompositePlan, ExecuteError};
 use crate::ledger::TxId;
@@ -6,8 +6,10 @@ use crate::save;
 use crate::simulation::{self, Mode, Plan, Prepared, Receipt, Simulation};
 use std::fs::{self, File, OpenOptions};
 use std::io::{self, Read, Seek, SeekFrom, Write};
+#[cfg(windows)]
 use std::os::windows::fs::OpenOptionsExt;
 use std::path::{Path, PathBuf};
+use std::time::{Duration, Instant as WallClock};
 
 mod checkpoints;
 mod history;
@@ -67,6 +69,31 @@ pub struct Recovery {
     pub skipped_archive_bytes: u64,
 }
 
+/// Elapsed wall time for one successful open. Hot details are included in
+/// `hot_checkpoint`, while the other top-level durations are disjoint.
+#[derive(Clone, Debug, Default)]
+pub struct OpenTimings {
+    pub lock_and_base_read: Duration,
+    pub base_decode: Duration,
+    pub base_index: Duration,
+    pub hot_checkpoint: Duration,
+    pub hot_index_and_checksum: Duration,
+    pub hot_state_decode: Duration,
+    pub hot_archive_boundaries: Duration,
+    pub scan_and_select: Duration,
+    pub replay: Duration,
+    pub audit: Duration,
+    pub writer_ready: Duration,
+}
+
+fn lap(clock: &mut Option<WallClock>, slot: Option<&mut Duration>) {
+    if let (Some(start), Some(slot)) = (clock.as_mut(), slot) {
+        let next = WallClock::now();
+        *slot += next.duration_since(*start);
+        *start = next;
+    }
+}
+
 /// Owns the sole writable Simulation and an OS-released exclusive file lock.
 pub struct DurableSimulation {
     sim: Simulation,
@@ -74,7 +101,7 @@ pub struct DurableSimulation {
     history: History,
     dir: PathBuf,
     poisoned: bool,
-    _lock: File,
+    _lock: WriterLock,
 }
 
 impl DurableSimulation {
@@ -92,6 +119,11 @@ impl DurableSimulation {
         let history = History::from_base(&sim, &header)?;
         journal.write_all(&header)?;
         journal.sync_all()?;
+        #[cfg(target_os = "linux")]
+        {
+            sync_directory(&dir)?;
+            sync_directory(parent_directory(&dir))?;
+        }
         Ok(Self {
             sim,
             journal,
@@ -105,13 +137,44 @@ impl DurableSimulation {
     /// Replays complete frames and repairs a verified, incomplete EOF tail.
     /// A complete bad frame fails recovery and leaves the journal untouched.
     pub fn open(path: impl AsRef<Path>) -> Result<(Self, Recovery), Error> {
-        let dir = path.as_ref().to_path_buf();
+        Self::open_inner(path.as_ref(), None)
+    }
+
+    /// Performs the same verified recovery as `open`, with wall-clock timings.
+    pub fn open_profiled(path: impl AsRef<Path>) -> Result<(Self, Recovery, OpenTimings), Error> {
+        let mut timings = OpenTimings::default();
+        let (store, recovery) = Self::open_inner(path.as_ref(), Some(&mut timings))?;
+        Ok((store, recovery, timings))
+    }
+
+    fn open_inner(
+        path: &Path,
+        mut timings: Option<&mut OpenTimings>,
+    ) -> Result<(Self, Recovery), Error> {
+        let mut clock = timings.as_ref().map(|_| WallClock::now());
+        let dir = path.to_path_buf();
         let lock = acquire(&dir)?;
         let bytes = read_snapshot(&dir.join("base.snap"))?;
+        lap(
+            &mut clock,
+            timings.as_deref_mut().map(|t| &mut t.lock_and_base_read),
+        );
         let base = save::decode(&bytes, None)?;
+        lap(
+            &mut clock,
+            timings.as_deref_mut().map(|t| &mut t.base_decode),
+        );
         let header = log_header(&base, &bytes);
         let root = History::from_base(&base, &header)?;
-        let (compact, rejected_hot) = hot::recover(&dir, &root, &header)?;
+        lap(
+            &mut clock,
+            timings.as_deref_mut().map(|t| &mut t.base_index),
+        );
+        let (compact, rejected_hot) = hot::recover(&dir, &root, &header, timings.as_deref_mut())?;
+        lap(
+            &mut clock,
+            timings.as_deref_mut().map(|t| &mut t.hot_checkpoint),
+        );
         let mut recovery = Recovery {
             rejected_checkpoints: rejected_hot,
             ..Recovery::default()
@@ -139,8 +202,14 @@ impl DurableSimulation {
             (history, sim)
         };
         hot::check_watermark(&dir, &history)?;
+        lap(
+            &mut clock,
+            timings.as_deref_mut().map(|t| &mut t.scan_and_select),
+        );
         let replayed = history.replay(&dir, &mut sim)?;
+        lap(&mut clock, timings.as_deref_mut().map(|t| &mut t.replay));
         sim.audit()?;
+        lap(&mut clock, timings.as_deref_mut().map(|t| &mut t.audit));
         let mut journal = journal_options().open(history.path(&dir, history.active))?;
         let discarded_tail_bytes = history.tail;
         if discarded_tail_bytes != 0 {
@@ -149,8 +218,11 @@ impl DurableSimulation {
             history.tail = 0;
         }
         journal.seek(SeekFrom::Start(history.end))?;
+        #[cfg(target_os = "linux")]
+        sync_directory(&dir)?;
         recovery.replayed = replayed;
         recovery.discarded_tail_bytes = discarded_tail_bytes;
+        lap(&mut clock, timings.map(|t| &mut t.writer_ready));
         Ok((
             Self {
                 sim,
@@ -274,7 +346,10 @@ impl DurableSimulation {
     /// Publish a snapshot, then a separate marker binding it to verified WAL history.
     pub fn publish_checkpoint(&self) -> Result<PathBuf, Error> {
         self.ensure_writable()?;
-        checkpoints::publish_generation(&self.dir, &self.sim, &self.history)
+        let path = checkpoints::publish_generation(&self.dir, &self.sim, &self.history)?;
+        #[cfg(target_os = "linux")]
+        sync_directory(&self.dir)?;
+        Ok(path)
     }
 
     /// Seal the covered WAL and publish owner state and its archive index.
@@ -282,7 +357,10 @@ impl DurableSimulation {
     pub fn publish_hot_checkpoint(&mut self) -> Result<PathBuf, Error> {
         self.ensure_writable()?;
         self.rotate_segment()?;
-        hot::publish_generation(&self.dir, &self.sim, &self.history)
+        let path = hot::publish_generation(&self.dir, &self.sim, &self.history)?;
+        #[cfg(target_os = "linux")]
+        sync_directory(&self.dir)?;
+        Ok(path)
     }
 
     /// Replay and verify the complete archive and produce a portable full snapshot.
@@ -296,9 +374,31 @@ impl DurableSimulation {
     }
 
     fn verified_archive(&self) -> Result<Simulation, Error> {
+        let (mut state, history) = self.archive_base()?;
+        history.replay(&self.dir, &mut state)?;
+        if save::hot::encode(&state)? != save::hot::encode(&self.sim)? {
+            return Err(Error::ReplayMismatch {
+                revision: state.revision(),
+            });
+        }
+        Ok(state)
+    }
+
+    pub(crate) fn reconstruct_at(&self, revision: u64) -> Result<Simulation, Error> {
+        let (mut state, history) = self.archive_base()?;
+        history.replay_through(&self.dir, &mut state, revision)?;
+        state.audit()?;
+        Ok(state)
+    }
+
+    pub(crate) fn verify_recorded(&self, prepared: &Prepared) -> Result<(), Error> {
+        self.history.verify_prepared(&self.dir, prepared)
+    }
+
+    fn archive_base(&self) -> Result<(Simulation, History), Error> {
         self.ensure_writable()?;
         let bytes = read_snapshot(&self.dir.join("base.snap"))?;
-        let mut state = save::decode(&bytes, None)?;
+        let state = save::decode(&bytes, None)?;
         let header = log_header(&state, &bytes);
         let mut history = History::from_base(&state, &header)?;
         history.scan(&self.dir, &state, &header)?;
@@ -307,13 +407,7 @@ impl DurableSimulation {
                 revision: history.head(),
             });
         }
-        history.replay(&self.dir, &mut state)?;
-        if save::hot::encode(&state)? != save::hot::encode(&self.sim)? {
-            return Err(Error::ReplayMismatch {
-                revision: state.revision(),
-            });
-        }
-        Ok(state)
+        Ok((state, history))
     }
 
     pub(crate) fn ensure_writable(&self) -> Result<(), Error> {
@@ -325,37 +419,83 @@ impl DurableSimulation {
     }
 }
 
-fn acquire(dir: &Path) -> io::Result<File> {
-    OpenOptions::new()
-        .read(true)
-        .write(true)
-        .create(true)
-        .truncate(false)
-        .share_mode(0)
-        .open(dir.join("writer.lock"))
+#[cfg(windows)]
+type WriterLock = File;
+
+#[cfg(target_os = "linux")]
+struct WriterLock(File);
+
+#[cfg(target_os = "linux")]
+impl Drop for WriterLock {
+    fn drop(&mut self) {
+        // A concurrent fork can retain this open description until exec.
+        use rustix::{fs, io::retry_on_intr};
+        if let Err(error) = retry_on_intr(|| fs::flock(&self.0, fs::FlockOperation::Unlock)) {
+            drop(writeln!(
+                io::stderr(),
+                "could not unlock WAL writer: {error}"
+            ));
+        }
+    }
+}
+
+fn acquire(dir: &Path) -> io::Result<WriterLock> {
+    let mut options = OpenOptions::new();
+    options.read(true).write(true).create(true).truncate(false);
+    #[cfg(windows)]
+    options.share_mode(0);
+    let lock = options.open(dir.join("writer.lock"))?;
+    #[cfg(target_os = "linux")]
+    {
+        use rustix::{fs, io::retry_on_intr};
+        retry_on_intr(|| fs::flock(&lock, fs::FlockOperation::NonBlockingLockExclusive))?;
+        Ok(WriterLock(lock))
+    }
+    #[cfg(windows)]
+    Ok(lock)
 }
 
 fn journal_options() -> OpenOptions {
     let mut options = OpenOptions::new();
-    options.read(true).write(true).share_mode(1);
+    options.read(true).write(true);
+    #[cfg(windows)]
+    options.share_mode(1);
     options
 }
 
 fn archive_reader(path: &Path) -> io::Result<File> {
-    OpenOptions::new().read(true).share_mode(1 | 2).open(path)
+    let mut options = OpenOptions::new();
+    options.read(true);
+    #[cfg(windows)]
+    options.share_mode(1 | 2);
+    options.open(path)
 }
 
 fn publish(temp: &Path, final_path: &Path, bytes: &[u8]) -> io::Result<()> {
-    let mut file = OpenOptions::new()
-        .write(true)
-        .create(true)
-        .truncate(true)
-        .share_mode(0)
-        .open(temp)?;
+    let mut options = OpenOptions::new();
+    options.write(true).create(true).truncate(true);
+    #[cfg(windows)]
+    options.share_mode(0);
+    let mut file = options.open(temp)?;
     file.write_all(bytes)?;
     file.sync_all()?;
     drop(file);
-    fs::rename(temp, final_path)
+    fs::rename(temp, final_path)?;
+    #[cfg(target_os = "linux")]
+    sync_directory(parent_directory(final_path))?;
+    Ok(())
+}
+
+#[cfg(target_os = "linux")]
+fn parent_directory(path: &Path) -> &Path {
+    path.parent()
+        .filter(|parent| !parent.as_os_str().is_empty())
+        .unwrap_or_else(|| Path::new("."))
+}
+
+#[cfg(target_os = "linux")]
+fn sync_directory(path: &Path) -> io::Result<()> {
+    File::open(path)?.sync_all()
 }
 
 fn read_snapshot(path: &Path) -> Result<Vec<u8>, Error> {

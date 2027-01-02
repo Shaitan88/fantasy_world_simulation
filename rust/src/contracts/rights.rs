@@ -48,6 +48,7 @@ impl Obligation {
         Ok(())
     }
 
+    #[cfg(any(windows, target_os = "linux"))]
     pub(super) fn valid_rights(&self) -> bool {
         let p = self.promise;
         let third_party = |id| id != p.debtor && id != p.creditor;
